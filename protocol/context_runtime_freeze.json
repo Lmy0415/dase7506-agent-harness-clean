@@ -1,0 +1,19 @@
+{
+  "signed_before_formal_suffixes": true,
+  "design": "One run per family and planned condition. Score changes cannot alter these inputs.",
+  "sha256": {
+    "protocol/context_design.md": "3cc495800fafb0558257e8c358d49db61471789f9d226c4b6dd675445241dba9",
+    "protocol/context_p1.json": "e92e7531c7b970fa8f0ec30cd9ac212c1185427a83fc33b34172392dc328da06",
+    "protocol/context_p2.json": "d8d7e5e7b32c8ee6dcafed469937a5226465a1e00f335e6b3a8b921c38e18fce",
+    "protocol/context_p3.json": "f744a3827c9998becbabcdc6c73b73a8bb3210a4cf40fefda1b298457a19b8b8",
+    "protocol/context_semantic_audit.md": "3cb39f0c9b1441582c76a453c5be90023b13b3bfcc218c9f31f3f0526cd298c2",
+    "protocol/context_receipt_freeze.json": "59a0914d45b9732921afc1720e918f32dc9113536ee34ca6d5da84667c6d5583",
+    "scripts/context_run.py": "fe66870dc90c589ca991ce41bbed49ad451cf72e789dff8ff0e23a017e781112",
+    "scripts/upstream_cell.py": "d4d0f1cafc439c2c9b8901eab12242ff9385b559847725969c834c87511af555",
+    "scripts/upstream_sandbox.py": "17182ecd4f494509770d65f2e76e4df67209b9d0688e442bd6bdfd0b87554dcd",
+    "src/model.py": "3e7d6a00a2f3804d54d9c50b3041dc0b91a50c0ba0af0856e10c18f0c9562d81",
+    "src/upstream_budget.py": "e227916a0cb85bf20be4ad8855e7f7a07d6991721decc402d422aabd2037fef4",
+    "src/context_probe.py": "0bd1d532a5e0e6dd11e0ea2ad9a2c98899d67fa7192ccaa2eca081ede8ab9621",
+    "src/context_integrity.py": "9470880751c0e989b9d304983bc3b0af8653410d5a0924f06c4d794361d100e7"
+  }
+}

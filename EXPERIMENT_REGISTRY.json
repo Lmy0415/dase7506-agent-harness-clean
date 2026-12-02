@@ -1,0 +1,16 @@
+{
+  "archive_commit": "0f87278ba3921be73ff7b3536996a6788a152322",
+  "branch": "research/harness-context-integrity",
+  "date": "2026-12-02",
+  "currency": "USD",
+  "global_limit": 20,
+  "exception_reserve": 1,
+  "stages": {
+    "P0": {"status": "running", "limit": 0, "historical_runs": 90},
+    "P1": {"status": "running", "limit": 0.8, "manifest": "protocol/context_p1.json"},
+    "P2": {"status": "frozen", "limit": 4, "manifest": "protocol/context_p2.json"},
+    "P3": {"status": "frozen", "limit": 3, "manifest": "protocol/context_p2.json", "design": "protocol/context_design.md"},
+    "P4": {"status": "blocked", "limit": 3, "reason": "No approved alternative-family credential in the project."},
+    "P5": {"status": "conditional", "limit": 1}
+  }
+}

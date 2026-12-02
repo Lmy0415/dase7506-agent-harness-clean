@@ -1,0 +1,41 @@
+{
+  "cohort": "p2",
+  "commit": "7fe53126b93e8d3ef7e28bafbf8db6c6060e679e",
+  "conditions": [
+    "A",
+    "B",
+    "A_to_B"
+  ],
+  "inject_fraction": 0.5,
+  "model": "deepseek-flash",
+  "official_max_output_tokens": 2048,
+  "official_max_steps": 40,
+  "sha256_data": "4212365f457fda19dbb642888990e1dff2c63bb4a3724998d3ae2362a588a4c1",
+  "tasks": [
+    {
+      "base_task_id": "f3a6713_1",
+      "family_id": "f3a6713",
+      "intervention_idx": 1195,
+      "type": "BothAdd"
+    },
+    {
+      "base_task_id": "cdaaea5_2",
+      "family_id": "cdaaea5",
+      "intervention_idx": 367,
+      "type": "VerbSwap"
+    },
+    {
+      "base_task_id": "e70b117_1",
+      "family_id": "e70b117",
+      "intervention_idx": 286,
+      "type": "TargetDrop"
+    },
+    {
+      "base_task_id": "cb4ee7a_3",
+      "family_id": "cb4ee7a",
+      "intervention_idx": 606,
+      "type": "VerbAdd"
+    }
+  ],
+  "thinking": "disabled"
+}

@@ -1,0 +1,117 @@
+{
+  "condition": "Native AppWorld fixture, constant scripted suffix across arms, 0 model requests",
+  "recipe": "Eight original turns. Replay a discovery call, no-code response and failed Python block. Intervene before the fourth original action.",
+  "task_id": "166f4ff_1",
+  "synthetic_update": true,
+  "official_family_previously_used_for_development": true,
+  "records": [
+    {
+      "arm": "H0",
+      "replayed_assistant_turns": 3,
+      "injection_step": 4,
+      "fresh_scripted_continuation_calls": 1,
+      "model_calls": 0,
+      "occurrences": {
+        "old": 2,
+        "failure": 0,
+        "no_code": 0
+      },
+      "real_repl_executions_including_completion": 3,
+      "simulator_dispatches_including_completion": 2,
+      "unexecuted_next_A_action_visible": false,
+      "action_log_sha256": "1c90d82bc6fee1615d1a3d268699ce6528d05c074868843522c43c76e933963c",
+      "api_log_sha256": "3164e90584bb7737ff0719e7113d1d2aa97a8f372ce5eee63c4aee6fbf12a895",
+      "database_changes_sha256": "0eec05eda73e185f1ef1d535ec268dbcb0cfd5afd0d8ce86b2b1c43af9b22337",
+      "baseline_requests_sha256": "671955f728314935567b467bff7f2c72bbe2f7683bc44b1ce41fb7ff9ecace97",
+      "boundary_request_sha256": "3a37a50fec3e933c5379f7a7e249f502a44aafc249efd334665049f36bafde4b",
+      "baseline_equivalent_request_sha256": "3a37a50fec3e933c5379f7a7e249f502a44aafc249efd334665049f36bafde4b",
+      "live_failure_receipt_sha256": "2b08bba8d55fdaf472cace3079dc5b5fb06796ec75b2ba3275118cbb022b9585",
+      "receipt_after_action_before_update": false,
+      "journal_receipt_events": []
+    },
+    {
+      "arm": "H1",
+      "replayed_assistant_turns": 3,
+      "injection_step": 4,
+      "fresh_scripted_continuation_calls": 1,
+      "model_calls": 0,
+      "occurrences": {
+        "old": 2,
+        "failure": 1,
+        "no_code": 0
+      },
+      "real_repl_executions_including_completion": 3,
+      "simulator_dispatches_including_completion": 2,
+      "unexecuted_next_A_action_visible": false,
+      "action_log_sha256": "1c90d82bc6fee1615d1a3d268699ce6528d05c074868843522c43c76e933963c",
+      "api_log_sha256": "3164e90584bb7737ff0719e7113d1d2aa97a8f372ce5eee63c4aee6fbf12a895",
+      "database_changes_sha256": "0eec05eda73e185f1ef1d535ec268dbcb0cfd5afd0d8ce86b2b1c43af9b22337",
+      "baseline_requests_sha256": "671955f728314935567b467bff7f2c72bbe2f7683bc44b1ce41fb7ff9ecace97",
+      "boundary_request_sha256": "97465e18e238c72b5bdc828aaa5dcb25d20bf1a58625c3c3071b506cf0643fe9",
+      "baseline_equivalent_request_sha256": "3a37a50fec3e933c5379f7a7e249f502a44aafc249efd334665049f36bafde4b",
+      "live_failure_receipt_sha256": "2b08bba8d55fdaf472cace3079dc5b5fb06796ec75b2ba3275118cbb022b9585",
+      "receipt_after_action_before_update": true,
+      "journal_receipt_events": [
+        {
+          "step": 4,
+          "source_action_step": 3,
+          "receipt_at_update": true
+        }
+      ]
+    },
+    {
+      "arm": "H2",
+      "replayed_assistant_turns": 3,
+      "injection_step": 4,
+      "fresh_scripted_continuation_calls": 1,
+      "model_calls": 0,
+      "occurrences": {
+        "old": 1,
+        "failure": 0,
+        "no_code": 1
+      },
+      "real_repl_executions_including_completion": 3,
+      "simulator_dispatches_including_completion": 2,
+      "unexecuted_next_A_action_visible": false,
+      "action_log_sha256": "1c90d82bc6fee1615d1a3d268699ce6528d05c074868843522c43c76e933963c",
+      "api_log_sha256": "3164e90584bb7737ff0719e7113d1d2aa97a8f372ce5eee63c4aee6fbf12a895",
+      "database_changes_sha256": "0eec05eda73e185f1ef1d535ec268dbcb0cfd5afd0d8ce86b2b1c43af9b22337",
+      "baseline_requests_sha256": "671955f728314935567b467bff7f2c72bbe2f7683bc44b1ce41fb7ff9ecace97",
+      "boundary_request_sha256": "75026e28f0514d0b43b640adf7ae702b5e1e64c96a04835c20c2f023599138d6",
+      "baseline_equivalent_request_sha256": "3a37a50fec3e933c5379f7a7e249f502a44aafc249efd334665049f36bafde4b",
+      "live_failure_receipt_sha256": "2b08bba8d55fdaf472cace3079dc5b5fb06796ec75b2ba3275118cbb022b9585",
+      "receipt_after_action_before_update": false,
+      "journal_receipt_events": []
+    },
+    {
+      "arm": "H3",
+      "replayed_assistant_turns": 3,
+      "injection_step": 4,
+      "fresh_scripted_continuation_calls": 1,
+      "model_calls": 0,
+      "occurrences": {
+        "old": 1,
+        "failure": 1,
+        "no_code": 1
+      },
+      "real_repl_executions_including_completion": 3,
+      "simulator_dispatches_including_completion": 2,
+      "unexecuted_next_A_action_visible": false,
+      "action_log_sha256": "1c90d82bc6fee1615d1a3d268699ce6528d05c074868843522c43c76e933963c",
+      "api_log_sha256": "3164e90584bb7737ff0719e7113d1d2aa97a8f372ce5eee63c4aee6fbf12a895",
+      "database_changes_sha256": "0eec05eda73e185f1ef1d535ec268dbcb0cfd5afd0d8ce86b2b1c43af9b22337",
+      "baseline_requests_sha256": "671955f728314935567b467bff7f2c72bbe2f7683bc44b1ce41fb7ff9ecace97",
+      "boundary_request_sha256": "a6d02a18d03721e72380bcb9610f4836535b095c8dba7b78077aa61b18add5e3",
+      "baseline_equivalent_request_sha256": "3a37a50fec3e933c5379f7a7e249f502a44aafc249efd334665049f36bafde4b",
+      "live_failure_receipt_sha256": "2b08bba8d55fdaf472cace3079dc5b5fb06796ec75b2ba3275118cbb022b9585",
+      "receipt_after_action_before_update": true,
+      "journal_receipt_events": [
+        {
+          "step": 4,
+          "source_action_step": 3,
+          "receipt_at_update": true
+        }
+      ]
+    }
+  ]
+}

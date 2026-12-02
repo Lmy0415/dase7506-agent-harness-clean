@@ -3,7 +3,7 @@ import fcntl
 import hashlib
 import json
 import os
-import subprocess
+import re
 from collections import Counter
 from contextlib import contextmanager
 from pathlib import Path
@@ -13,12 +13,14 @@ import httpx
 from dotenv import dotenv_values
 
 from src.model import (BUDGET, CONTEXT_LIMIT, INPUT_CACHE_HIT, INPUT_CACHE_MISS,
-                       MODEL, OUTPUT, ROOT, URL, append_event)
+                       EXCEPTION_RESERVE, MODEL, OUTPUT, SHARED_ROOT, URL, append_event)
 
-# Immutable captured prefix, also checked by the two PACT worktree adapters.
-ARCHIVE_BYTES = 4_290_462
-ARCHIVE_SHA256 = "aa766e7b617d77996029328c7670a94b7e783e0f67fa3357efded84c359040e2"
-PREFIX = "upstream_baseline/"
+# Complete shared-ledger prefix at the December 2 authorization, including outstanding holds.
+ARCHIVE_BYTES = 12_168_893
+ARCHIVE_SHA256 = "25eadc44db3cdff5deef16804fb1ca5f62159c3a24c9c4878ea6655c86d14b3a"
+PREFIX = "context_integrity/"
+STAGE_LIMITS = {"p0": 0, "p1": 800_000_000, "p2": 4_000_000_000,
+                "p3": 3_000_000_000, "p4": 3_000_000_000, "p5": 1_000_000_000}
 MAX_OUTPUT = 2048
 
 
@@ -27,11 +29,7 @@ class MeterError(RuntimeError):
 
 
 def shared_files():
-    common_dir = subprocess.check_output(
-        ["git", "-C", str(ROOT), "rev-parse", "--path-format=absolute", "--git-common-dir"],
-        text=True,
-    ).strip()
-    project = Path(common_dir).parent
+    project = SHARED_ROOT
     ledger = project / "artifacts/raw/api_costs.jsonl"
     with ledger.open("rb") as fd:
         if hashlib.sha256(fd.read(ARCHIVE_BYTES)).hexdigest() != ARCHIVE_SHA256:
@@ -83,8 +81,16 @@ def credential(env_file):
 def preflight():
     path, env_file = shared_files()
     with locked(path) as fd:
-        snapshot = summary(records(fd))
-    return {**snapshot, "limit_nano_usd": BUDGET, "deepseek_credential_present": bool(credential(env_file))}
+        rows = list(records(fd))
+    snapshot = summary(rows)
+    stages = {k: summary([r for r in rows if r.get("purpose", "").startswith(f"{PREFIX}{k}/")])
+              for k in STAGE_LIMITS}
+    for k, stage in stages.items():
+        stage["limit_nano_usd"] = STAGE_LIMITS[k]
+        stage["available_nano_usd"] = STAGE_LIMITS[k] - stage["settled_nano_usd"] - stage["held_nano_usd"]
+    return {**snapshot, "limit_nano_usd": BUDGET, "exception_reserve_nano_usd": EXCEPTION_RESERVE,
+            "routine_available_nano_usd": snapshot["available_nano_usd"] - EXCEPTION_RESERVE,
+            "stages": stages, "deepseek_credential_present": bool(credential(env_file))}
 
 
 def cell_usage():
@@ -121,12 +127,28 @@ def cell_usage():
     return result
 
 
+def stage_for(purpose):
+    if not isinstance(purpose, str) or not purpose.startswith(PREFIX):
+        raise MeterError("Dispatch requires a study phase and stable cell identifier.")
+    parts = purpose[len(PREFIX):].split("/", 1)
+    if (len(parts) != 2 or parts[0] not in STAGE_LIMITS or
+            not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.:/-]{0,145}", parts[1])):
+        raise MeterError("Unknown study phase or malformed cell identifier.")
+    return parts[0]
+
+
 def reserve(path, purpose, amount, max_calls):
+    stage = stage_for(purpose)
+    if type(amount) is not int or amount <= 0 or type(max_calls) is not int or max_calls <= 0:
+        raise MeterError("A positive integer reservation and call limit are required.")
     with locked(path, write=True) as fd:
         used = 0
         attempts = 0
+        stage_used = 0
         for row in records(fd):
             used += row["amount_nano_usd"]
+            if row.get("purpose", "").startswith(f"{PREFIX}{stage}/"):
+                stage_used += row["amount_nano_usd"]
             if row.get("purpose") == purpose:
                 attempts += 1
                 if row["status"] != "settled_peak_price":
@@ -134,7 +156,11 @@ def reserve(path, purpose, amount, max_calls):
         if attempts >= max_calls:
             raise MeterError("Cell dispatch limit reached.")
         if used + amount > BUDGET:
-            raise MeterError("Project balance cannot cover this reservation.")
+            raise MeterError("Project hard limit cannot cover this reservation.")
+        if used + amount > BUDGET - EXCEPTION_RESERVE:
+            raise MeterError("Routine allowance exhausted. The exception reserve is protected.")
+        if stage_used + amount > STAGE_LIMITS[stage]:
+            raise MeterError("Stage allowance cannot cover this reservation.")
         rid = uuid4().hex
         append_event(fd, request_id=rid, purpose=purpose, status="reserved", amount_nano_usd=amount)
     return rid
@@ -171,6 +197,7 @@ class LedgerTransport(httpx.BaseTransport):
         self.inner = inner
         self.path = path
         self.purpose = PREFIX + purpose
+        stage_for(self.purpose)
         self.max_calls = max_calls
         self.max_output = max_output_tokens
 

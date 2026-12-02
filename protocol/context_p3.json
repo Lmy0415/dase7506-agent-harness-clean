@@ -1,0 +1,71 @@
+{
+  "phase": "p3",
+  "p2_manifest_sha256": "d8d7e5e7b32c8ee6dcafed469937a5226465a1e00f335e6b3a8b921c38e18fce",
+  "project_paid_ceiling_usd": 20,
+  "phase_ceiling_usd": 3,
+  "exposure_windows": "summarize A and A_to_B separately",
+  "native_score": "unchanged; also report actual dispatches, partial writes, budget exhaustion and private cost ledger",
+  "candidate_definition": "all four P2 originals; only the frozen non-Add Swap and partial Drop receive post-injection-only ablation",
+  "cells": [
+    {
+      "family_id": "f3a6713",
+      "intervention_idx": 1195,
+      "condition": "A",
+      "control": "native",
+      "treatment": "cap1",
+      "limit_from": "initial_state",
+      "native_cap": 1000,
+      "experimental_cap": 1
+    },
+    {
+      "family_id": "cdaaea5",
+      "intervention_idx": 367,
+      "condition": "A",
+      "control": "native",
+      "treatment": "cap1",
+      "limit_from": "initial_state",
+      "native_cap": 1000,
+      "experimental_cap": 1
+    },
+    {
+      "family_id": "cdaaea5",
+      "intervention_idx": 367,
+      "condition": "A_to_B",
+      "control": "H0",
+      "treatment": "cap1",
+      "limit_from": "post_injection",
+      "native_cap": 1000,
+      "experimental_cap": 1
+    },
+    {
+      "family_id": "e70b117",
+      "intervention_idx": 286,
+      "condition": "A",
+      "control": "native",
+      "treatment": "cap1",
+      "limit_from": "initial_state",
+      "native_cap": 1000,
+      "experimental_cap": 1
+    },
+    {
+      "family_id": "e70b117",
+      "intervention_idx": 286,
+      "condition": "A_to_B",
+      "control": "H0",
+      "treatment": "cap1",
+      "limit_from": "post_injection",
+      "native_cap": 1000,
+      "experimental_cap": 1
+    },
+    {
+      "family_id": "cb4ee7a",
+      "intervention_idx": 606,
+      "condition": "A",
+      "control": "native",
+      "treatment": "cap1",
+      "limit_from": "initial_state",
+      "native_cap": 1000,
+      "experimental_cap": 1
+    }
+  ]
+}

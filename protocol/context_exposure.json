@@ -1,0 +1,683 @@
+{
+  "archive": "0f87278ba3921be73ff7b3536996a6788a152322",
+  "eligible_families": 99,
+  "eligible_rows": 913,
+  "family_exclusions": {
+    "024c982": [
+      "results/branch_metrics.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/pact/boundary_checks.csv",
+      "results/pact/branch_metrics.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "0de03ea": [
+      "local historical pilot register",
+      "src/annotations.py"
+    ],
+    "166f4ff": [
+      "results/branch_metrics.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/screening_cases.csv",
+      "scripts/check_upstream_environment.py",
+      "src/annotations.py"
+    ],
+    "16be9ce": [
+      "local historical pilot register",
+      "results/harness_v4/pilot_first_pass.csv",
+      "results/harness_v4/pilot_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/pilot/branch_metrics.csv",
+      "src/annotations.py"
+    ],
+    "1a79e37": [
+      "results/branch_metrics.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/pact/boundary_checks.csv",
+      "results/pact/branch_metrics.csv",
+      "results/pact/case_index.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "22cc237": [
+      "results/expansion_v3/branch_metrics.csv",
+      "results/expansion_v3/screening_cases.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/evaluator_audit.csv",
+      "results/harness_v5/parser_offline.csv",
+      "src/expansion_annotations.py"
+    ],
+    "23cf851": [
+      "results/expansion_v3/branch_metrics.csv",
+      "results/expansion_v3/screening_cases.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py",
+      "src/expansion_annotations.py"
+    ],
+    "23d431c": [
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/new_screening.csv",
+      "results/pact/boundary_checks.csv",
+      "results/pact/branch_metrics.csv"
+    ],
+    "270f1ff": [
+      "results/branch_metrics.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "27e1026": [
+      "results/screening_cases.csv",
+      "results/upstream_baseline/cells.csv",
+      "results/upstream_baseline/families.csv",
+      "src/annotations.py"
+    ],
+    "29a7b7e": [
+      "results/branch_metrics.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "29caf6f": [
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/new_screening.csv",
+      "results/pact/boundary_checks.csv",
+      "results/pact/branch_metrics.csv",
+      "results/pact/case_index.csv"
+    ],
+    "2d9f728": [
+      "results/branch_metrics.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "2e9b91e": [
+      "local historical pilot register",
+      "results/harness_v4/pilot_first_pass.csv",
+      "results/harness_v4/pilot_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/pact/boundary_checks.csv",
+      "results/pact/branch_metrics.csv",
+      "results/pilot/branch_metrics.csv",
+      "src/annotations.py"
+    ],
+    "2ff4dfb": [
+      "results/branch_metrics.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/pact/boundary_checks.csv",
+      "results/pact/branch_metrics.csv",
+      "results/pact/case_index.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "302c169": [
+      "results/branch_metrics.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "31dc501": [
+      "scripts/calibrate_alarm.py"
+    ],
+    "321ec38": [
+      "results/branch_metrics.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/pact/boundary_checks.csv",
+      "results/pact/branch_metrics.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "32616b5": [
+      "src/annotations.py"
+    ],
+    "33e202d": [
+      "results/expansion_v3/screening_cases.csv",
+      "results/harness_v5/new_screening.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py",
+      "src/expansion_annotations.py"
+    ],
+    "34d9492": [
+      "results/expansion_v3/screening_cases.csv",
+      "src/expansion_annotations.py"
+    ],
+    "365e0a3": [
+      "results/branch_metrics.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "36705ae": [
+      "results/expansion_v3/screening_cases.csv",
+      "results/screening_cases.csv",
+      "results/upstream_baseline/cells.csv",
+      "results/upstream_baseline/families.csv",
+      "src/annotations.py",
+      "src/expansion_annotations.py"
+    ],
+    "383cbac": [
+      "results/branch_metrics.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "3c13f5a": [
+      "results/expansion_v3/branch_metrics.csv",
+      "results/expansion_v3/screening_cases.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/evaluator_audit.csv",
+      "results/harness_v5/parser_offline.csv",
+      "src/expansion_annotations.py"
+    ],
+    "3d9a636": [
+      "results/expansion_v3/screening_cases.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py",
+      "src/expansion_annotations.py"
+    ],
+    "3fcc458": [
+      "results/harness_v5/new_screening.csv",
+      "results/screening_cases.csv",
+      "results/upstream_baseline/cells.csv",
+      "results/upstream_baseline/families.csv",
+      "src/annotations.py"
+    ],
+    "4ac4a8d": [
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "4d12842": [
+      "results/branch_metrics.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "50e1ac9": [
+      "results/expansion_v3/screening_cases.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py",
+      "src/expansion_annotations.py"
+    ],
+    "522e5e5": [
+      "results/branch_metrics.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "530b157": [
+      "results/branch_metrics.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/pact/boundary_checks.csv",
+      "results/pact/branch_metrics.csv",
+      "results/pact/case_index.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "552869a": [
+      "results/branch_metrics.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "59bcfc8": [
+      "results/expansion_v3/screening_cases.csv",
+      "results/harness_v5/new_screening.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "59fae45": [
+      "results/screening_cases.csv",
+      "results/upstream_baseline/cells.csv",
+      "results/upstream_baseline/families.csv",
+      "src/annotations.py"
+    ],
+    "5e27cd7": [
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/new_screening.csv"
+    ],
+    "60d0b5b": [
+      "results/branch_metrics.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "6104387": [
+      "results/harness_v5/new_screening.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "6474048": [
+      "local historical pilot register",
+      "results/harness_v4/pilot_first_pass.csv",
+      "results/harness_v4/pilot_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/pilot/branch_metrics.csv",
+      "src/annotations.py"
+    ],
+    "652485c": [
+      "results/branch_metrics.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "690d51b": [
+      "results/expansion_v3/screening_cases.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py",
+      "src/expansion_annotations.py"
+    ],
+    "6b6ca61": [
+      "results/expansion_v3/screening_cases.csv",
+      "results/harness_v5/new_screening.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py",
+      "src/expansion_annotations.py"
+    ],
+    "6bdbc26": [
+      "results/branch_metrics.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "6c2c621": [
+      "results/expansion_v3/screening_cases.csv",
+      "src/expansion_annotations.py"
+    ],
+    "7264edc": [
+      "results/upstream_baseline/cells.csv",
+      "results/upstream_baseline/families.csv"
+    ],
+    "76f2c72": [
+      "results/branch_metrics.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "771d8fc": [
+      "results/upstream_baseline/cells.csv",
+      "results/upstream_baseline/families.csv",
+      "scripts/check_shared_checkpoint.py"
+    ],
+    "7bdaf23": [
+      "results/branch_metrics.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/pact/boundary_checks.csv",
+      "results/pact/branch_metrics.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "83a7951": [
+      "results/screening_cases.csv",
+      "results/upstream_baseline/cells.csv",
+      "results/upstream_baseline/families.csv",
+      "src/annotations.py"
+    ],
+    "906f2c7": [
+      "results/branch_metrics.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "92fe421": [
+      "results/expansion_v3/branch_metrics.csv",
+      "results/expansion_v3/screening_cases.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "src/expansion_annotations.py"
+    ],
+    "96bf160": [
+      "results/branch_metrics.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/pact/boundary_checks.csv",
+      "results/pact/branch_metrics.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "986aa4e": [
+      "results/expansion_v3/screening_cases.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/new_screening.csv"
+    ],
+    "988af8e": [
+      "results/harness_v5/new_screening.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "9bf2c8a": [
+      "results/branch_metrics.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "9dabbc9": [
+      "results/branch_metrics.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/evaluator_audit.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "a1d3dfd": [
+      "results/screening_cases.csv",
+      "results/upstream_baseline/cells.csv",
+      "results/upstream_baseline/families.csv",
+      "src/annotations.py"
+    ],
+    "a30375d": [
+      "results/expansion_v3/screening_cases.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "a3ba388": [
+      "results/upstream_baseline/cells.csv",
+      "results/upstream_baseline/families.csv"
+    ],
+    "a676f2a": [
+      "results/expansion_v3/branch_metrics.csv",
+      "results/expansion_v3/screening_cases.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "src/expansion_annotations.py"
+    ],
+    "a97e35d": [
+      "results/harness_v5/new_screening.csv"
+    ],
+    "adb1060": [
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/new_screening.csv"
+    ],
+    "afc0fce": [
+      "results/harness_v5/new_screening.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "b0934aa": [
+      "results/upstream_baseline/cells.csv",
+      "results/upstream_baseline/families.csv"
+    ],
+    "b0a8eae": [
+      "results/screening_cases.csv",
+      "results/upstream_baseline/cells.csv",
+      "results/upstream_baseline/families.csv",
+      "src/annotations.py"
+    ],
+    "b3bdcc1": [
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/new_screening.csv"
+    ],
+    "b6d1f70": [
+      "results/expansion_v3/screening_cases.csv",
+      "results/upstream_baseline/cells.csv",
+      "results/upstream_baseline/families.csv",
+      "src/expansion_annotations.py"
+    ],
+    "b71318e": [
+      "results/expansion_v3/screening_cases.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py",
+      "src/expansion_annotations.py"
+    ],
+    "baeb104": [
+      "local historical pilot register",
+      "results/harness_v4/pilot_first_pass.csv",
+      "results/harness_v4/pilot_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/pilot/branch_metrics.csv",
+      "src/annotations.py"
+    ],
+    "bcb9696": [
+      "local historical pilot register",
+      "results/harness_v4/pilot_first_pass.csv",
+      "results/harness_v4/pilot_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/pact/boundary_checks.csv",
+      "results/pact/branch_metrics.csv",
+      "results/pilot/branch_metrics.csv",
+      "src/annotations.py"
+    ],
+    "ccf4b82": [
+      "results/expansion_v3/screening_cases.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/new_screening.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py",
+      "src/expansion_annotations.py"
+    ],
+    "ce359b5": [
+      "results/harness_v5/new_screening.csv",
+      "results/screening_cases.csv",
+      "results/upstream_baseline/cells.csv",
+      "results/upstream_baseline/families.csv",
+      "src/annotations.py"
+    ],
+    "ce73d68": [
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/new_screening.csv",
+      "results/pact/boundary_checks.csv",
+      "results/pact/branch_metrics.csv"
+    ],
+    "cef9191": [
+      "local historical pilot register",
+      "results/harness_v4/pilot_first_pass.csv",
+      "results/harness_v4/pilot_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/pilot/branch_metrics.csv",
+      "src/annotations.py"
+    ],
+    "cf6abd2": [
+      "local historical pilot register",
+      "results/harness_v4/pilot_first_pass.csv",
+      "results/harness_v4/pilot_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/pilot/branch_metrics.csv",
+      "src/annotations.py"
+    ],
+    "d37c235": [
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/new_screening.csv"
+    ],
+    "d6ac34d": [
+      "results/branch_metrics.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/pact/boundary_checks.csv",
+      "results/pact/branch_metrics.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "d9987f6": [
+      "results/harness_v5/new_screening.csv"
+    ],
+    "dbc0276": [
+      "results/branch_metrics.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "dcb2559": [
+      "local historical pilot register",
+      "results/harness_v4/pilot_first_pass.csv",
+      "results/harness_v4/pilot_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/pilot/branch_metrics.csv",
+      "src/annotations.py"
+    ],
+    "df61dc5": [
+      "results/branch_metrics.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/evaluator_audit.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "e0fe09c": [
+      "results/branch_metrics.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/pact/boundary_checks.csv",
+      "results/pact/branch_metrics.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "e52623a": [
+      "results/expansion_v3/branch_metrics.csv",
+      "results/expansion_v3/screening_cases.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py",
+      "src/expansion_annotations.py"
+    ],
+    "e7a10f8": [
+      "results/expansion_v3/branch_metrics.csv",
+      "results/expansion_v3/screening_cases.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "eb5ad85": [
+      "results/branch_metrics.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "ec437da": [
+      "local historical pilot register",
+      "src/annotations.py"
+    ],
+    "f099b4c": [
+      "results/branch_metrics.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "f3f60f0": [
+      "local historical pilot register",
+      "src/annotations.py"
+    ],
+    "f6f2e67": [
+      "results/expansion_v3/screening_cases.csv",
+      "results/harness_v5/new_screening.csv",
+      "results/screening_cases.csv",
+      "results/upstream_baseline/cells.csv",
+      "results/upstream_baseline/families.csv",
+      "src/annotations.py",
+      "src/expansion_annotations.py"
+    ],
+    "f99d726": [
+      "results/expansion_v3/branch_metrics.csv",
+      "results/expansion_v3/screening_cases.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/evaluator_audit.csv",
+      "results/harness_v5/parser_offline.csv",
+      "src/expansion_annotations.py"
+    ],
+    "fddb6b6": [
+      "results/expansion_v3/screening_cases.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py",
+      "src/expansion_annotations.py"
+    ],
+    "ff58e36": [
+      "results/branch_metrics.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "ffe6d5e": [
+      "results/branch_metrics.csv",
+      "results/harness_v4/branch_metrics.csv",
+      "results/harness_v5/branch_metrics.csv",
+      "results/harness_v5/parser_offline.csv",
+      "results/screening_cases.csv",
+      "src/annotations.py"
+    ],
+    "ffea2b5": [
+      "results/expansion_v3/screening_cases.csv",
+      "results/harness_v5/new_screening.csv",
+      "results/screening_cases.csv",
+      "results/upstream_baseline/cells.csv",
+      "results/upstream_baseline/families.csv",
+      "src/annotations.py",
+      "src/expansion_annotations.py"
+    ]
+  },
+  "historically_exposed": 94,
+  "rank_salt": "dase7506-context-integrity-v1",
+  "remaining": [
+    "69ba40f",
+    "cb4ee7a",
+    "cdaaea5",
+    "e70b117",
+    "f3a6713"
+  ]
+}

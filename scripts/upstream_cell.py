@@ -87,13 +87,18 @@ def replay_audit(a_traj, ab_traj):
 
 
 class PipeClient:
-    def __init__(self, output):
+    def __init__(self, output, observe=None):
         self.output = output
+        self.observe = observe
 
     def chat(self, messages, *, temperature, max_tokens, extra_body=None):
         if (temperature, max_tokens, extra_body) != (0.0, MAX_OUTPUT, None):
             raise ValueError("Official vanilla request parameters changed.")
-        send(self.output, {"op": "chat", "messages": [{"role": m.role, "content": m.content} for m in messages]})
+        visible = [{"role": m.role, "content": m.content} for m in messages]
+        packet = {"op": "chat", "messages": visible}
+        if self.observe:
+            packet["evidence"] = self.observe(visible)
+        send(self.output, packet)
         response = json.loads(sys.stdin.readline())
         if response.get("error"):
             raise RuntimeError(response["error"])
@@ -127,7 +132,12 @@ def run_worker():
     scratch = Path.cwd()
     storage.OUTPUTS_ROOT = scratch / "outputs"
     task, condition = config["task"], config["condition"]
-    worker._make_client = lambda task_id: PipeClient(protocol)
+    observe = None
+    if "context_study" in config:
+        sys.path.insert(0, str(ROOT / "src"))
+        from context_probe import install
+        observe = install(worker, AppWorld, config["context_study"])
+    worker._make_client = lambda task_id: PipeClient(protocol, observe)
     item = select_item(worker, task, condition, scratch)
     baseline = config.get("baseline")
     if condition == "A_to_B":

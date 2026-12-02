@@ -1,0 +1,13 @@
+{
+  "upstream_commit": "7fe53126b93e8d3ef7e28bafbf8db6c6060e679e",
+  "upstream_worker_sha256": "f7745f2bec30934647fbc45cc1936242ff7c9cecd3ca72ec931b143c7c22c9cd",
+  "status": "Single-update H0/H1 transport frozen before any formal suffix. H2/H3 are independently reproducible offline controls.",
+  "sha256": {
+    "src/context_integrity.py": "9470880751c0e989b9d304983bc3b0af8653410d5a0924f06c4d794361d100e7",
+    "scripts/context_receipt_controls.py": "9cc3bcaaaee9ffd5e36f0b0ac128eb50fc4036493f5f4b26b31280e72d9527dc",
+    "scripts/context_receipt_history.py": "f9b8f05ebec00ddd2fc15b522a620d564049880681bdd5b2804e2228fdfbe0fb",
+    "tests/test_context_integrity_receipt.py": "3ea1ec0bcffc2630fad09159e9540e2bc9919778f8fe3222268aa4141593ac9c",
+    "results/context_integrity/receipt_controls.json": "571ca25a1f9ff881db7dd3d12dc0f3e3ff8e171bce09c98cdf92ccb1ee10255f",
+    "results/context_integrity/archived_receipt_alignment.csv": "22b40f343706aa38a74468be43beef5f414cb2a9bf0eb2825e649021eb5a8810"
+  }
+}
