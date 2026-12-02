@@ -1,10 +1,10 @@
 {
-  "status": "blocked_before_pilot",
+  "status": "deferred_by_user",
   "authorized_spend_limit_usd": 3,
   "dispatched_requests": 0,
   "model_selection": "Use a separately authorized model, preferably from a different family, with verified billing and a compatible text REPL adapter. Do not select by performance.",
   "credential_scope": "Only presence of project credentials and the process environment was checked. Values were not exported.",
   "available_authorized_model": "deepseek-flash",
-  "reason": "No authorized second-model credential was available. The Flash allowlist and price gate do not cover a second model.",
-  "resumption": "A separate authorized model and tariff are needed. First exercise its budget gate and compatible interface on development inputs. Then use the same frozen P2 families and semantic rules, generating that model's own shared A prefixes."
+  "reason": "The user deferred second-model validation on 2026-12-02. The study uses DeepSeek Flash alone.",
+  "resumption": "The current authorization directs remaining effort toward independent external validation."
 }

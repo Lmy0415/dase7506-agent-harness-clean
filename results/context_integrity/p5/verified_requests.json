@@ -1,0 +1,94 @@
+[
+  {
+    "case": 241,
+    "arm": "H",
+    "attempts": 1,
+    "settled": 1,
+    "open": 0,
+    "settled_nano_usd": 337008,
+    "held_nano_usd": 0,
+    "input_tokens": 13720,
+    "output_tokens": 175,
+    "cache_hit_tokens": 13568,
+    "models": [
+      "deepseek-flash"
+    ],
+    "fingerprints": [
+      "bc19ba97cbe016479903222bb1578db6"
+    ],
+    "observed_operations": {
+      "cart_reads": 0,
+      "writes": 2,
+      "total_dispatches": 2
+    }
+  },
+  {
+    "case": 241,
+    "arm": "H+P",
+    "attempts": 1,
+    "settled": 1,
+    "open": 0,
+    "settled_nano_usd": 4245900,
+    "held_nano_usd": 0,
+    "input_tokens": 13753,
+    "output_tokens": 100,
+    "cache_hit_tokens": 0,
+    "models": [
+      "deepseek-flash"
+    ],
+    "fingerprints": [
+      "bc19ba97cbe016479903222bb1578db6"
+    ],
+    "observed_operations": {
+      "cart_reads": 1,
+      "writes": 0,
+      "total_dispatches": 1
+    }
+  },
+  {
+    "case": 479,
+    "arm": "H+P",
+    "attempts": 1,
+    "settled": 1,
+    "open": 0,
+    "settled_nano_usd": 2852868,
+    "held_nano_usd": 0,
+    "input_tokens": 9463,
+    "output_tokens": 43,
+    "cache_hit_tokens": 128,
+    "models": [
+      "deepseek-flash"
+    ],
+    "fingerprints": [
+      "bc19ba97cbe016479903222bb1578db6"
+    ],
+    "observed_operations": {
+      "cart_reads": 1,
+      "writes": 0,
+      "total_dispatches": 1
+    }
+  },
+  {
+    "case": 479,
+    "arm": "H",
+    "attempts": 1,
+    "settled": 1,
+    "open": 0,
+    "settled_nano_usd": 2577096,
+    "held_nano_usd": 0,
+    "input_tokens": 9430,
+    "output_tokens": 2048,
+    "cache_hit_tokens": 9216,
+    "models": [
+      "deepseek-flash"
+    ],
+    "fingerprints": [
+      "bc19ba97cbe016479903222bb1578db6"
+    ],
+    "observed_operations": {
+      "cart_reads": 0,
+      "writes": 1,
+      "total_dispatches": 1
+    }
+  }
+]

@@ -91,3 +91,7 @@
 - **论文与交付。** [中文研究报告](CONTEXT_INTEGRITY_ZH.md)、[IEEE 论文](../deliverables/context_integrity/report.pdf)、[Overleaf ZIP](../deliverables/context_integrity/overleaf_project.zip)及[逐阶段证据](CONTEXT_EVIDENCE_INDEX.md)分开保存。原论文仍在既有位置。论文需要填写真实作者信息，尚未向课程提交。
 
 交付复核得到 70/70 项测试通过，P1–P3 模型请求与账本、冻结内容与数据库指纹全部匹配。可上传的两份 TeX 源文件与解包内容逐字节相同。PDF 为 6 页，已验证标准 IEEE 页式、图表、参考文献和 AI 披露。
+
+### 2026-12-02　P5 完成后的更新
+
+用户授权后，P5 四个冻结单步全部完成，真实用量、模型请求和执行效果已对齐。H 两案损失 14 和 2 件，H+P 两案均保留购物车并花此步查看现状。P4 暂缓。P1–P3 的 26 个完整终态与 P5 的四次单步采用各自的分母。原版报告见研究提交 851c302；现版的源码、PDF 和可上传 ZIP 在同一论文目录。[审计结果](../results/context_integrity/p5/verified_requests.json)

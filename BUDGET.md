@@ -58,3 +58,7 @@ PYTHONPATH=.upstream/InterventionBench/src:. python -m pytest -q tests/test_upst
 | P5 | 0 | 0 | 0 | 0 | 0 |
 
 全项目共 16,182 笔已结算回执，峰价上界 6.712937214 USD。原有 3 笔未决继续占用 0.945561600 USD。累计占用 7.658498814 USD，20 USD 授权下可用 12.341501186 USD，保留异常预留后常规可用 11.341501186 USD。外部费用账单未提供。可用 `python -m scripts.context_budget_report` 从本地共享账本重新生成以下两份公开计数。[逐单元费用](results/context_integrity/budget_cells.csv) · [阶段及全项目结算](results/context_integrity/budget_close.json)
+
+## P5 完成后的结算
+
+四次正式单步请求全部获得 DeepSeek Flash 用量回执，阶段上限 1 USD。输入 46,366 token（缓存命中 22,912），输出 2,366 token，实测用量按峰价折合 0.010012872 USD。四次服务指纹相同。各阶段至此共 519 笔、0.469221852 USD。全项目 16,186 笔已结算上界 6.722950086 USD，3 笔历史未决占用 0.945561600 USD；累计占用 7.668511686 USD。保守可用 12.331488314 USD，其中 1 USD 异常预留，常规可用 11.331488314 USD。P4 根据用户决定暂缓，0 笔。下列文件是当前共享账本的脱敏导出。[P5 逐笔](results/context_integrity/p5/verified_requests.json) · [各阶段](results/context_integrity/budget_close.json)

@@ -29,4 +29,4 @@ python3 -m scripts.context_verify
 
 论文的数值根据逐题结果生成。使用系统 Tectonic 与 Poppler，运行 `.venv/bin/python -m scripts.build_context_paper`，程序会从归档中解包后编译，形成 `deliverables/context_integrity/report.pdf`、`main.tex`、`data.tex` 和可上传的 ZIP。需要的标准 IEEEtran 类由 TeX 发行版或 Overleaf 提供。历史两个 τ-bench 分支的来源与聚合数字已记录在公开 JSON 中。
 
-P4/P5 的具体限制见 [P4 登记](../protocol/context_p4.json)和 [P5 设计](../protocol/context_p5_cart.md)。P5 已完成本地历史回放；其付费命令涉及外发精确历史消息，只有收到针对这些内容和 DeepSeek 目的地的明确授权并通过自动审批后才能运行。
+P4 按用户决定暂缓。P5 的四次决策已全部派发并取得回执。勘误冻结于 f300ff6，逐项比较原始请求、边界状态、回复和费用可在原实验机运行 `.venv/bin/python -m scripts.context_p5_reconcile` 和 `.venv/bin/python -m scripts.context_budget_report`。公开复核直接使用[四条单步记录](../results/context_integrity/p5/live_cells.json)和[费用与派发统计](../results/context_integrity/p5/verified_requests.json)。[冻结设计](../protocol/context_p5_cart.md)

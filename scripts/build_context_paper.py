@@ -171,13 +171,31 @@ def data():
             "under the token-or-step definition. This small paired sample documents a throughput change with uncertain success-rate effect.")
     macros["CrossModelText"] = ("DeepSeek Flash was the only model with an authorized, usable provider credential in this study. "
         "We could not conduct a second-family pilot or estimate the effect in another model family.")
-    p5=load(R/"p5/offline_controls.json")
-    losses=[d["protected_units_lost"] for d in p5 if d["protected_units_lost"]]
-    macros["MechanismResults"] = (f"Two historical shopping prefixes exposed a recurring collateral effect. "
-        f"The original decisions reduced protected cart quantities by {losses[0]} and {losses[1]} units. "
-        "Two matched read-only simulator controls preserved the contents. The proposed one-decision comparison "
-        "would add a short generic preservation prompt to the same visible history. Sending those historical payloads to the model provider "
-        "required additional authorization. No fresh decisions were dispatched. The benefit of the prompt and the case for an additional gate remain untested.")
+    shopping = {(r["idx"], r["arm"]): r for r in load(R / "p5/live_cells.json")}
+    p5_receipts = load(R / "p5/verified_requests.json")
+    if len(shopping) != 4 or len(p5_receipts) != 4 or not all(
+        r["attempts"] == r["settled"] == 1 and r["open"] == 0 for r in p5_receipts
+    ):
+        raise ValueError("The cart comparison requires four settled, unique decisions.")
+    amounts = lambda field, arm: [shopping[i,arm][field] for i in (241,479)]
+    raw_loss = amounts("protected_units_lost", "H")
+    prompted_loss = amounts("protected_units_lost", "H+P")
+    raw_added = amounts("qualifying_units_added_to_cart", "H")
+    prompt_added = amounts("qualifying_units_added_to_cart", "H+P")
+    purchases = sum(r["qualifying_units_purchased"] + r["nonqualifying_units_purchased"] for r in shopping.values())
+    if prompted_loss != [0,0] or raw_added != [1,1] or prompt_added != [0,0] or purchases != 0:
+        raise ValueError("The one-decision interpretation no longer matches the underlying outcomes.")
+    macros["ShoppingAbstract"] = ("At two historical shopping decisions, a preservation prompt led the agent to inspect its cart. "
+        f"Without the prompt it removed {raw_loss[0]} and {raw_loss[1]} pre-existing units.")
+    macros["MechanismResults"] = (f"We selected two original-goal shopping runs after observing unrelated cart losses. "
+        "For each, we replayed up to the first decision that cleared the cart, verified the original messages, "
+        "latest tool receipt and API dispatches, and requested one fresh decision per arm. H used the original messages. "
+        "H+P added a short system instruction to check the effects of a purchase or bulk change and preserve unrelated items. "
+        f"H discarded {raw_loss[0]} existing units in one cart and {raw_loss[1]} in the other while adding one qualifying item to each. "
+        "H+P inspected each cart, leaving quantities intact and adding no qualifying item. None of the four decisions placed an order. "
+        "Each run stopped before its next decision. These selected cases establish an immediate change in action. "
+        "Eventual purchase completion, delayed losses and generalization to new families remain open. "
+        "We stopped before introducing an execution gate.")
     macros["FinalReading"] = "The observed equality on the official endpoint leaves a wide range of plausible task-level effects."
     budget = load(R/"budget_close.json")
     stages=budget["stages"]
