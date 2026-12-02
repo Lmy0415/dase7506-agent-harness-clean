@@ -253,10 +253,14 @@ def data():
     if not all(r["tool"] == "search_campus_resources" and r["explicit_empty_or_no_match"] for _, r in runs):
         raise ValueError("The loop description requires campus resource searches returning no matches.")
     lengths = " and ".join(str(n) for n in sorted(r["decisions"] for cohort, r in runs if cohort == "holdout"))
+    followup = load(external/"acb_loop_followup.json")["cases"]
+    [listing] = [r for r in followup if r["visible_request_for_any_or_all_campus_resources"]]
     macros["ExternalLoops"] = (
         f"One discovery conversation contained {discovery['maximum_run_in_cohort']} consecutive identical campus-resource queries with the same no-match response. "
         f"Among {holdout['frozen_cases']} further conversations selected from previously unused goal sequences, "
         f"{holdout['cases_with_loop']} contained the same loop, with {lengths} consecutive queries. "
+        f"In the longest run the user wanted a list of any resources. Removing the literal filter returned "
+        f"{listing['unfiltered_results']} directory entries in the native environment. Whether the list would satisfy the other two requests was unclear. "
         f"The {remaining['remaining_ids']} remaining education IDs add {remaining['unseen_ordered_goals']} new ordered goals. "
         f"None of their {remaining['unseen_joint_templates']} new goal--tool templates prescribes this search. "
         "A prompt to reconsider an unchanged result remains a candidate. Its effect on task completion or cost has yet to be tested.")

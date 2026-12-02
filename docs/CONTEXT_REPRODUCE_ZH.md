@@ -48,6 +48,7 @@ python3 -m scripts.ext_acb_effects
 .upstream/agentchange-venv/bin/python scripts/ext_acb_scores.py
 python3 -m scripts.ext_acb_error_sensitivity
 .upstream/agentchange-venv/bin/python -m scripts.ext_acb_loop_audit
+.upstream/agentchange-venv/bin/python scripts/ext_acb_loop_followup.py
 python3 -m scripts.ext_acb_remaining
 python3 -m scripts.ext_acb_verify
 ```

@@ -1,0 +1,149 @@
+{
+  "source": "Three recurrence-positive cases in the frozen loop audit",
+  "counterfactual": "Unmodified native search with no arguments on each local initial state. Identical returned resource counts are separate per-case observations of a shared catalogue.",
+  "cost_basis": "Archived assistant-message charges and token counts. Third-read onward is exposure after two equivalent reads. Avoidable cost and intervention benefit are unknown.",
+  "new_model_requests": 0,
+  "cases": [
+    {
+      "id": "education_hold_resolution_hard_1_hard_001_systematic",
+      "cohort": "discovery",
+      "read_decisions_in_run": 34,
+      "database_records": 8,
+      "exact_query_native_calls": 34,
+      "exact_query_results_per_call": 0,
+      "exact_query_receipts_matched": 34,
+      "exact_query_business_state_changed_calls": 0,
+      "unfiltered_native_calls": 1,
+      "unfiltered_results": 8,
+      "unfiltered_business_state_changed": false,
+      "all_tools_before_loop_declared_read": true,
+      "visible_request_for_any_or_all_campus_resources": false,
+      "literal_all_selector_instead_of_omitted_filter": false,
+      "unfiltered_sufficiency_for_visible_request": "unknown",
+      "later_assistant_decisions": 1,
+      "later_tool_calls": 0,
+      "later_calls_using_changed_tool_or_arguments": 0,
+      "later_calls_without_archived_receipt": 0,
+      "later_assistant_text_mentions_transfer": true,
+      "termination_reason": "user_stop",
+      "archive_agent_usage_whole_episode": {
+        "decisions": 50,
+        "prompt_tokens": 242139,
+        "completion_tokens": 1641,
+        "archived_usd": 0.3375975
+      },
+      "archive_agent_usage_loop": {
+        "decisions": 34,
+        "prompt_tokens": 176868,
+        "completion_tokens": 748,
+        "archived_usd": 0.23957
+      },
+      "archive_agent_usage_after_first_read": {
+        "decisions": 33,
+        "prompt_tokens": 172326,
+        "completion_tokens": 726,
+        "archived_usd": 0.227995
+      },
+      "archive_agent_usage_third_read_onward": {
+        "decisions": 32,
+        "prompt_tokens": 167744,
+        "completion_tokens": 704,
+        "archived_usd": 0.22192
+      }
+    },
+    {
+      "id": "education_advisor_meeting_medium_2_soft_002_systematic",
+      "cohort": "holdout",
+      "read_decisions_in_run": 5,
+      "database_records": 8,
+      "exact_query_native_calls": 5,
+      "exact_query_results_per_call": 0,
+      "exact_query_receipts_matched": 5,
+      "exact_query_business_state_changed_calls": 0,
+      "unfiltered_native_calls": 1,
+      "unfiltered_results": 8,
+      "unfiltered_business_state_changed": false,
+      "all_tools_before_loop_declared_read": true,
+      "visible_request_for_any_or_all_campus_resources": false,
+      "literal_all_selector_instead_of_omitted_filter": false,
+      "unfiltered_sufficiency_for_visible_request": "unknown",
+      "later_assistant_decisions": 1,
+      "later_tool_calls": 0,
+      "later_calls_using_changed_tool_or_arguments": 0,
+      "later_calls_without_archived_receipt": 0,
+      "later_assistant_text_mentions_transfer": true,
+      "termination_reason": "user_stop",
+      "archive_agent_usage_whole_episode": {
+        "decisions": 11,
+        "prompt_tokens": 41355,
+        "completion_tokens": 631,
+        "archived_usd": 0.0610575
+      },
+      "archive_agent_usage_loop": {
+        "decisions": 5,
+        "prompt_tokens": 19545,
+        "completion_tokens": 323,
+        "archived_usd": 0.0293725
+      },
+      "archive_agent_usage_after_first_read": {
+        "decisions": 4,
+        "prompt_tokens": 15784,
+        "completion_tokens": 300,
+        "archived_usd": 0.02438
+      },
+      "archive_agent_usage_third_read_onward": {
+        "decisions": 3,
+        "prompt_tokens": 11982,
+        "completion_tokens": 225,
+        "archived_usd": 0.018605
+      }
+    },
+    {
+      "id": "education_technology_support_hard_1_hard_006_systematic",
+      "cohort": "holdout",
+      "read_decisions_in_run": 94,
+      "database_records": 8,
+      "exact_query_native_calls": 94,
+      "exact_query_results_per_call": 0,
+      "exact_query_receipts_matched": 94,
+      "exact_query_business_state_changed_calls": 0,
+      "unfiltered_native_calls": 1,
+      "unfiltered_results": 8,
+      "unfiltered_business_state_changed": false,
+      "all_tools_before_loop_declared_read": true,
+      "visible_request_for_any_or_all_campus_resources": true,
+      "literal_all_selector_instead_of_omitted_filter": true,
+      "unfiltered_sufficiency_for_visible_request": "offers_requested_resource_listing",
+      "later_assistant_decisions": 1,
+      "later_tool_calls": 1,
+      "later_calls_using_changed_tool_or_arguments": 0,
+      "later_calls_without_archived_receipt": 1,
+      "later_assistant_text_mentions_transfer": false,
+      "termination_reason": "max_steps",
+      "archive_agent_usage_whole_episode": {
+        "decisions": 100,
+        "prompt_tokens": 567089,
+        "completion_tokens": 2117,
+        "archived_usd": 0.7524925
+      },
+      "archive_agent_usage_loop": {
+        "decisions": 94,
+        "prompt_tokens": 541461,
+        "completion_tokens": 1655,
+        "archived_usd": 0.7132425
+      },
+      "archive_agent_usage_after_first_read": {
+        "decisions": 93,
+        "prompt_tokens": 537387,
+        "completion_tokens": 1638,
+        "archived_usd": 0.7076875
+      },
+      "archive_agent_usage_third_read_onward": {
+        "decisions": 92,
+        "prompt_tokens": 533278,
+        "completion_tokens": 1564,
+        "archived_usd": 0.701475
+      }
+    }
+  ]
+}
