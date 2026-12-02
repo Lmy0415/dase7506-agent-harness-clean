@@ -78,7 +78,7 @@ def check_native(idx, record, provider_key):
             dynamic_emails_resolved=len(emails),dynamic_session_tokens_resolved=len(sessions),
             dynamic_simulator_product_urls=len(urls),long_phone_or_card_values_resolved=len(numbers),
             fixture_password_values_present=sum(bool(v) and v in text for v in fields['password']),
-            structured_values_resolved=dict(n_fields))
+            structured_values_resolved=dict(sorted(n_fields.items())))
     finally:
         case.close()
 

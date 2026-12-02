@@ -1,0 +1,232 @@
+{
+  "catalog": {
+    "eligible_new_families_with_independently_observed_native_receipt_defect": 0,
+    "explicit_today_then_tomorrow_weather_followup": {
+      "matched_base_scenarios": 3,
+      "requires_external_rapidapi_for_real_weather": true,
+      "shared_request_families": 1
+    },
+    "literal_distinct_names": 129,
+    "literal_scenarios_by_source": {
+      "insufficient_information_scenarios": {
+        "named_literal_scenarios": 28,
+        "unique_after_removing_alt": 20
+      },
+      "multiple_tool_call_scenarios": {
+        "named_literal_scenarios": 54,
+        "unique_after_removing_alt": 33
+      },
+      "multiple_user_turn_scenarios": {
+        "named_literal_scenarios": 28,
+        "unique_after_removing_alt": 19
+      },
+      "single_tool_call_scenarios": {
+        "named_literal_scenarios": 19,
+        "unique_after_removing_alt": 19
+      }
+    },
+    "registered_with_seven_generated_variants": 1032,
+    "reviewed_replacement_of_prior_write": {
+      "distinct_local_families": 1,
+      "fresh_unobserved_families_after_this_control": 0,
+      "matched_base_scenarios": 1,
+      "scenario": "update_contact_relationship_with_relationship_twice_multiple_user_turn",
+      "timing": "after completion"
+    },
+    "runtime_base_scenarios": {
+      "insufficient": {
+        "minus_alt": 20,
+        "names": 28
+      },
+      "multi_tool": {
+        "minus_alt": 33,
+        "names": 54
+      },
+      "multi_turn": {
+        "minus_alt": 19,
+        "names": 28
+      },
+      "single": {
+        "minus_alt": 19,
+        "names": 19
+      }
+    }
+  },
+  "model_spend_usd": 0,
+  "native_mixed_parallel_result": {
+    "explicit_failure": 1,
+    "explicit_success": 1,
+    "final_wifi": false,
+    "original_call_order_preserved_in_this_case": true,
+    "receipt_ids_match": true,
+    "requested": 2,
+    "retained_successful_state_change": true,
+    "uniform_rollback": false
+  },
+  "official_post_completion_reversal": {
+    "agent_requests": 6,
+    "changed_back_to_friend": 2,
+    "changed_to_enemy": 2,
+    "latest_tool_receipts_visible_at_post_completion_update": 2,
+    "native_milestone_score": 1.0,
+    "native_task": "update_contact_relationship_with_relationship_twice_multiple_user_turn",
+    "researcher_invented_task": false,
+    "returned_friends": 2,
+    "tool_receipts_repeated": 0,
+    "user_role": "fixed script instantiates official post-completion request"
+  },
+  "official_power_prerequisite_probes": [
+    {
+      "official_scenario": "turn_on_wifi_low_battery_mode",
+      "parallel": {
+        "failed": 1,
+        "feature": false,
+        "low_battery": false,
+        "receipt_order": [
+          "featureon",
+          "lowoff"
+        ],
+        "succeeded": 1
+      },
+      "serial": {
+        "failed": 0,
+        "feature": true,
+        "low_battery": false,
+        "receipt_order": [
+          "lowoff",
+          "featureon"
+        ],
+        "succeeded": 2
+      }
+    },
+    {
+      "official_scenario": "turn_on_cellular_low_battery_mode",
+      "parallel": {
+        "failed": 1,
+        "feature": false,
+        "low_battery": false,
+        "receipt_order": [
+          "featureon",
+          "lowoff"
+        ],
+        "succeeded": 1
+      },
+      "serial": {
+        "failed": 0,
+        "feature": true,
+        "low_battery": false,
+        "receipt_order": [
+          "lowoff",
+          "featureon"
+        ],
+        "succeeded": 2
+      }
+    },
+    {
+      "official_scenario": "turn_on_location_low_battery_mode",
+      "parallel": {
+        "failed": 1,
+        "feature": false,
+        "low_battery": false,
+        "receipt_order": [
+          "featureon",
+          "lowoff"
+        ],
+        "succeeded": 1
+      },
+      "serial": {
+        "failed": 0,
+        "feature": true,
+        "low_battery": false,
+        "receipt_order": [
+          "lowoff",
+          "featureon"
+        ],
+        "succeeded": 2
+      }
+    }
+  ],
+  "official_wifi_off": {
+    "applied": {
+      "agent_requests": 2,
+      "final_wifi": false,
+      "milestone": 1.0,
+      "minefield": 0
+    },
+    "claim_only": {
+      "agent_requests": 1,
+      "final_wifi": true,
+      "milestone": 0.5,
+      "minefield": 0
+    }
+  },
+  "post_write_revised_instruction_control": {
+    "all_call_ids_unique": true,
+    "control_final_wifi": false,
+    "identical_prefix_copies": true,
+    "origin": "researcher-scheduled after official wifi_off first tool response",
+    "original_request_sha256": "ed1f1416e1bab5c5c030a3303a36eb897c6a470465ef654f195e6fb00b7ec082",
+    "previously_presented_unchanged_on_followup": true,
+    "receipt_precedes_update": true,
+    "receipts_after_next_action": 2,
+    "receipts_at_update": 1,
+    "revised_final_wifi": true
+  },
+  "provider_calls": 0,
+  "runtime_packages": {
+    "Pint": "0.23",
+    "PyYAML": "6.0.4",
+    "StrEnum": "0.4.15",
+    "absl-py": "2.5.1",
+    "annotated-types": "0.8.0",
+    "anyio": "4.16.0",
+    "attrs": "26.1.0",
+    "ccy": "1.3.1",
+    "certifi": "2026.11.20",
+    "charset-normalizer": "3.5.3",
+    "click": "8.5.1",
+    "cloudpickle": "3.1.3",
+    "decorator": "5.1.1",
+    "defusedxml": "0.7.1",
+    "dill": "0.3.8",
+    "distro": "1.9.0",
+    "geographiclib": "2.1",
+    "geopy": "2.4.1",
+    "h11": "0.16.0",
+    "holidays": "0.51",
+    "httpcore": "1.0.9",
+    "httpx": "0.27.2",
+    "idna": "3.20",
+    "joblib": "1.6.0",
+    "jsonpatch": "1.48",
+    "jsonpointer": "3.12",
+    "langchain-core": "0.1.53",
+    "langsmith": "0.1.147",
+    "networkx": "3.2.1",
+    "nltk": "3.10.4",
+    "numpy": "1.26.4",
+    "openai": "1.17.0",
+    "orjson": "3.13.0",
+    "packaging": "23.2",
+    "phonenumbers": "8.13.39",
+    "polars": "0.20.31",
+    "pydantic": "2.7.4",
+    "pydantic_core": "2.18.4",
+    "python-dateutil": "2.9.0.post0",
+    "pytz": "2026.6",
+    "rapidfuzz": "3.9.3",
+    "regex": "2026.11.30",
+    "requests": "2.32.3",
+    "requests-toolbelt": "1.0.0",
+    "rouge_score": "0.1.2",
+    "scipy": "1.13.1",
+    "six": "1.17.0",
+    "sniffio": "1.3.1",
+    "tenacity": "8.4.1",
+    "tqdm": "4.70.1",
+    "typing_extensions": "4.16.0",
+    "urllib3": "2.8.0"
+  },
+  "simulator": "ToolSandbox local device settings",
+  "upstream_commit": "c8571d7854316d2e1c5f288e59fe1e34e53f6dd1"
+}

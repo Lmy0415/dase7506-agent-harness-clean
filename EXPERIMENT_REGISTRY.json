@@ -59,5 +59,16 @@
       "ledger_and_dispatch_check": "results/context_integrity/p5/verified_requests.json",
       "estimand": "One next decision on each of two previously observed collateral-loss cases, one draw per arm and case."
     }
+  },
+  "external_feasibility": {
+    "status": "completed_offline",
+    "candidates": [
+      "ToolSandbox",
+      "InterruptBench",
+      "DynaRev",
+      "AgentChangeBench"
+    ],
+    "model_requests": 0,
+    "report": "docs/EXTERNAL_FEASIBILITY_ZH.md"
   }
 }

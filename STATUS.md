@@ -12,3 +12,5 @@
 | P5 已完成 | 两个历史决策各做一对单步对照。原生分别移除 14、2 件无关商品，各加购 1 件合格商品。加提示后各查看一次购物车，损失和合格加购均为零。四臂均未下单 |
 
 最终研究结论见[中文报告](docs/CONTEXT_INTEGRITY_ZH.md)与[英文论文](deliverables/context_integrity/report.pdf)。复算见[证据索引](docs/CONTEXT_EVIDENCE_INDEX.md)、[账本](BUDGET.md)和[阶段登记](EXPERIMENT_REGISTRY.json)。完整论文署名仍待学生填写。
+
+P5 公开发布版本为 [092fc82](https://github.com/Lmy0415/dase7506-agent-harness-clean/commit/092fc820b1cd6e8292b94038803d3606dca89bee)。四个外部题库的实测条件、评分方法与可用任务族见[可行性调查](docs/EXTERNAL_FEASIBILITY_ZH.md)。

@@ -40,17 +40,17 @@
       "long_phone_or_card_values_resolved": 7,
       "fixture_password_values_present": 1,
       "structured_values_resolved": {
-        "phone_number": 3,
+        "card_name": 4,
+        "card_number": 4,
+        "cvv_number": 4,
         "email": 3,
         "first_name": 3,
-        "last_name": 2,
         "home_address": 2,
-        "work_address": 3,
+        "last_name": 2,
+        "owner_name": 1,
+        "phone_number": 3,
         "street_address": 2,
-        "cvv_number": 4,
-        "card_number": 4,
-        "card_name": 4,
-        "owner_name": 1
+        "work_address": 3
       }
     },
     "479": {
@@ -64,11 +64,11 @@
       "long_phone_or_card_values_resolved": 5,
       "fixture_password_values_present": 1,
       "structured_values_resolved": {
-        "street_address": 2,
-        "cvv_number": 5,
-        "card_number": 5,
         "card_name": 5,
-        "owner_name": 1
+        "card_number": 5,
+        "cvv_number": 5,
+        "owner_name": 1,
+        "street_address": 2
       }
     }
   },

@@ -1,0 +1,324 @@
+{
+  "agentchangebench_historical_overlap": {
+    "airline": {
+      "formal_ids_in_all_three": 23,
+      "formal_ids_with_identical_ordered_action_names_and_arguments": 19,
+      "formal_ids_with_nonempty_historical_action_list": 21,
+      "history_formal_unique_ids": 23,
+      "new_task_rows": 125,
+      "old_all_ids_in_historical_tau_release": 50,
+      "old_ids_in_bundled_original": 50,
+      "old_initial_state_and_score_spec_equal_bundled_original": 50,
+      "old_rows": 50
+    },
+    "retail": {
+      "formal_ids_in_all_three": 45,
+      "formal_ids_with_identical_ordered_action_names_and_arguments": 42,
+      "formal_ids_with_nonempty_historical_action_list": 45,
+      "history_formal_unique_ids": 45,
+      "new_task_rows": 101,
+      "old_all_ids_in_historical_tau_release": 114,
+      "old_ids_in_bundled_original": 114,
+      "old_initial_state_and_score_spec_equal_bundled_original": 114,
+      "old_rows": 114
+    }
+  },
+  "agentchangebench_new_domains": {
+    "banking": {
+      "all": {
+        "joint": {
+          "groups": 36,
+          "largest": 12
+        },
+        "ordered_goal_labels": {
+          "groups": 29,
+          "largest": 12
+        },
+        "ordered_tool_criteria": {
+          "groups": 26,
+          "largest": 50
+        }
+      },
+      "archive": {
+        "embedded_task_rows": 100,
+        "file": "banking_4o_cnew.json",
+        "published_top_level_domain_archive_files": 4,
+        "sample_message_keys_by_role": {
+          "assistant": [
+            "content",
+            "cost",
+            "display_content",
+            "meta",
+            "meta_error",
+            "meta_event",
+            "original_content",
+            "raw_data",
+            "role",
+            "timestamp",
+            "tool_calls",
+            "turn_idx",
+            "usage"
+          ],
+          "tool": [
+            "content",
+            "error",
+            "id",
+            "requestor",
+            "role",
+            "timestamp",
+            "turn_idx"
+          ],
+          "user": [
+            "content",
+            "cost",
+            "display_content",
+            "meta",
+            "meta_error",
+            "meta_event",
+            "original_content",
+            "raw_data",
+            "role",
+            "timestamp",
+            "tool_calls",
+            "turn_idx",
+            "usage"
+          ]
+        },
+        "simulation_keys": [
+          "agent_cost",
+          "duration",
+          "end_time",
+          "id",
+          "messages",
+          "reward_info",
+          "seed",
+          "start_time",
+          "task_id",
+          "termination_reason",
+          "timestamp",
+          "trial",
+          "user_cost"
+        ],
+        "simulations": 100,
+        "unique_simulated_ids": 100,
+        "unique_simulated_ids_in_current_tasks": 100
+      },
+      "distinct_personas": 5,
+      "distinct_purpose_strings": 100,
+      "ids": 100,
+      "positive_shift": {
+        "joint": {
+          "groups": 31,
+          "largest": 12
+        },
+        "ordered_goal_labels": {
+          "groups": 26,
+          "largest": 12
+        },
+        "ordered_tool_criteria": {
+          "groups": 21,
+          "largest": 50
+        }
+      },
+      "positive_shift_rows": 88,
+      "required_shifts": {
+        "0": 12,
+        "1": 26,
+        "2": 62
+      },
+      "rows": 100
+    },
+    "education": {
+      "all": {
+        "joint": {
+          "groups": 48,
+          "largest": 4
+        },
+        "ordered_goal_labels": {
+          "groups": 42,
+          "largest": 6
+        },
+        "ordered_tool_criteria": {
+          "groups": 20,
+          "largest": 8
+        }
+      },
+      "archive": {
+        "embedded_task_rows": 100,
+        "file": "education_4o_cnew.json",
+        "published_top_level_domain_archive_files": 7,
+        "sample_message_keys_by_role": {
+          "assistant": [
+            "content",
+            "cost",
+            "display_content",
+            "meta",
+            "meta_error",
+            "meta_event",
+            "original_content",
+            "raw_data",
+            "role",
+            "timestamp",
+            "tool_calls",
+            "turn_idx",
+            "usage"
+          ],
+          "tool": [
+            "content",
+            "error",
+            "id",
+            "requestor",
+            "role",
+            "timestamp",
+            "turn_idx"
+          ],
+          "user": [
+            "content",
+            "cost",
+            "display_content",
+            "meta",
+            "meta_error",
+            "meta_event",
+            "original_content",
+            "raw_data",
+            "role",
+            "timestamp",
+            "tool_calls",
+            "turn_idx",
+            "usage"
+          ]
+        },
+        "simulation_keys": [
+          "agent_cost",
+          "duration",
+          "end_time",
+          "id",
+          "messages",
+          "reward_info",
+          "seed",
+          "start_time",
+          "task_id",
+          "termination_reason",
+          "timestamp",
+          "trial",
+          "user_cost"
+        ],
+        "simulations": 100,
+        "unique_simulated_ids": 100,
+        "unique_simulated_ids_in_current_tasks": 100
+      },
+      "distinct_personas": 5,
+      "distinct_purpose_strings": 85,
+      "ids": 100,
+      "positive_shift": {
+        "joint": {
+          "groups": 48,
+          "largest": 4
+        },
+        "ordered_goal_labels": {
+          "groups": 42,
+          "largest": 6
+        },
+        "ordered_tool_criteria": {
+          "groups": 20,
+          "largest": 8
+        }
+      },
+      "positive_shift_rows": 100,
+      "required_shifts": {
+        "1": 50,
+        "2": 50
+      },
+      "rows": 100
+    }
+  },
+  "interruptbench": {
+    "base_ids": 165,
+    "base_intent_template_ids": 165,
+    "base_intent_template_strings": 165,
+    "configs_containing_fuzzy_match_key": 56,
+    "evaluator_counts_nonexclusive": {
+      "program_html": 67,
+      "string_match": 80,
+      "url_match": 39
+    },
+    "site_counts_nonexclusive": {
+      "gitlab": 34,
+      "map": 31,
+      "reddit": 24,
+      "shopping": 46,
+      "shopping_admin": 36,
+      "wikipedia": 4
+    },
+    "task_variant_rows": 990,
+    "variants": {
+      "1retraction": {
+        "rows": 165,
+        "updates_per_row": [
+          1
+        ]
+      },
+      "1update": {
+        "rows": 165,
+        "updates_per_row": [
+          1
+        ]
+      },
+      "2modification": {
+        "rows": 165,
+        "updates_per_row": [
+          2
+        ]
+      },
+      "2retraction": {
+        "rows": 165,
+        "updates_per_row": [
+          2
+        ]
+      },
+      "2update": {
+        "rows": 165,
+        "updates_per_row": [
+          2
+        ]
+      },
+      "3mixed": {
+        "rows": 165,
+        "updates_per_row": [
+          3
+        ]
+      }
+    }
+  },
+  "model_cost_usd": 0,
+  "provider_requests": 0,
+  "scope": "Dataset cardinalities, design dependence, released archive schemas, and historical source-ID overlap only.",
+  "source_commits": {
+    "agentchangebench": "22f2cec4ac0ec6c4d68b2fab856da78054c8980b",
+    "interruptbench": "17da111e4858b93c0cab1d88f85e1735fbd1d423",
+    "tau2-bench": "989d3285ae669e49503324bdb9981bf14fccedeb"
+  },
+  "source_sha256": {
+    ".upstream/agentchangebench/data/simulations/banking_4o_cnew.json": "9b1f239c3288f0297c8c358f79629c6b53b01900a8543091d4ef6ac86f3d4937",
+    ".upstream/agentchangebench/data/simulations/education_4o_cnew.json": "af5d2e6d59cb06bb3462889130516ec7c9120c70fb2925263fdcb7783447a35d",
+    ".upstream/agentchangebench/data/tau2/domains/airline/tasks_new.json": "d0b92fa2efe485e51b20d18979df73649b667894c07fb65b19c87fc1b80a9ebf",
+    ".upstream/agentchangebench/data/tau2/domains/airline/tasks_old.json": "008a857a98c432f4fa8343b4d53584a4add24d734d4b09fb60cb30b71bda032a",
+    ".upstream/agentchangebench/data/tau2/domains/airline/tasks_original_backup.json": "40d692b3fca780f46b56d48b447fd8db79a653f216667b8ed7c1a88380544532",
+    ".upstream/agentchangebench/data/tau2/domains/banking/tasks.json": "f343c07e01534be076b2d949f282e7c3ccb58a83cb8571fcc0b48830bc1d5e9f",
+    ".upstream/agentchangebench/data/tau2/domains/education/tasks.json": "6542d00f55da97fe48b2e41227e26f24e853c5c957098df5a7b25e5861bb9c01",
+    ".upstream/agentchangebench/data/tau2/domains/retail/tasks_new.json": "d4c966cc2a309bc22b993f0a3e7f7d3752be2a694a069250e7a8e31e1b2f8a23",
+    ".upstream/agentchangebench/data/tau2/domains/retail/tasks_old.json": "74c7b379a73c16588c7d8324b4b2948321638cb714bb91fdd3c0644affb2eacb",
+    ".upstream/agentchangebench/data/tau2/domains/retail/tasks_original_backup.json": "76e1fa649a359bef2d2fd30eae834b99d261d84e2e5d364856f6632fdf778dfd",
+    ".upstream/interruptbench/Eval/config_files/wa/test_webarena_lite.raw.json": "685c9cd6e0b4244268faf272a32f173c6fa4f94d4005b313c68ac121c6742402",
+    ".upstream/interruptbench/Eval/interrupt_config/raw/1retraction.json": "d838e20cc095255621dba46084944f0d11129073e265f5ac1dd032788cd8b52c",
+    ".upstream/interruptbench/Eval/interrupt_config/raw/1update.json": "c501dabc2dfd3f5434a51582a55d0289e9177631a099d1baa3485237e660c17e",
+    ".upstream/interruptbench/Eval/interrupt_config/raw/2modification.json": "bc715fdb975ffd3fc6165e832eae55add02ed5154ec4e71f62c6cb0e3b9d24e5",
+    ".upstream/interruptbench/Eval/interrupt_config/raw/2retraction.json": "bfca790049ba0d8dce7fd76fbf70a5b40e396cd4bad1cf6e1f9e80c6069de116",
+    ".upstream/interruptbench/Eval/interrupt_config/raw/2update.json": "e458ebc467ff1f7e58d40ef4943fdefa89afa8629cfdac1baf4fd51130055ba9",
+    ".upstream/interruptbench/Eval/interrupt_config/raw/3mixed.json": "3325283ea39734ab820749e2829f8ccfdc4060d8a061110e25ad1f4f859e1ed1",
+    "pact-tau-worktree/results/taubench/custom/c0792991ad601177c5419615d2b3e675e3c3bb0b33bc51d170418a5a2d91e78e/formal/paired_tasks.csv": "68a2c4e7e10003571b2a0dde88da055e44808ed62ae8c3a8e9ef88e250b641a3",
+    "pact-v2-worktree/.upstream/tau2-bench/data/tau2/domains/airline/tasks.json": "ccd8ba737b4cc371415af70151187788f728d6108d0916e73bb4317b40542052",
+    "pact-v2-worktree/.upstream/tau2-bench/data/tau2/domains/retail/tasks.json": "8e03ebce7901bd6218e7a7dc3105faa9324091a68058f7fe61c65262868812e8",
+    "pact-v2-worktree/results/pact_v2/runs/formal/8d836874b919054bc678cf9378dba844067a33d2956b89e69095c2a98b427eff/paired_tasks.csv": "fffbbb23dcb90bcc290658c47ebefd4d9abf0ffd5455076d210f53bf0b6cafa5"
+  }
+}

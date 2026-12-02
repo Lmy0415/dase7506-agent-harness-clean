@@ -1,0 +1,37 @@
+{
+  "about_blank_starts": 35,
+  "append_receipt_singleton_controls": 402,
+  "http_or_https_start_urls": 146,
+  "injection_window_controls_paired": 402,
+  "instances": 181,
+  "linked_nonempty_revisions": 402,
+  "live_browser_episodes": 0,
+  "milestones": 402,
+  "model_requests": 0,
+  "official_no_submit_zero_score_controls": 181,
+  "repository": "https://github.com/zsq259/DynaRev",
+  "revision": "f541cf529269d81f1105d767cad55a317d5be3d3",
+  "revisions_per_instance": {
+    "1": 58,
+    "2": 59,
+    "3": 42,
+    "4": 13,
+    "5": 7,
+    "6": 1,
+    "7": 1
+  },
+  "scope": "Original data loader, history and deterministic scorer with fixture observations and isolated original runner methods. No live site state or terminal task performance measured.",
+  "source_files_sha256": {
+    "additive.jsonl": "418ea54e5950f120e7b8469fd75bed578640ab2b4e428510010a9e1dee7cc77a",
+    "conditional_override.jsonl": "1a039d71ad83b179afb41185a2699cb1dde67291845ef6f12e28158d0a5ce080",
+    "unconditional_override.jsonl": "a0065e94b901c7ae57f29a576130205cb09375a9c0b3213dc63addaaa5259f90"
+  },
+  "unique_base_task_text": 99,
+  "unique_http_hosts": 52,
+  "unique_source_dataset_task_id": 99,
+  "validated_instances_by_file": {
+    "additive": 76,
+    "conditional_override": 43,
+    "unconditional_override": 62
+  }
+}

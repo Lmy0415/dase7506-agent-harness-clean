@@ -1,0 +1,100 @@
+{
+  "agentchangebench": {
+    "final_serialized_roles": [
+      "system",
+      "user",
+      "assistant",
+      "tool",
+      "assistant",
+      "tool",
+      "tool",
+      "assistant",
+      "user"
+    ],
+    "real_archive_outcomes_examined": 0,
+    "revised_user_turn_last": true,
+    "tool_results_each_decision_by_call_id": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ]
+  },
+  "interruptbench": [
+    {
+      "action_text_copies": [],
+      "actions_dispatched": 0,
+      "earlier_observation_copies": [],
+      "first_prior_action_message_index": null,
+      "k": 0,
+      "latest_observation_copies": 1,
+      "latest_observation_message_index": 1,
+      "mode": "append",
+      "original_intent_copies": 1,
+      "revised_intent_copies": 1,
+      "revised_intent_message_index": 1,
+      "source_trajectory_state_count": 1
+    },
+    {
+      "action_text_copies": [
+        1,
+        1
+      ],
+      "actions_dispatched": 2,
+      "earlier_observation_copies": [
+        0,
+        0
+      ],
+      "first_prior_action_message_index": 2,
+      "k": 2,
+      "latest_observation_copies": 1,
+      "latest_observation_message_index": 5,
+      "mode": "append",
+      "original_intent_copies": 1,
+      "revised_intent_copies": 1,
+      "revised_intent_message_index": 1,
+      "source_trajectory_state_count": 3
+    },
+    {
+      "action_text_copies": [
+        1,
+        1
+      ],
+      "actions_dispatched": 2,
+      "earlier_observation_copies": [
+        0,
+        0
+      ],
+      "first_prior_action_message_index": 2,
+      "k": 2,
+      "latest_observation_copies": 1,
+      "latest_observation_message_index": 5,
+      "mode": "replace",
+      "original_intent_copies": 0,
+      "revised_intent_copies": 1,
+      "revised_intent_message_index": 1,
+      "source_trajectory_state_count": 3
+    }
+  ],
+  "model_cost_usd": 0,
+  "provider_requests": 0,
+  "reviewed_source_sha256": {
+    "agentchangebench/src/tau2/agent/llm_agent.py": "5b5b404ae261f4cbaf5769cb7b3cec09a1442f28b5975bb72e4dc857ead03742",
+    "agentchangebench/src/tau2/utils/llm_utils.py": "20ebca369b6520fc3467d00654fba4f5ffa0c6d4a0f1e5324c88ff31a8dc2697",
+    "interruptbench/Eval/agent/prompts/jsons/p_webrl_chat_think.json": "d07a0e5c882582b651e877c041a51bb777070ba4eec02391f6ab8d407d12fc0a",
+    "interruptbench/Eval/agent/prompts/prompt_constructor.py": "e75d93054b646c239b794f9177f11f14d7540777d3f24f420f68edc70d17c984",
+    "interruptbench/Eval/run.py": "8d8c668efdc240ae2247425d99b49ae9360d29adab3ced9eeb6c038924086429"
+  },
+  "scope": "Synthetic replay and provider-input capture. No full browser, published episode audit, or model calls."
+}

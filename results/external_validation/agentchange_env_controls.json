@@ -1,0 +1,15 @@
+{
+  "banking_tools": 21,
+  "education_tools": 21,
+  "native_llm_agent_initial_state": true,
+  "native_bank_missing_card_error_unchanged": true,
+  "native_bank_card_lock_applied": true,
+  "native_replay_state_equal": true,
+  "native_action_evaluator_positive_negative": true,
+  "native_environment_evaluator_db_positive_negative": true,
+  "native_evaluate_simulation_imported": true,
+  "education_change_major_mutated_db": false,
+  "education_missing_student_content_error": true,
+  "education_missing_student_error_flag": false,
+  "paid_calls": 0
+}
