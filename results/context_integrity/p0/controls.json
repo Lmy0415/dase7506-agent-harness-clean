@@ -1,0 +1,20 @@
+{
+  "zero_action_failed": 45,
+  "controls": {
+    "missing_downloads_counterfactual": {
+      "rows_added_in_memory": 16,
+      "semantic_checks_pass": true
+    },
+    "blank_note_counterfactual": {
+      "title_preserved": true,
+      "content_assertion_pass": false
+    }
+  },
+  "endpoint_counts": {
+    "agree": 59,
+    "effect_complete_without_finish": 3,
+    "false_positive": 5,
+    "false_negative": 17,
+    "uncertain": 6
+  }
+}

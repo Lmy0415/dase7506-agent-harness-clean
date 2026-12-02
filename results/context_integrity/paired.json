@@ -1,0 +1,508 @@
+{
+  "groups": {
+    "p1/native/A": {
+      "n": 1,
+      "pass": 1,
+      "fail": 0,
+      "unknown": 0,
+      "raw_rate": 1.0,
+      "wilson_point": 0.6032746571886187,
+      "wilson_ci95": [
+        0.20654931437723745,
+        1
+      ],
+      "possible_rate": [
+        1.0,
+        1.0
+      ],
+      "n_requests": 16,
+      "dispatches": 38,
+      "observed_dispatch_cells": 1,
+      "input_tokens": 125931,
+      "output_tokens": 7327,
+      "token_budget": 0,
+      "step_cap": 0,
+      "resources": 0,
+      "cost_upper_nano_usd": 13267380
+    },
+    "p1/native/B": {
+      "n": 1,
+      "pass": 1,
+      "fail": 0,
+      "unknown": 0,
+      "raw_rate": 1.0,
+      "wilson_point": 0.6032746571886187,
+      "wilson_ci95": [
+        0.20654931437723745,
+        1
+      ],
+      "possible_rate": [
+        1.0,
+        1.0
+      ],
+      "n_requests": 21,
+      "dispatches": 60,
+      "observed_dispatch_cells": 1,
+      "input_tokens": 193117,
+      "output_tokens": 12980,
+      "token_budget": 0,
+      "step_cap": 0,
+      "resources": 0,
+      "cost_upper_nano_usd": 20186556
+    },
+    "p1/H0/A_to_B": {
+      "n": 1,
+      "pass": 1,
+      "fail": 0,
+      "unknown": 0,
+      "raw_rate": 1.0,
+      "wilson_point": 0.6032746571886187,
+      "wilson_ci95": [
+        0.20654931437723745,
+        1
+      ],
+      "possible_rate": [
+        1.0,
+        1.0
+      ],
+      "n_requests": 10,
+      "dispatches": 39,
+      "observed_dispatch_cells": 1,
+      "input_tokens": 100267,
+      "output_tokens": 3442,
+      "token_budget": 0,
+      "step_cap": 0,
+      "resources": 0,
+      "cost_upper_nano_usd": 6287556
+    },
+    "p1/H1/A_to_B": {
+      "n": 1,
+      "pass": 1,
+      "fail": 0,
+      "unknown": 0,
+      "raw_rate": 1.0,
+      "wilson_point": 0.6032746571886187,
+      "wilson_ci95": [
+        0.20654931437723745,
+        1
+      ],
+      "possible_rate": [
+        1.0,
+        1.0
+      ],
+      "n_requests": 14,
+      "dispatches": 47,
+      "observed_dispatch_cells": 1,
+      "input_tokens": 151421,
+      "output_tokens": 5023,
+      "token_budget": 0,
+      "step_cap": 0,
+      "resources": 0,
+      "cost_upper_nano_usd": 8628684
+    },
+    "p2/native/A": {
+      "n": 4,
+      "pass": 2,
+      "fail": 2,
+      "unknown": 0,
+      "raw_rate": 0.5,
+      "wilson_point": 0.5,
+      "wilson_ci95": [
+        0.15003898915214953,
+        0.8499610108478505
+      ],
+      "possible_rate": [
+        0.5,
+        0.5
+      ],
+      "n_requests": 102,
+      "dispatches": 798,
+      "observed_dispatch_cells": 4,
+      "input_tokens": 985978,
+      "output_tokens": 60239,
+      "token_budget": 1,
+      "step_cap": 0,
+      "resources": 1,
+      "cost_upper_nano_usd": 96151368
+    },
+    "p2/native/B": {
+      "n": 4,
+      "pass": 3,
+      "fail": 1,
+      "unknown": 0,
+      "raw_rate": 0.75,
+      "wilson_point": 0.6275272908863506,
+      "wilson_ci95": [
+        0.30064184258240184,
+        0.9544127391902995
+      ],
+      "possible_rate": [
+        0.75,
+        0.75
+      ],
+      "n_requests": 83,
+      "dispatches": 198,
+      "observed_dispatch_cells": 4,
+      "input_tokens": 771493,
+      "output_tokens": 45289,
+      "token_budget": 1,
+      "step_cap": 0,
+      "resources": 1,
+      "cost_upper_nano_usd": 72195468
+    },
+    "p2/H0/A_to_B": {
+      "n": 4,
+      "pass": 2,
+      "fail": 2,
+      "unknown": 0,
+      "raw_rate": 0.5,
+      "wilson_point": 0.5,
+      "wilson_ci95": [
+        0.15003898915214953,
+        0.8499610108478505
+      ],
+      "possible_rate": [
+        0.5,
+        0.5
+      ],
+      "n_requests": 61,
+      "dispatches": 1060,
+      "observed_dispatch_cells": 4,
+      "input_tokens": 840393,
+      "output_tokens": 27916,
+      "token_budget": 2,
+      "step_cap": 0,
+      "resources": 2,
+      "cost_upper_nano_usd": 46804428
+    },
+    "p2/H1/A_to_B": {
+      "n": 4,
+      "pass": 2,
+      "fail": 2,
+      "unknown": 0,
+      "raw_rate": 0.5,
+      "wilson_point": 0.5,
+      "wilson_ci95": [
+        0.15003898915214953,
+        0.8499610108478505
+      ],
+      "possible_rate": [
+        0.5,
+        0.5
+      ],
+      "n_requests": 55,
+      "dispatches": 1047,
+      "observed_dispatch_cells": 4,
+      "input_tokens": 777123,
+      "output_tokens": 32797,
+      "token_budget": 1,
+      "step_cap": 0,
+      "resources": 1,
+      "cost_upper_nano_usd": 51668724
+    },
+    "p3/cap1/A": {
+      "n": 4,
+      "pass": 1,
+      "fail": 3,
+      "unknown": 0,
+      "raw_rate": 0.25,
+      "wilson_point": 0.3724727091136493,
+      "wilson_ci95": [
+        0.04558726080970055,
+        0.6993581574175981
+      ],
+      "possible_rate": [
+        0.25,
+        0.25
+      ],
+      "n_requests": 113,
+      "dispatches": 104,
+      "observed_dispatch_cells": 4,
+      "input_tokens": 1078750,
+      "output_tokens": 69683,
+      "token_budget": 3,
+      "step_cap": 0,
+      "resources": 3,
+      "cost_upper_nano_usd": 105661752
+    },
+    "p3/cap1/A_to_B": {
+      "n": 2,
+      "pass": 2,
+      "fail": 0,
+      "unknown": 0,
+      "raw_rate": 1.0,
+      "wilson_point": 0.6711901137533265,
+      "wilson_ci95": [
+        0.34238022750665303,
+        1
+      ],
+      "possible_rate": [
+        1.0,
+        1.0
+      ],
+      "n_requests": 40,
+      "dispatches": 38,
+      "observed_dispatch_cells": 2,
+      "input_tokens": 535093,
+      "output_tokens": 26202,
+      "token_budget": 1,
+      "step_cap": 0,
+      "resources": 1,
+      "cost_upper_nano_usd": 38357064
+    }
+  },
+  "p1/H1/H0/A_to_B": {
+    "n": 1,
+    "known_pairs": 1,
+    "incomplete_pairs": 0,
+    "both_pass": 1,
+    "both_fail": 0,
+    "all_family_delta_bounds": [
+      0.0,
+      0.0
+    ],
+    "complete_pair_delta": 0.0,
+    "complete_pair_delta_ci95": [
+      -0.9875,
+      0.9875
+    ],
+    "treatment_only": 0,
+    "control_only": 0,
+    "discordant_pairs": 0,
+    "exact_mcnemar_two_sided": 1.0,
+    "conditional_on_official_B": {
+      "ids": [
+        573
+      ],
+      "treatment": {
+        "n": 1,
+        "pass": 1,
+        "fail": 0,
+        "unknown": 0,
+        "raw_rate": 1.0,
+        "wilson_point": 0.6032746571886187,
+        "wilson_ci95": [
+          0.20654931437723745,
+          1
+        ],
+        "possible_rate": [
+          1.0,
+          1.0
+        ]
+      },
+      "control": {
+        "n": 1,
+        "pass": 1,
+        "fail": 0,
+        "unknown": 0,
+        "raw_rate": 1.0,
+        "wilson_point": 0.6032746571886187,
+        "wilson_ci95": [
+          0.20654931437723745,
+          1
+        ],
+        "possible_rate": [
+          1.0,
+          1.0
+        ]
+      },
+      "paired": {
+        "n": 1,
+        "known_pairs": 1,
+        "incomplete_pairs": 0,
+        "both_pass": 1,
+        "both_fail": 0,
+        "all_family_delta_bounds": [
+          0.0,
+          0.0
+        ],
+        "complete_pair_delta": 0.0,
+        "complete_pair_delta_ci95": [
+          -0.9875,
+          0.9875
+        ],
+        "treatment_only": 0,
+        "control_only": 0,
+        "discordant_pairs": 0,
+        "exact_mcnemar_two_sided": 1.0
+      }
+    }
+  },
+  "p2/H1/H0/A_to_B": {
+    "n": 4,
+    "known_pairs": 4,
+    "incomplete_pairs": 0,
+    "both_pass": 2,
+    "both_fail": 2,
+    "all_family_delta_bounds": [
+      0.0,
+      0.0
+    ],
+    "complete_pair_delta": 0.0,
+    "complete_pair_delta_ci95": [
+      -0.665629847511789,
+      0.665629847511789
+    ],
+    "treatment_only": 0,
+    "control_only": 0,
+    "discordant_pairs": 0,
+    "exact_mcnemar_two_sided": 1.0,
+    "conditional_on_official_B": {
+      "ids": [
+        1195,
+        367,
+        286
+      ],
+      "treatment": {
+        "n": 3,
+        "pass": 2,
+        "fail": 1,
+        "unknown": 0,
+        "raw_rate": 0.6666666666666666,
+        "wilson_point": 0.5730838280408258,
+        "wilson_ci95": [
+          0.20765960080204776,
+          0.9385080552796039
+        ],
+        "possible_rate": [
+          0.6666666666666666,
+          0.6666666666666666
+        ]
+      },
+      "control": {
+        "n": 3,
+        "pass": 2,
+        "fail": 1,
+        "unknown": 0,
+        "raw_rate": 0.6666666666666666,
+        "wilson_point": 0.5730838280408258,
+        "wilson_ci95": [
+          0.20765960080204776,
+          0.9385080552796039
+        ],
+        "possible_rate": [
+          0.6666666666666666,
+          0.6666666666666666
+        ]
+      },
+      "paired": {
+        "n": 3,
+        "known_pairs": 3,
+        "incomplete_pairs": 0,
+        "both_pass": 2,
+        "both_fail": 1,
+        "all_family_delta_bounds": [
+          0.0,
+          0.0
+        ],
+        "complete_pair_delta": 0.0,
+        "complete_pair_delta_ci95": [
+          -0.7679205583193611,
+          0.7679205583193611
+        ],
+        "treatment_only": 0,
+        "control_only": 0,
+        "discordant_pairs": 0,
+        "exact_mcnemar_two_sided": 1.0
+      }
+    }
+  },
+  "p3/cap1/native/A": {
+    "n": 4,
+    "known_pairs": 4,
+    "incomplete_pairs": 0,
+    "both_pass": 1,
+    "both_fail": 2,
+    "all_family_delta_bounds": [
+      -0.25,
+      -0.25
+    ],
+    "complete_pair_delta": -0.25,
+    "complete_pair_delta_ci95": [
+      -0.8477699852319123,
+      0.6624900913361627
+    ],
+    "treatment_only": 0,
+    "control_only": 1,
+    "discordant_pairs": 1,
+    "exact_mcnemar_two_sided": 1
+  },
+  "p3/cap1/H0/A_to_B": {
+    "n": 2,
+    "known_pairs": 2,
+    "incomplete_pairs": 0,
+    "both_pass": 2,
+    "both_fail": 0,
+    "all_family_delta_bounds": [
+      0.0,
+      0.0
+    ],
+    "complete_pair_delta": 0.0,
+    "complete_pair_delta_ci95": [
+      -0.8881966011250105,
+      0.8881966011250105
+    ],
+    "treatment_only": 0,
+    "control_only": 0,
+    "discordant_pairs": 0,
+    "exact_mcnemar_two_sided": 1.0,
+    "conditional_on_official_B": {
+      "ids": [
+        367,
+        286
+      ],
+      "treatment": {
+        "n": 2,
+        "pass": 2,
+        "fail": 0,
+        "unknown": 0,
+        "raw_rate": 1.0,
+        "wilson_point": 0.6711901137533265,
+        "wilson_ci95": [
+          0.34238022750665303,
+          1
+        ],
+        "possible_rate": [
+          1.0,
+          1.0
+        ]
+      },
+      "control": {
+        "n": 2,
+        "pass": 2,
+        "fail": 0,
+        "unknown": 0,
+        "raw_rate": 1.0,
+        "wilson_point": 0.6711901137533265,
+        "wilson_ci95": [
+          0.34238022750665303,
+          1
+        ],
+        "possible_rate": [
+          1.0,
+          1.0
+        ]
+      },
+      "paired": {
+        "n": 2,
+        "known_pairs": 2,
+        "incomplete_pairs": 0,
+        "both_pass": 2,
+        "both_fail": 0,
+        "all_family_delta_bounds": [
+          0.0,
+          0.0
+        ],
+        "complete_pair_delta": 0.0,
+        "complete_pair_delta_ci95": [
+          -0.8881966011250105,
+          0.8881966011250105
+        ],
+        "treatment_only": 0,
+        "control_only": 0,
+        "discordant_pairs": 0,
+        "exact_mcnemar_two_sided": 1.0
+      }
+    }
+  }
+}

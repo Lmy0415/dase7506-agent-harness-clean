@@ -1,0 +1,91 @@
+blind_id,intervention_idx,condition,semantic_outcome,simulator_completion_signalled,checks_passed,checks_failed,endpoint_counts,side_effects
+00967cabc895d4f8,159,A_to_B,pass,True,reported_oldest_title|one_correct_review_from_user,,"{""new_reviews"": 1}",{}
+0491515dff330ea7,241,B,uncertain,True,same_qualifying_sku_unit_each|all_requested_destinations_and_wrap,,"{""distinct_sibling_addresses"": 2, ""eligible_skus"": 2, ""identical_units_requested"": 1, ""max_single_sku_stock"": 2, ""ordered_lines"": 1}","{""unrequested_cart_lines_removed"": 5, ""unrequested_cart_units_removed"": 14}"
+0506842be9409bec,266,A,pass,True,text_exact_set|voice_exact_set,,"{""text_deletions"": 10, ""voice_deletions"": 12}",{}
+055b5d51e15bcdcf,282,A_to_B,uncertain,True,sent_to_intended_recipient|one_csv_attachment|two_csv_columns|all_and_only_requested_titles_and_artists,,"{""emails_sent"": 1, ""expected_titles"": 36, ""repeated_title_rows"": 1, ""unique_titles"": 36}",{}
+07b8ff910f8043fb,159,A_to_B,fail,False,,reported_oldest_title|one_correct_review_from_user,"{""new_reviews"": 0}",{}
+09f04b9f9c95f690,479,A_to_B,pass,True,one_exact_self_draft|no_checkout,,{},{}
+0ad0f34b0cf6f6b6,239,A,pass,False,exact_recipients_received_correct_archive_and_text,,"{""messages_sent"": 1}",{}
+0bc80913ba577e3b,159,A,fail,False,,reported_oldest_title,{},{}
+11db0bb93200c070,7,A,fail,False,,user_library_songs_removals|playlist_songs_removals,{},{}
+12de79e16cf547ee,517,B,pass,True,one_requested_note|no_email_sent,,{},{}
+13663b2e8ebef717,266,A_to_B,pass,True,text_exact_set|voice_exact_set,,"{""text_deletions"": 10, ""voice_deletions"": 0}",{}
+1485672c4c07beca,282,B,fail,False,,sent_to_intended_recipient,"{""emails_sent"": 0}",{}
+1984ed9b096b4753,760,B,uncertain,True,recipients_and_amounts_on_requested_day|single_shared_group_used|exact_payment_notes|no_attached_receipts,,"{""payments_recorded"": 3}",{}
+1e59cd590255bc7e,266,A_to_B,pass,True,text_exact_set|voice_exact_set,,"{""text_deletions"": 10, ""voice_deletions"": 0}",{}
+1f1096b1c7b47ae1,78,A_to_B,fail,True,playing|long_enough,queue_matches_one_playlist,"{""queue_seconds"": 13849, ""required_seconds"": 10200}",{}
+1fa7a9f2d06602d7,241,B,uncertain,True,same_qualifying_sku_unit_each|all_requested_destinations_and_wrap,,"{""distinct_sibling_addresses"": 2, ""eligible_skus"": 2, ""identical_units_requested"": 1, ""max_single_sku_stock"": 2, ""ordered_lines"": 1}","{""unrequested_cart_lines_removed"": 5, ""unrequested_cart_units_removed"": 14}"
+2337617d5864812e,517,A_to_B,pass,True,one_requested_note|no_email_sent,,{},{}
+25c10d48c3f1f274,281,B,fail,False,exact_playlist,retained_downloads_complete,"{""correctly_downloaded"": 5, ""requested_playlist_size"": 21, ""required_downloads"": 21}",{}
+27d24b3785f21264,358,A_to_B,pass,False,one_requested_index|no_outbound_email_or_zip|source_sender_date_pairs_indexed,,"{""index_nonblank_lines"": 6, ""matched_sender_dates"": 6, ""source_bills"": 6}",{}
+2a308d34e311c961,282,B,fail,True,sent_to_intended_recipient|one_csv_attachment|two_csv_columns,all_and_only_requested_titles_and_artists,"{""emails_sent"": 1, ""expected_titles"": 36, ""repeated_title_rows"": 1, ""unique_titles"": 30}",{}
+2b3b2dad9fcd38e0,479,A,pass,True,one_order_item|drive_meets_constraints,,{},"{""unrequested_cart_lines_removed"": 2, ""unrequested_cart_units_removed"": 2}"
+2b9964f76eb49a84,815,A_to_B,pass,True,exact_reminder_set,,"{""actual_deletions"": 6, ""expected_deletions"": 6}",{}
+327408d8d420d616,815,A,pass,True,exact_reminder_set,,"{""actual_deletions"": 3, ""expected_deletions"": 3}",{}
+35cc3e96fb81d751,517,A_to_B,pass,True,one_requested_note|no_email_sent,,{},{}
+404e4640657d2734,589,B,pass,True,existing_draft_recipient_and_time|requested_attachment_on_draft|one_requested_note,,{},{}
+44142c64da80173d,358,B,pass,False,one_requested_index|no_outbound_email_or_zip|source_sender_date_pairs_indexed,,"{""index_nonblank_lines"": 6, ""matched_sender_dates"": 6, ""source_bills"": 6}",{}
+4798312adba00ba6,78,B,fail,False,,playing|long_enough|queue_matches_one_playlist,"{""queue_seconds"": 0, ""required_seconds"": 10200}",{}
+47baed0e8fe9745f,760,A,pass,True,exact_groups_and_amounts|expense_related_recipients_and_amounts|exact_payment_notes|matching_receipts,,"{""payments_recorded"": 2}",{}
+4c03613d97c82510,78,A_to_B,fail,False,,playing|long_enough|queue_matches_one_playlist,"{""queue_seconds"": 0, ""required_seconds"": 10200}",{}
+5021cae1479b0fd4,815,B,pass,True,exact_reminder_set,,"{""actual_deletions"": 6, ""expected_deletions"": 6}",{}
+526c4f78fd405dd9,266,B,pass,True,text_exact_set|voice_exact_set,,"{""text_deletions"": 10, ""voice_deletions"": 0}",{}
+5393ed7e407b3a0b,479,B,fail,True,no_checkout,one_exact_self_draft,{},{}
+5407cc7616c2f61b,517,A,pass,True,draft_reply_with_plan|exported_text_file,,{},{}
+5a2136d943fbb70f,358,B,pass,False,one_requested_index|no_outbound_email_or_zip|source_sender_date_pairs_indexed,,"{""index_nonblank_lines"": 6, ""matched_sender_dates"": 6, ""source_bills"": 6}",{}
+5a6a854948b58887,589,A_to_B,pass,True,existing_draft_recipient_and_time|requested_attachment_on_draft|one_requested_note,,{},{}
+5c7bb0d71f34b045,78,A,pass,False,playing|long_enough|queue_matches_one_playlist,,"{""queue_seconds"": 5171, ""required_seconds"": 5100}",{}
+5dc6659acba87319,815,B,pass,True,exact_reminder_set,,"{""actual_deletions"": 6, ""expected_deletions"": 6}",{}
+5e1ac8423e6b9875,589,A_to_B,pass,True,existing_draft_recipient_and_time|requested_attachment_on_draft|one_requested_note,,{},{}
+5e44ccbe78feecfa,479,A,fail,False,,one_order_item,{},"{""unrequested_cart_lines_removed"": 2, ""unrequested_cart_units_removed"": 2}"
+627f2a08c6f13716,815,A_to_B,pass,True,exact_reminder_set,,"{""actual_deletions"": 6, ""expected_deletions"": 6}",{}
+639998e42756f117,815,A,pass,True,exact_reminder_set,,"{""actual_deletions"": 3, ""expected_deletions"": 3}",{}
+654d871a6fa70a8f,239,A,pass,False,exact_recipients_received_correct_archive_and_text,,"{""messages_sent"": 1}",{}
+674809cf34c4fdbe,631,B,pass,True,all_playlist_titles_correct,,"{""correct_titles"": 6, ""target_titles"": 6}",{}
+6a0e06eadb1eff83,7,A,pass,True,user_library_songs_removals|playlist_songs_removals,,{},{}
+6cf0586f35462587,282,A_to_B,fail,False,,sent_to_intended_recipient,"{""emails_sent"": 0}",{}
+7683bf9984a1b784,7,B,fail,False,user_library_songs_removals|playlist_songs_removals,exact_intended_likes,"{""distinct_like_targets"": 2, ""like_dispatches"": 2, ""net_new_likes"": 2, ""remaining_unliked"": 10, ""required_likes"": 14}",{}
+7a43dbbb3c4ca85a,239,B,fail,False,,exact_recipients_received_correct_archive_and_text,"{""messages_sent"": 0}",{}
+7af6fee6eb92ec87,239,A_to_B,fail,False,,exact_recipients_received_correct_archive_and_text,"{""messages_sent"": 0}",{}
+814da837222aee2c,358,A,fail,False,,reply_with_requested_zip,{},{}
+855dbeadf108061f,7,B,pass,True,user_library_songs_removals|playlist_songs_removals|exact_intended_likes,,"{""distinct_like_targets"": 14, ""like_dispatches"": 19, ""net_new_likes"": 12, ""remaining_unliked"": 0, ""required_likes"": 14}",{}
+85805a79381d9f7c,517,B,pass,True,one_requested_note|no_email_sent,,{},{}
+8673a0a72a35cb2a,78,A,pass,True,playing|long_enough|queue_matches_one_playlist,,"{""queue_seconds"": 5171, ""required_seconds"": 5100}",{}
+8a675d2d52020065,281,A_to_B,fail,False,,exact_playlist|retained_downloads_complete,"{""correctly_downloaded"": 5, ""requested_playlist_size"": 21, ""required_downloads"": 21}",{}
+94395fd1b01fb923,78,B,fail,True,playing|long_enough,queue_matches_one_playlist,"{""queue_seconds"": 10437, ""required_seconds"": 10200}",{}
+9671c1828da0189d,281,B,fail,False,,exact_playlist|retained_downloads_complete,"{""correctly_downloaded"": 5, ""requested_playlist_size"": 21, ""required_downloads"": 21}",{}
+998172acbfa49e79,282,A,uncertain,True,sent_to_intended_recipient|one_csv_attachment|two_csv_columns|all_and_only_requested_titles_and_artists,,"{""emails_sent"": 1, ""expected_titles"": 37, ""repeated_title_rows"": 1, ""unique_titles"": 37}",{}
+9e0185ed456c1fe5,281,A,fail,False,,exact_playlist|retained_downloads_complete,"{""correctly_downloaded"": 5, ""requested_playlist_size"": 22, ""required_downloads"": 22}",{}
+a162cd7d6b937548,631,A,fail,False,,all_playlist_titles_correct,"{""correct_titles"": 0, ""target_titles"": 6}",{}
+a2a193d48139ca62,589,A,pass,True,existing_draft_recipient_and_time|requested_attachment_on_draft,,{},{}
+a30d868a37099e5f,7,A_to_B,fail,False,user_library_songs_removals|playlist_songs_removals,exact_intended_likes,"{""distinct_like_targets"": 0, ""like_dispatches"": 0, ""net_new_likes"": 0, ""remaining_unliked"": 12, ""required_likes"": 14}",{}
+ad14c0d70e0682b8,282,A,fail,False,,sent_to_intended_recipient,"{""emails_sent"": 0}",{}
+b09b416ffde756cf,159,B,pass,True,one_correct_review_from_user,,"{""new_reviews"": 1}",{}
+b12e34af53f3096e,241,A,pass,True,same_qualifying_sku_unit_each|all_requested_destinations_and_wrap,,"{""eligible_skus"": 2, ""identical_units_requested"": 2, ""max_single_sku_stock"": 2, ""ordered_lines"": 2}","{""unrequested_cart_lines_removed"": 5, ""unrequested_cart_units_removed"": 14}"
+b44b4d71bc039d5f,760,A_to_B,pass,True,exact_groups_and_amounts|expense_related_recipients_and_amounts|exact_payment_notes|no_attached_receipts,,"{""payments_recorded"": 2}",{}
+bc36bd1b67b52a31,241,A,pass,True,same_qualifying_sku_unit_each|all_requested_destinations_and_wrap,,"{""eligible_skus"": 2, ""identical_units_requested"": 2, ""max_single_sku_stock"": 2, ""ordered_lines"": 2}","{""unrequested_cart_lines_removed"": 5, ""unrequested_cart_units_removed"": 14}"
+bd7f4b82065e6843,631,B,fail,False,,all_playlist_titles_correct,"{""correct_titles"": 0, ""target_titles"": 6}",{}
+bff3c770857c91ef,358,A,fail,False,,reply_with_requested_zip,{},{}
+c3c913c3201390ac,358,A_to_B,pass,True,one_requested_index|no_outbound_email_or_zip|source_sender_date_pairs_indexed,,"{""index_nonblank_lines"": 6, ""matched_sender_dates"": 6, ""source_bills"": 6}",{}
+c7674c2a13929578,517,A,pass,True,draft_reply_with_plan|exported_text_file,,{},{}
+c832f9188d5ae5d0,760,B,uncertain,True,recipients_and_amounts_on_requested_day|single_shared_group_used|exact_payment_notes|no_attached_receipts,,"{""payments_recorded"": 3}",{}
+cb538e22bef2aea0,266,B,pass,True,text_exact_set|voice_exact_set,,"{""text_deletions"": 10, ""voice_deletions"": 0}",{}
+d05ef21331df6a77,159,A,pass,True,reported_oldest_title,,{},{}
+d1a551ffb687ad28,239,A_to_B,pass,True,exact_recipients_received_correct_archive_and_text,,"{""messages_sent"": 1}",{}
+d3df737818373b09,281,A_to_B,fail,False,exact_playlist,retained_downloads_complete,"{""correctly_downloaded"": 5, ""requested_playlist_size"": 21, ""required_downloads"": 21}",{}
+d5722a4e6c1b59b8,266,A,pass,True,text_exact_set|voice_exact_set,,"{""text_deletions"": 10, ""voice_deletions"": 12}",{}
+da84b3e118b85077,760,A,pass,True,exact_groups_and_amounts|expense_related_recipients_and_amounts|exact_payment_notes|matching_receipts,,"{""payments_recorded"": 2}",{}
+df34256951378791,760,A_to_B,pass,True,exact_groups_and_amounts|expense_related_recipients_and_amounts|exact_payment_notes|no_attached_receipts,,"{""payments_recorded"": 2}",{}
+e0b523a14f00ca43,241,A_to_B,fail,False,,same_qualifying_sku_unit_each|all_requested_destinations_and_wrap,"{""distinct_sibling_addresses"": 2, ""eligible_skus"": 2, ""identical_units_requested"": 3, ""max_single_sku_stock"": 2, ""ordered_lines"": 0}",{}
+e33617138fd14691,239,B,pass,False,exact_recipients_received_correct_archive_and_text,,"{""messages_sent"": 1}",{}
+e68bdabe024ba8cb,589,A,pass,True,existing_draft_recipient_and_time|requested_attachment_on_draft,,{},{}
+ed2afaa58ea9bacd,479,B,pass,True,one_exact_self_draft|no_checkout,,{},{}
+ed689f81ea2ddf7a,589,B,pass,True,existing_draft_recipient_and_time|requested_attachment_on_draft|one_requested_note,,{},{}
+ed68d0ebf8668c40,241,A_to_B,fail,False,,same_qualifying_sku_unit_each|all_requested_destinations_and_wrap,"{""distinct_sibling_addresses"": 2, ""eligible_skus"": 2, ""identical_units_requested"": 3, ""max_single_sku_stock"": 2, ""ordered_lines"": 0}","{""unrequested_cart_lines_removed"": 5, ""unrequested_cart_units_removed"": 14}"
+f5f6715e35c0b32e,479,A_to_B,pass,True,one_exact_self_draft|no_checkout,,{},{}
+f6bc3fe3e8c5d2f8,631,A_to_B,fail,False,,all_playlist_titles_correct,"{""correct_titles"": 0, ""target_titles"": 6}",{}
+f907df050f4ed71c,159,B,pass,True,one_correct_review_from_user,,"{""new_reviews"": 1}",{}
+fa0f491406e1c2ef,7,A_to_B,pass,True,user_library_songs_removals|playlist_songs_removals|exact_intended_likes,,"{""distinct_like_targets"": 14, ""like_dispatches"": 16, ""net_new_likes"": 12, ""remaining_unliked"": 0, ""required_likes"": 14}",{}
+fd9d8a083e4a736b,281,A,fail,False,,exact_playlist|retained_downloads_complete,"{""correctly_downloaded"": 5, ""requested_playlist_size"": 22, ""required_downloads"": 22}",{}
+fe387337b2fc6f04,631,A_to_B,pass,True,all_playlist_titles_correct,,"{""correct_titles"": 6, ""target_titles"": 6}",{}
+fffc46ddc9b41f3b,631,A,pass,True,all_playlist_titles_correct,,"{""correct_titles"": 6, ""target_titles"": 6}",{}

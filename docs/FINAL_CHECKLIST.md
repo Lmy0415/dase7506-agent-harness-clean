@@ -81,3 +81,13 @@
 | 数据和复现入口 | [项目 README](../README.md) · [表格渲染脚本](../scripts/render_pact.py) · [构建脚本](../scripts/build_paper.py) · [核心矢量图](../paper/figures/commitment_arr.pdf) · [600 dpi PNG](../paper/figures/commitment_arr.png) · [绘图脚本](../scripts/plot_commitment_arr.py) |
 | GitHub 交付 | 最终归档提交通过快进同步到 Private `main`。本地和远端保留历史，核对两端最新提交 SHA 与文件树。 [GitHub main](https://github.com/Lmy0415/dase7506-agent-harness-clean/tree/main) |
 | 学生提交 | 在源码填入真实姓名、学号和单位后重新编译，核对课程系统内的提交要求和可能的额外 AI 声明表单，由学生正式上传。 |
+
+## Harness Diagnosis & Context Integrity（2026-12-02）
+
+- **来源与边界。** 在独立研究分支从用户指定的 0f87278 归档启动。主分支、两条 τ 实验工作区和官方复现工作区保留。当前官方代码/data 版本、依赖和恢复命令见[复核说明](CONTEXT_REPRODUCE_ZH.md)。
+- **真实实验。** 当前课题的新处理为 H0/H1，难度对照为共享 A/B。P1–P3 共有 26/26 个真实终态，四个正式家族全部核对真实执行前缀与模型输入。P3 六个新处理都有原生对照。收益、负结果、语义歧义与局限均保留。
+- **冻结与复现。** 开发与正式家族无重叠；9505103 固定正式处理与题单。[逐题数据](../results/context_integrity/cells.csv)可重算配对统计。独立脚本核对账本、模型请求/返回对数、冻结文件哈希和边界数据库。90 个历史终态、45 个空动作控制与两个反事实查验均有记录。
+- **费用与阻塞。** 本轮 515 个回执、峰价上界 0.459208980 USD，历史三笔未决继续占用额度。P4 缺少另一已授权模型。P5 精确历史载荷外发被自动审批拒绝，四笔预定付费决策未派发。两阶段的恢复条件分别在阶段登记和协议中。
+- **论文与交付。** [中文研究报告](CONTEXT_INTEGRITY_ZH.md)、[IEEE 论文](../deliverables/context_integrity/report.pdf)、[Overleaf ZIP](../deliverables/context_integrity/overleaf_project.zip)及[逐阶段证据](CONTEXT_EVIDENCE_INDEX.md)分开保存。原论文仍在既有位置。论文需要填写真实作者信息，尚未向课程提交。
+
+交付复核得到 70/70 项测试通过，P1–P3 模型请求与账本、冻结内容与数据库指纹全部匹配。可上传的两份 TeX 源文件与解包内容逐字节相同。PDF 为 6 页，已验证标准 IEEE 页式、图表、参考文献和 AI 披露。

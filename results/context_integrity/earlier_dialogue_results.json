@@ -1,0 +1,60 @@
+[
+  {
+    "domain": "Retail",
+    "commit": "75ad0d7b30c332aeeb715d4b131d00ae7484799a",
+    "source": "results/taubench/custom/c0792991ad601177c5419615d2b3e675e3c3bb0b33bc51d170418a5a2d91e78e/formal/method_summary.csv",
+    "source_sha256": "a9a67816c595b0c27d6504c1f01ab6e1c9cdc0441137b0f459d39db703fea1f6",
+    "methods": [
+      {
+        "method": "A",
+        "planned": 45,
+        "scored": 45,
+        "successes": 35
+      },
+      {
+        "method": "P",
+        "planned": 45,
+        "scored": 45,
+        "successes": 35
+      },
+      {
+        "method": "PACT",
+        "planned": 45,
+        "scored": 45,
+        "successes": 17
+      }
+    ]
+  },
+  {
+    "domain": "Airline",
+    "commit": "ae3ae056d18a82dfbe7b9f52d4747fd6a869335e",
+    "source": "results/pact_v2/runs/formal/8d836874b919054bc678cf9378dba844067a33d2956b89e69095c2a98b427eff/method_summary.csv",
+    "source_sha256": "8f2625756c7d7e0d8d469d201fc4e39f27eba37b64b2f982d6b367bc1b074b78",
+    "methods": [
+      {
+        "method": "A",
+        "planned": 46,
+        "scored": 44,
+        "successes": 23
+      },
+      {
+        "method": "P",
+        "planned": 46,
+        "scored": 46,
+        "successes": 34
+      },
+      {
+        "method": "V1",
+        "planned": 46,
+        "scored": 46,
+        "successes": 26
+      },
+      {
+        "method": "V2",
+        "planned": 46,
+        "scored": 46,
+        "successes": 25
+      }
+    ]
+  }
+]

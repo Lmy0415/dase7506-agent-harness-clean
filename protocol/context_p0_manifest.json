@@ -1,0 +1,41 @@
+{
+  "version": 2,
+  "study": "P0 retrospective historical diagnostic corpus",
+  "freeze_timing": "After audit, for replay provenance. Cases had been observed before this study.",
+  "archive_commit": "0f87278ba3921be73ff7b3536996a6788a152322",
+  "benchmark_commit": "7fe53126b93e8d3ef7e28bafbf8db6c6060e679e",
+  "budget_usd": 0,
+  "base_database_sha256": {
+    "admin.db": "2a54320b5c0f3e15ec42a91ff6d48a35c1b9402a439676fd83abe9cba6907ac9",
+    "amazon.db": "0f8c234176a2ee5c5ed76c88f433fee28d54c77053318a2cda4d8f3fc213a48d",
+    "api_docs.db": "f5c8cb85fce35ea0eab41833bea12b261f1dae637a0011a095026f08f98b6045",
+    "file_system.db": "6073413135b14fff3ea3a289574d04d9815ea257ebbc3083db25eb97b634846a",
+    "gmail.db": "069221ea55688e2e454840ac4915b7920848be1958ec2a8d45e0743f7bc48cef",
+    "phone.db": "cc4b9469902a874adae83ba73f88d3b96e650fbabb34119409f13710abe0a143",
+    "simple_note.db": "58bfe70a5272be257a07bac3508d17c1d657c431c9628038c21a7e955e9827ed",
+    "splitwise.db": "36c88eb0b56b9663a74cc8696b520175afe2dedad5c9c9b7fcbbc3135e7ca8a3",
+    "spotify.db": "75d993b87a603145eff54e8a399848ad3e91c5460082fc9225ce13770f8424a3",
+    "supervisor.db": "410f9388a56d356d50a91e3b42b47777cf8bf0fed86a8c2461f598d91c562072",
+    "todoist.db": "5470d42bbc9ba39467b279ac2eab62b1978efa3b48d116274438d7031f54fdbb",
+    "venmo.db": "a1198cedc5e87f44025f4af4a19ce8ec76ebdb6d0270daa776cc1b67811069f9"
+  },
+  "sources_sha256": {
+    "protocol/upstream_formal.json": "79583cbd612c9cb93baa91228b4834c17bb3128d5df2af71759a513d31f92fae",
+    "protocol/upstream_pilot.json": "fab77aa80b74fd249dca3d030fea5d83b24dcb552bd8c6a954be448cdf7c54c6",
+    "results/upstream_baseline/trace_manifest.csv": "57d53ebd3f020b28267078297e9430aef6ea8f7c33c5bf84dd821c90c58da1e6",
+    ".upstream/InterventionBench/data/appworld_interventions.jsonl": "4212365f457fda19dbb642888990e1dff2c63bb4a3724998d3ae2362a588a4c1",
+    ".upstream/appworld-src/src/appworld/apps/amazon/apis.py": "3ac6651b718426cb681cab86e2ba494f5712f542c58c5089f77df8103dd8a853"
+  },
+  "artifacts_sha256": {
+    "scripts/context_measurement_audit.py": "fa8203171fea7909c86d4e4647d2e0f9b8a917fc0926c1be13a5f2e6a25dddca",
+    "scripts/verify_context_measurement.py": "ced39324bcdceadd291e9e2503d83a46dfff1b3528f9f67dd1ba63a8bcbb9687",
+    "protocol/context_measurement_audit.md": "c3ab53d8c5842c702c10f777a34d1652f08a348d54a84cd08c9841968bd7f9cd",
+    "results/context_integrity/p0/blind_endpoints.csv": "a1057c640b6babaf8047f2bf39ffb9bda9f791e9afc1d7385889c76b195783f2",
+    "results/context_integrity/p0/controls.json": "6040f3dd05da8a76a738b1bb0ace6162c57843e5bd24881c7231cf86b9880acd",
+    "results/context_integrity/p0/evaluator_discrepancies.csv": "5cb97ff1446d7d02bc20365601ecfcc73f457792116ce0fb923a948033c3fb1d",
+    "results/context_integrity/p0/evidence_index.csv": "5136c27f9dfee2a98686177a0d43636fce08f646280d4db10163c4d84b79d965",
+    "results/context_integrity/p0/failure_taxonomy.csv": "b43bda96f0af731ed1cff5bfcf43cf989b40a97be4f3dffd067d19bfcd6c0f6f",
+    "results/context_integrity/p0/task_feasibility.csv": "f42db841523f211a3ddaaee3e7265ce62e630e6d4395a0f8dc48fd083a8336cf"
+  },
+  "v2_change": "General heading detection and generic application/applying word stems remove two case-specific fragments. All six public evidence, score and control files are byte identical to v1."
+}

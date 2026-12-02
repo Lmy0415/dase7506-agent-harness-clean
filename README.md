@@ -1,5 +1,7 @@
 # DASE7506 Final Project
 
+本研究分支的入口为[中文研究报告](docs/CONTEXT_INTEGRITY_ZH.md)、[英文 IEEE 论文](deliverables/context_integrity/report.pdf)和[阶段状态](STATUS.md)。冻结设置、逐题证据及恢复命令见[复核说明](docs/CONTEXT_REPRODUCE_ZH.md)。下文保留前一阶段的使用说明。
+
 **Status:** Research and engineering deliverables are complete. The paper awaits the students' author details and formal course submission.
 
 This project studies how an LLM agent revises an in-progress task when the user changes the goal. The continuations share AppWorld checkpoints. A separate condition starts from the initial state with the revised goal. See the [original protocol](PLAN.md), [V4 extension](DASE7506_Harness_Extension_V4.md), [final V5 protocol](DASE7506_Harness_V5_Final_Experiment.md), [PACT supplement](DASE7506_PACT_Novelty_Extension.md), and [progress log](PROGRESS.md).

@@ -9,6 +9,7 @@
 | 新仓库名 | `dase7506-agent-harness-clean` |
 | GitHub owner | `Lmy0415` |
 | 创建新私有远端仓库授权 | 用户于 2026-11-27 明确授权新建 `Lmy0415/dase7506-agent-harness-clean`，可见性必须为 Private |
+| 本阶段远端发布 | 2026-12-02 用户指定继续使用该现有仓库，推送前重查可见性，仅将脱敏研究交付推送至 research/harness-context-integrity。核验时为 PUBLIC。 |
 | API provider | DeepSeek 官方 API（`https://api.deepseek.com`），用户于 2026-11-27 指定 |
 | Model ID | `deepseek-flash`（官方当日对应 `DeepSeek-V4.1-Flash-1017`），非思考模式、原生工具调用。正式冻结前核对服务版本 |
 | API Key | `DEEPSEEK_API_KEY`，从本地环境变量或 Git 忽略的 `.env` 读取 |

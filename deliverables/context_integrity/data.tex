@@ -1,0 +1,51 @@
+\long\def\Agree{59}
+\long\def\FNeg{17}
+\long\def\FPos{5}
+\long\def\NoFinish{3}
+\long\def\Uncertain{6}
+\long\def\AuditN{90}
+\long\def\FeasibilityText{Across 45 task conditions, a saved trajectory witnessed completion in 33. Initial stock ruled out the requested outcome in 1 and feasibility remained uncertain in 11.}
+\long\def\HistBoundaryN{15}
+\long\def\HistActions{121}
+\long\def\HistBlocks{118}
+\long\def\StaleN{3}
+\long\def\MinChars{19}
+\long\def\MaxChars{18,320}
+\long\def\ReceiptRows{H0 & 2 & 0 & 0 \\
+H1 & 2 & 0 & 1 \\
+H2 & 1 & 1 & 0 \\
+H3 & 1 & 1 & 1 \\}
+\long\def\TauRows{Native & 35/45 & 23/44 \\
+Procedure prompt & 35/45 & 34/46 \\
+PACT V1 & 17/45 & 26/46 \\
+PACT V2 & --- & 25/46 \\}
+\long\def\PlanningHistory{In the historical 40-family comparison, direct continuation, full plan rewriting and local plan edits achieved strict success on 24/40, 21/40 and 24/40 tasks. On 9 additional families, direct continuation passed 4/9 and the structured update with an execution guard passed 3/9.}
+\long\def\PactHistory{On reused families, POST appropriate resolution rose from 2/12 with a procedure prompt to 7/12 with PACT. Completion of independently actionable work fell from 10/11 to 7/11.}
+\long\def\HistArchN{72}
+\long\def\NativeCalls{568}
+\long\def\NativeDispatch{3,376}
+\long\def\NativeStatus{7}
+\long\def\NativeSignals{9}
+\long\def\CustomCalls{790}
+\long\def\CustomDispatch{837}
+\long\def\CustomStatus{23}
+\long\def\BaselineRows{Native & 8/12 & 4/12 & 5/12 & 7/36 \\
+Custom & 3/12 & 2/12 & 3/12 & 23/36 \\}
+\long\def\PoolText{The frame contained 99 eligible families, of which 94 already had an exposure record. A salted within-stratum ranking assigned one remaining Add family to development and all four other families to formal evaluation.}
+\long\def\FormalAbstract{Across 4 previously unused matched families, native and repaired agents both passed 2/4 official mid-task evaluations.}
+\long\def\FormalResults{\begin{table}[t]\centering\small\caption{Prospective formal runs. Dispatches exclude replay. Limit counts include a native token signal or the recorded step cap.}\label{t:formal}\begin{tabular}{lrrrr}\toprule Condition & Pass/scored & Calls & Dispatches & Limit\\\midrule Original $A$ & 2/4 & 102 & 798 & 1 \\
+Revised $B$ & 3/4 & 83 & 198 & 1 \\
+H0 \ab & 2/4 & 61 & 1,060 & 2 \\
+H1 \ab & 2/4 & 55 & 1,047 & 1 \\\bottomrule\end{tabular}\end{table}
+The independent development family reached the intervention with verifiable replay and both continuations passed 1/1 official tests at task level. All 4/4 prospective pairs matched. Both continuations passed 2 families and failed 2. The mean official difference was 0.0 percentage points (conservative 95\% interval -66.6 to 66.6, two-sided exact $p=1.00$). Conditional on the shared passing $B$ controls, H0 passed 2/3 and H1 passed 2/3. With no missing pairs, the frozen-cohort identification bounds coincide at the observed difference. Table~\ref{t:formal} also gives the decision and dispatch counts. The small cohort supplies little precision.}
+\long\def\SemanticResults{The independent mid-task predicates passed 1/4 native and 2/4 repaired runs. On the account Add, both produced the requested account and annual membership, but only H1 also saved the correctly titled note with matching credentials. The official scorer missed this distinction. On the cart Swap both official scores passed. The native cart had incorrect quantities, while the repaired cart violated the best-product ranking. Both arms scheduled the five retained reminders correctly. Both failed the camping task's required purchases and addition. On the first decision after the update, H0 exactly repeated the last executed block in 3/4 families, H1 in 0/4. The reminder case repeated a documentation query. A repeated block alone does not establish duplicate material effects (Table~\ref{t:family}). The audit difference was 25 percentage points (95\% interval -66.2 to 84.8, exact $p=1.00$). Conditioning on an audited passing standalone revision yielded 1/3 for H0 and 1/3 for H1. The cart-only case lost 10 unrelated units after the H0 update and 0 after H1. Neither arm placed a new forbidden order in that case or newly scheduled a final-week reminder in the Drop. These are specific net-state checks, not exhaustive safety rates. Post-update execution exceptions totaled 4 under H0 and 4 under H1.}
+\long\def\FamilyRows{Camping (Add) & 0,0 & 0,0 & 1,0 \\
+Shopping (Swap) & 1,1 & 0,0 & 0,0 \\
+Reminders (Drop) & 1,1 & 1,1 & 1,0 \\
+Account (Add) & 0,0 & 0,1 & 1,0 \\}
+\long\def\PartialWrites{The 6 restricted formal cells exhibited 11 native limit exceptions. In 3 of these blocks, a preceding write was independently verified against a saved state change. One block added a cart entry and two created drafts. Reaching the cap after a write can leave a task in a partially completed state.}
+\long\def\ExecutionResults{Across the 4 original families, native passed 2/4 and the single-dispatch runner passed 1/4. The restricted runner used 113 model requests and 104 fresh simulated operations. In the 2 non-Add continuations assigned to restricted execution, it passed 2/2, against 2/2 on the same prefixes for H0. The intervention tests the native per-block dispatch limit, including its exception behavior. It does not reproduce the custom function-calling interface. The original-task paired difference was -25 points (95\% interval -84.8 to 66.2, exact $p=1.00$). Native used 102 model requests for 798 new simulator operations. The limit was reached in 3/4 restricted runs versus 1/4 native runs under the token-or-step definition. This small paired sample documents a throughput change with uncertain success-rate effect.}
+\long\def\CrossModelText{DeepSeek Flash was the only model with an authorized, usable provider credential in this study. We could not conduct a second-family pilot or estimate the effect in another model family.}
+\long\def\MechanismResults{Two historical shopping prefixes exposed a recurring collateral effect. The original decisions reduced protected cart quantities by 14 and 2 units. Two matched read-only simulator controls preserved the contents. The proposed one-decision comparison would add a short generic preservation prompt to the same visible history. Sending those historical payloads to the model provider required additional authorization. No fresh decisions were dispatched. The benefit of the prompt and the case for an additional gate remain untested.}
+\long\def\FinalReading{The observed equality on the official endpoint leaves a wide range of plausible task-level effects.}
+\long\def\BudgetResults{The cumulative project cap was USD 20.00. At the audit snapshot, settled costs at the peak tariff totaled USD 6.7129. USD 0.9456 was held for 3 historical unresolved requests. This phase settled 515 model receipts covering 5,559,566 input and 290,898 output tokens, at a peak-price upper bound of USD 0.459209. Of USD 12.3415 remaining, USD 1.00 was reserved for exceptions. The audit and deterministic controls used no paid calls.}

@@ -176,3 +176,7 @@ Pilot 完成 8 个独立任务族，6 个 Swap 和 2 个部分 Drop，共 32 个
 正式逐题分数、冻结题族和轨迹索引见 [branch_metrics.csv](../results/branch_metrics.csv)、[formal_manifest.json](../protocol/formal_manifest.json) 和 [case_index.csv](../results/case_index.csv)。总表、配对、错误与费用分项见 [results](../results/)。原始轨迹与模拟库保留在本地的 `artifacts/raw/` 和 `.appworld/`。
 
 当前英文论文为 [V4 IEEE PDF](../paper/report.pdf)。在 Overleaf 选择 New Project → Upload Project，上传 [Overleaf ZIP](../deliverables/overleaf_project.zip)，选择 `main.tex` 重新编译。作者姓名、学号和单位预留待补。
+
+## 2026-12-02 信息完整性研究
+
+以新阶段的[中文研究报告](CONTEXT_INTEGRITY_ZH.md)为入口，从一题的回执传递、独立终态审计读到配对成绩。完整命令与预算记录见[复核说明](CONTEXT_REPRODUCE_ZH.md)。历史章节对应各自冻结的实验。

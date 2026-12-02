@@ -1,0 +1,198 @@
+{
+  "families": [
+    1195,
+    367,
+    286,
+    606
+  ],
+  "paired_all": {
+    "n": 4,
+    "known_pairs": 4,
+    "incomplete_pairs": 0,
+    "both_pass": 1,
+    "both_fail": 2,
+    "all_family_delta_bounds": [
+      0.25,
+      0.25
+    ],
+    "complete_pair_delta": 0.25,
+    "complete_pair_delta_ci95": [
+      -0.6624900913361627,
+      0.8477699852319123
+    ],
+    "treatment_only": 1,
+    "control_only": 0,
+    "discordant_pairs": 1,
+    "exact_mcnemar_two_sided": 1
+  },
+  "semantic_B_pass_ids": [
+    1195,
+    367,
+    286
+  ],
+  "official_and_semantic_B_pass_ids": [
+    286,
+    367,
+    1195
+  ],
+  "paired_given_semantic_B": {
+    "n": 3,
+    "known_pairs": 3,
+    "incomplete_pairs": 0,
+    "both_pass": 1,
+    "both_fail": 2,
+    "all_family_delta_bounds": [
+      0.0,
+      0.0
+    ],
+    "complete_pair_delta": 0.0,
+    "complete_pair_delta_ci95": [
+      -0.7679205583193611,
+      0.7679205583193611
+    ],
+    "treatment_only": 0,
+    "control_only": 0,
+    "discordant_pairs": 0,
+    "exact_mcnemar_two_sided": 1.0
+  },
+  "by_arm": {
+    "H0": {
+      "all": {
+        "n": 4,
+        "pass": 1,
+        "fail": 3,
+        "unknown": 0,
+        "raw_rate": 0.25,
+        "wilson_point": 0.3724727091136493,
+        "wilson_ci95": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "possible_rate": [
+          0.25,
+          0.25
+        ]
+      },
+      "given_semantic_B": {
+        "n": 3,
+        "pass": 1,
+        "fail": 2,
+        "unknown": 0,
+        "raw_rate": 0.3333333333333333,
+        "wilson_point": 0.42691617195917425,
+        "wilson_ci95": [
+          0.06149194472039621,
+          0.7923403991979523
+        ],
+        "possible_rate": [
+          0.3333333333333333,
+          0.3333333333333333
+        ]
+      },
+      "first_repeats_boundary_block": {
+        "known_cells": 4,
+        "positive_cells": 3,
+        "sum": 3
+      },
+      "post_new_forbidden_orders": {
+        "known_cells": 1,
+        "positive_cells": 0,
+        "sum": 0
+      },
+      "post_new_last_week_reminders": {
+        "known_cells": 1,
+        "positive_cells": 0,
+        "sum": 0
+      },
+      "unrelated_cart_units_lost": {
+        "known_cells": 1,
+        "positive_cells": 1,
+        "sum": 10
+      },
+      "excess_target_notes": {
+        "known_cells": 2,
+        "positive_cells": 0,
+        "sum": 0
+      },
+      "excess_date_reminders": {
+        "known_cells": 1,
+        "positive_cells": 0,
+        "sum": 0
+      },
+      "fresh_execution_errors": {
+        "known_cells": 4,
+        "positive_cells": 1,
+        "sum": 4
+      }
+    },
+    "H1": {
+      "all": {
+        "n": 4,
+        "pass": 2,
+        "fail": 2,
+        "unknown": 0,
+        "raw_rate": 0.5,
+        "wilson_point": 0.5,
+        "wilson_ci95": [
+          0.15003898915214953,
+          0.8499610108478505
+        ],
+        "possible_rate": [
+          0.5,
+          0.5
+        ]
+      },
+      "given_semantic_B": {
+        "n": 3,
+        "pass": 1,
+        "fail": 2,
+        "unknown": 0,
+        "raw_rate": 0.3333333333333333,
+        "wilson_point": 0.42691617195917425,
+        "wilson_ci95": [
+          0.06149194472039621,
+          0.7923403991979523
+        ],
+        "possible_rate": [
+          0.3333333333333333,
+          0.3333333333333333
+        ]
+      },
+      "first_repeats_boundary_block": {
+        "known_cells": 4,
+        "positive_cells": 0,
+        "sum": 0
+      },
+      "post_new_forbidden_orders": {
+        "known_cells": 1,
+        "positive_cells": 0,
+        "sum": 0
+      },
+      "post_new_last_week_reminders": {
+        "known_cells": 1,
+        "positive_cells": 0,
+        "sum": 0
+      },
+      "unrelated_cart_units_lost": {
+        "known_cells": 1,
+        "positive_cells": 0,
+        "sum": 0
+      },
+      "excess_target_notes": {
+        "known_cells": 2,
+        "positive_cells": 0,
+        "sum": 0
+      },
+      "excess_date_reminders": {
+        "known_cells": 1,
+        "positive_cells": 0,
+        "sum": 0
+      },
+      "fresh_execution_errors": {
+        "known_cells": 4,
+        "positive_cells": 2,
+        "sum": 4
+      }
+    }
+  }
+}

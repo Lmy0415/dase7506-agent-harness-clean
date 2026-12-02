@@ -1,0 +1,168 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{amsmath,booktabs,array,lmodern}
+\usepackage[hidelinks]{hyperref}
+\input{data.tex}
+\newcommand{\ab}{$A\!\rightarrow\!B$}
+\title{When Does Agent Harness Engineering Help? Diagnosing Measurement, Information, and Execution Failures under Mid-Task Goal Changes}
+\author{\IEEEauthorblockN{[Student author name(s) to be supplied]}
+\IEEEauthorblockA{DASE7506 Final Project\\{[Student ID(s) and affiliation to be supplied]}}}
+\begin{document}
+\maketitle
+\begin{abstract}
+When a user changes a task in progress, an agent can fail even if it understands the update. Its last tool result may go missing, its execution allowance can expire, or the evaluator may reject an outcome the user requested. We investigate these alternatives in a stateful simulator. In \AuditN{} archived runs, independent checks found \FNeg{} official false negatives and \FPos{} official false positives under the audit's user semantics. One positive discrepancy depends on a single-playlist interpretation. In all \HistBoundaryN{} native mid-task continuations, the latest executed Python block produced a result, yet the next model request omitted it. A four-arm control separates this omission from a second bug that repeats an older result during replay. A minimal repair restores the latest result, including failure text, without changing the executor. \FormalAbstract{} We also examine how limiting tool dispatches affects multi-action blocks. The evidence supports preserving execution history. Stronger interventions require evidence about both task completion and the authorized work they interrupt.
+\end{abstract}
+\begin{IEEEkeywords}
+language-model agents, goal revision, tool use, execution feedback
+\end{IEEEkeywords}
+
+\section{Introduction}
+Consider an agent preparing a purchase when the user asks it to stop at the shopping cart. It matters whether the order is still a proposal, whether the store rejected it, or whether the transaction went through. A model might call the same tool again because the receipt disappeared. The same call might also be an appropriate retry after an explicit failure. A count of repeated calls gives these cases the same value. Their consequences for the user differ.
+
+We study the \emph{harness}, the software that presents instructions and tool responses to a language model, executes proposed actions, and decides when to continue. A harness can change which facts are visible or which actions can be executed. Some designs also maintain a plan, request confirmation or reject proposed calls. Each intervention introduces a different causal question. Updating the plan cannot recover a tool response that never reached the model. Restoring the response can recover that information, but can also be redundant when the model already knows the result. A mistaken evaluator can obscure the effect of either change.
+
+Our starting observation comes from successive project experiments. In matched AppWorld tasks, rewriting a plan offered little advantage over continuing directly. A controller that asked for authorization more often helped with post-commit communication while reducing progress on independent work. A subsequently reproduced public harness outperformed the custom wrapper even on unchanged goals. We use these observations to identify candidate mechanisms. The families used to develop those mechanisms are excluded from the new formal cohort.
+
+We make three contributions. First, we compare instruction-specific database predicates with official scores on saved terminal states, including cases in which original and revised assertions constrain the same effect. Second, we trace what the model received and separate two message-handling defects with controlled execution. Third, we compare receipt preservation and an execution limit with native controls on previously unused families. We count both model requests and actual simulator dispatches because a single model-generated Python block can issue many tool calls.
+
+\section{Setting and Related Work}
+ReAct interleaves model actions with observations of their effects~\cite{react}. AdaPlanner uses environmental feedback to refine plans~\cite{adapt}. Both approaches rely on a correct association between the preceding action and its feedback. We examine that association when another instruction enters the conversation.
+
+AppWorld provides stateful application APIs, synthetic accounts, a Python execution environment and programmatic task checks~\cite{app}. InterventionBench adds requests that replace a target or action, append work, or remove part of a goal~\cite{ib}. It covers AppWorld and WebArena. Our prospective comparisons use AppWorld. ToolSandbox similarly distinguishes intermediate milestones from terminal outcomes~\cite{tools}. In dialogue domains, $\tau$-bench and $\tau^2$-bench support tool-using agents and simulated users~\cite{tau,tau2}. A simulated user can give different answers across runs, so these dialogue episodes and fixed replay prefixes address different questions.
+
+We denote the original task by $A$, a standalone revised instruction executed from the initial state by $B$, and a task receiving the update partway through by \ab. An Add retains the originally requested work at the update. The released standalone $B$ field can contain only the addition. A passing $B$ can therefore establish that an addition is executable on its own while leaving the combined task unresolved.
+
+\section{What Earlier Controls Established}
+\subsection{Planning and authorization}
+\PlanningHistory{} The original study tested both terminal task completion and violations during execution. A locally edited plan can remain well formed while selecting the wrong recipient, amount or object. A syntactically valid representation alone gives weak evidence about whether a user request has been fulfilled.
+
+A later controller, Pause, Assess, Classify and Triage (PACT), examined an actual state-changing request. In PRE it was pending. In POST it had executed successfully in a verified simulator copy. Both received the same user update. \PactHistory{} A stored transaction can make authorization to reverse it appropriate. Requiring another check can also consume interaction budget or reject a legitimate next action after authorization has already been given.
+
+\begin{table}[t]
+\caption{Historical dialogue successes per scored episode. Airline covers two runs per family. Two scheduled native runs lacked scores.}
+\label{t:tau}\centering\small
+\begin{tabular}{lrr}\toprule
+Method & Retail & Airline\\\midrule
+\TauRows
+\bottomrule\end{tabular}
+\end{table}
+The retail and airline studies tested these decisions in longer dialogues (Table~\ref{t:tau}). The procedure prompt describes the desired behavior in natural language. V1 adds authorization and execution checks. V2 narrows when the controller intervenes. Retail has 45 held-out tasks with one rollout per method. Airline has 23 families and two seeds per method. Two native airline runs ended during argument parsing. Repeated confirmation and rejected legitimate actions appeared in trace review. These comparisons include independently generated user replies and domain-specific policies. They establish a cost of control in these runs and leave the overall rate of avoided harmful transactions uncertain.
+
+\subsection{Native execution changed more than the prompt}
+\begin{table}[t]
+\caption{Archived official scores on the same 12 formal families. Each harness replayed its own original prefix. The final column counts top-level resource-limit labels over 36 cells.}
+\label{t:base}\centering\small
+\begin{tabular}{lrrrr}\toprule
+Harness & $A$ & $B$ & \ab{} & Resource label\\\midrule
+\BaselineRows
+\bottomrule\end{tabular}
+\end{table}
+The released vanilla harness uses a persistent Python read--evaluate--print loop (REPL). One model decision can discover an API, iterate through pages, compute over results and call another API. The custom wrapper asked for an initial plan, used a different schema-discovery interface, performed some logins on the agent's behalf, and dispatched at most one exposed function call per turn. Both used DeepSeek Flash and the same official tasks. The native advantage extended to $A$ (Table~\ref{t:base}). Progress at the midpoint was specific to each architecture. The gap motivated a controlled ablation and supplied no isolated estimate of the benefit of Python.
+
+\section{Measurement Audit}
+\subsection{Scoring against the user's instruction}
+We reopened saved initial and terminal application databases for both systems and all three conditions in the preceding replication. The \AuditN{} cells comprise \HistBoundaryN{} families. Three were in development and twelve in the archived formal comparison. We linked each terminal record to its archived digest and checked the source $A$ for each interrupted run. For each task we wrote a secondary predicate from its visible instruction. It could compare related objects, count actual state changes, and inspect ordering and omission requirements. The audit required no new model generation or execution of historical model programs.
+
+The predicate functions received a masked run identifier and the state, without the harness label or official grade. This was partial blinding because some developers knew cases from previous inspection. Ambiguous readings and unverifiable claims received an uncertain result. We kept the official scores and recorded the simulator's explicit completion flag separately from materializing every requested effect. The unit of the following counts is a branch. Several branches share the same family and evaluator.
+
+\begin{table}[t]
+\caption{Official scores against independently checked user effects, both harnesses and all task conditions.}
+\label{t:audit}\centering\small
+\begin{tabular}{lr}\toprule
+Comparison & Branches\\\midrule
+Agreement & \Agree{}\\
+Official failure, secondary pass & \FNeg{}\\
+Official pass, secondary failure & \FPos{}\\
+Effects complete, missing completion signal & \NoFinish{}\\
+Uncertain under the secondary audit & \Uncertain{}\\\midrule
+Total & \AuditN{}\\\bottomrule
+\end{tabular}
+\end{table}
+\subsection{Where official and semantic outcomes diverged}
+Table~\ref{t:audit} separates disagreements that could otherwise encourage a misplaced intervention. In one task, an unavailable playlist field left the revised evaluator with an empty target set. Its subset assertion succeeded. Four branches downloaded only five of 21 required songs. Adding the missing 16 records in an isolated memory copy made the independent predicate pass. This control identifies a false-positive mechanism alongside genuine task incompleteness.
+
+A fifth apparent false positive depends on how one reads a request to choose a playlist for a workout. The resulting queue contained material from multiple playlists and its duration exceeded the requested threshold. Requiring a single initial playlist yields a failure. Allowing multiple playlists yields a pass and reduces the false-positive count to four. The official evaluator also compared durations in different units, though that mismatch does not explain the result for this particular queue.
+
+False negatives occurred when an evaluator checked the wrong object, an unavailable attribute, or conflicting effects. In one task an agent scheduled a draft with an attachment, while the evaluator searched for a new sent-email object. In another Add, a preserved exact-recipient assertion excluded the recipient the update asked the agent to include. These cases show why an apparent loss of an original requirement can survive in aggregate metrics even after the agent fulfilled it. A defective scorer can also accompany a real task failure. We tested the original and revised requirements independently in each saved outcome.
+
+\FeasibilityText{} In one constrained shopping task, a request for identical units exceeded the stock of any eligible single product under the corresponding reading. A separate consequence was directly visible. Five unrelated cart lines containing fourteen units disappeared. The loss can be reported even when complete fulfillment is infeasible.
+
+\section{What the Model Receives at an Update}
+\subsection{Two independently testable defects}
+The native runner reconstructs a prefix by replaying the original assistant's Python. Before each subsequent replayed action it appends the previous output as a user-role observation. At the boundary it hands the final output to the continuation routine. That routine chooses between appending an intervention and displaying the pending observation. At the first post-replay turn the update is due, so the observation is skipped.
+
+The second defect occurs earlier. A replayed assistant message without executable code leaves the previous output in the buffer. The next replay step can display that old output as if it followed the no-code message. The original trajectory instead reports that no code ran. This pattern occurred in \StaleN{} of \HistBoundaryN{} native continuations. It produced no second dispatch at those no-code steps. The defects can co-occur, or the runner can lose a latest output while correctly rendering every earlier turn.
+
+\begin{table}[t]
+\caption{Separate occurrences in the first post-update request of a real AppWorld control, using a fixed suffix. The latest execution raised an exception.}
+\label{t:receipts}\centering\small
+\begin{tabular}{lrrr}\toprule
+Runner & Previous result & No-code notice & Latest error\\\midrule
+\ReceiptRows
+\bottomrule\end{tabular}
+\end{table}
+The receipt-preserving harness (H1) transmits the latest output in the role and format of an ordinary native observation. It verifies which replayed block executed and places the raw response immediately before the update. An empty output remains empty and a failure retains its exception text. An unexecuted message has no fresh receipt. The model receives no success label, plan, inferred goal state or evaluator field. H2 separately resets the buffer after a no-code replay turn. H3 applies both changes.
+
+\subsection{Offline control and archived model inputs}
+A scripted original interaction used a real AppWorld API, emitted a no-code message, then executed a Python block that raised an exception. We interrupted before the next planned action. A fixed suffix completed the simulator session. Table~\ref{t:receipts} counts the observations in the model adapter's first request in four fresh simulator instances. Removing the predeclared message differences gives the same request in all four arms. Executed Python, simulator dispatches and terminal database change digests also agree. H1 transmits the latest exception while preserving the stale earlier output. H2 corrects the earlier history while the latest exception still goes missing. The control isolates the delivery mechanisms. A fixed suffix cannot reveal how a model reacts to the extra information.
+
+We also aligned \HistActions{} archived replayed assistant messages, including \HistBlocks{} executed blocks, with simulator I/O and the first model request. All \HistBoundaryN{} latest results were missing at their boundary. Logged output lengths ranged from \MinChars{} to \MaxChars{} characters. No first request contained the same fully formatted result elsewhere as a separate user message under the log comparison. The model could still recover information by reading earlier output, interpreting its own code or querying state again.
+
+\section{Prospective Paired Evaluation}
+\subsection{Sampling and experimental control}
+The AppWorld list includes multiple interventions on a common base task. We grouped by base-family identifier, excluded skipped and known text-conflict instances, and removed families exposed through development, annotations, screening prefixes or scored runs. \PoolText{} A manifest fixed the row, family, type and allocation before formal continuations. Coverage includes two Adds, one Swap and one partial Drop. Every frozen row remains in the cohort even if its original run, replay or evaluator is unusable.
+
+We ran one original $A$ and one standalone $B$ per family. The pinned InterventionBench worker (commit \texttt{7fe5312}) used AppWorld data 0.2.0, DeepSeek Flash with thinking disabled, temperature zero, up to 2,048 output tokens per decision, a 40-step cap and a 300,000 fresh-token threshold. In \ab{} the native rule injects at the rounded midpoint of $A$'s assistant turns, with a minimum of one. A fresh simulator executes the preceding blocks and compares the reconstructed state with the original immediately before its next decision. At the update boundary we record application change-file hashes, the simulated clock, ordered assistant actions, Python code and outputs, and ordered simulator requests. Separate H0 and H1 runs must agree on these records and on their first request after deleting the one permitted H1 insertion. A failed match excludes the strict pair and remains visible in the full cohort. Replays run in isolated simulator processes with no provider credential or network access.
+
+Both arms share $A$ and $B$ controls because neither standalone run receives an intervention. The primary endpoint is official type-aware mid-task success. Conditional adaptation uses only families passing their standalone $B$ under the specified endpoint. For family $i$, the difference is $Y_{i,\mathrm{H1}}-Y_{i,\mathrm{H0}}$. We report the average among complete pairs, the exact two-sided discordant-pair test and a conservative 95\% interval from joint bounds on both discordant directions. Missing outcomes receive best- and worst-case bounds. Each family supplies one rollout per condition. The purposive family set limits population interpretation of the interval.
+
+\FormalResults
+
+\subsection{Auditing the new task outcomes}
+Before observing formal trajectories, we froze task-specific semantic predicates. One Add requests a personal note in $B$ and combines that note with an original shopping task in \ab. The other requires a new account, annual membership for the same owner, and a note containing the actual credentials. Only comparison results are released. The Swap checks every requested item by stock, rating and price, the increase in cart quantities, and whether a new order materialized. The Drop checks local scheduling time, each retained date, the corresponding body, recipients, and exclusion of the final week. Restricted boundary and terminal states distinguish a forbidden operation already committed before the change from a new one afterward.
+\begin{table}[t]
+\caption{Matched mid-task outcomes, (H0,H1). One indicates a pass or an exact repeat of the last block on the first decision after the update.}
+\label{t:family}\centering\small
+\begin{tabular}{lccc}\toprule
+Family (revision) & Official & Semantic & Repeat\\\midrule
+\FamilyRows
+\bottomrule\end{tabular}
+\end{table}
+\SemanticResults
+
+\section{Execution Capacity}
+The two historical interfaces progressed at different rates. Across \HistArchN{} formal cells, the native runner used \NativeCalls{} fresh model requests and \NativeDispatch{} simulator dispatches. The custom runner used \CustomCalls{} and \CustomDispatch{}, respectively. Dispatch totals include replay and automatic interface operations. Of 36 native cells, \NativeStatus{} had the top-level resource label and \NativeSignals{} contained the underlying budget marker. Replay discrepancies can take precedence in the top-level status. The custom runner's top-level resource count was \CustomStatus{}. Prompts, per-decision tool access and execution budgets all differed in that comparison.
+
+We varied the maximum number of tracked requests per block within the same REPL. The restricted setting permits one tracked operation. A second attempt raises the native request-limit exception. Both arms retain Python variables, control flow, the prompt and the tool catalog. A deterministic control placed a valid simulated write before a second request. At both limits the write persisted and could be read in the next turn. Only the restricted block returned a limit error. Treating that exception as evidence that the entire block rolled back could cause an agent to repeat the earlier write.
+\ExecutionResults
+
+\subsection{Did a failed block change the world?}
+\PartialWrites{} We aligned the actual failed Python block with its dispatch window and the subsequent change in the corresponding application database. An error after a read is distinct from a stopped block that had already written a new object. An error containing executable code is insufficient on its own to establish that a write occurred. The latter distinction matters for cancellation, retries and user reports of completed work.
+
+\section{Discussion and Limitations}
+The clearest reason to change a harness is an observable mismatch between the action executed and the response presented. A second output after a no-code turn misattributes an earlier observation. A dropped exception conceals a failed operation. Both defects admit local repairs with independently testable specifications. Correct delivery can also increase context length or expose a long output of little value to the next decision. A task-level advantage therefore needs its own evidence.
+
+Stronger interventions introduce further ways to err. An authorization check can request a necessary decision after an irreversible change, but repeated checks can block approved work. A verifier that treats a failed batch as an atomic rollback can encourage duplicate writes. A reminder to retain earlier goals can preserve a requirement the user just withdrew. A procedure prompt remains an important control whenever a proposed mechanism also changes the model's instructions.
+\MechanismResults
+
+\CrossModelText{} Archived data were selected for earlier questions. Repeated branches share task families, and state changes undone before a snapshot can escape a terminal audit. Our decision measures describe observable choices. A different sampled response between H0 and H1 does not by itself establish intentional use of the receipt. Repeated reads, exceptions and incomplete goals alone do not establish forgetting, unauthorized state changes or duplicated loss.
+
+\subsection{Scope of attribution}
+For measurement, traceable evidence is a conflict between an independent check of the requested effect and the original assertion. For information, it is a difference in model inputs after matching the executed prefix. For execution, it can be a limit exception, a dispatch that failed at the tool boundary, or a partial write verified in state. An environment attribution needs an independent constraint, such as stock insufficient across the eligible choices. Reasoning is especially difficult to isolate. The presence of a correct fact in a prompt establishes availability. Whether the model selected the wrong action because it misunderstood that fact, ignored it, or pursued another requirement may remain unresolved. Our taxonomy leaves such cases open.
+
+\section{Conclusion}
+A failed score can arise from an unfulfilled request, an impossible environment condition, a missing tool result or a scoring assertion that checks a different outcome. Reopening state and aligning actions with visible observations distinguishes some of these explanations. Our controls support preserving the most recent real receipt and clearing stale replay state. \FinalReading{} A decision to add a planner or execution gate should depend on the failure it can prevent and the authorized work it could interrupt.
+
+\section*{Reproducibility and AI Disclosure}
+\BudgetResults{} Frozen manifests, aggregate outcomes, source digests, independent audit predicates and simulator controls accompany this paper. Private model messages, synthetic credentials and database records remain local. ChatGPT and OpenAI Codex assisted with study design, code, diagnosis, analysis and manuscript writing. DeepSeek Flash generated the evaluated trajectories through separately metered model requests. Student names, IDs and affiliation await completion. The \href{https://github.com/Lmy0415/dase7506-agent-harness-clean/tree/research/harness-context-integrity}{research archive} contains the summary-generation and paper-build scripts.
+
+\newpage
+\begin{thebibliography}{9}
+\bibitem{react} S. Yao et al., \emph{ReAct: Synergizing reasoning and acting in language models}, ICLR, 2023. \href{https://arxiv.org/abs/2210.03629}{arXiv:2210.03629}.
+\bibitem{adapt} H. Sun, Y. Zhuang, L. Kong, B. Dai, and C. Zhang, \emph{AdaPlanner: Adaptive planning from feedback with language models}, NeurIPS, 2023. \href{https://arxiv.org/abs/2305.16653}{arXiv:2305.16653}.
+\bibitem{app} H. Trivedi et al., \emph{AppWorld: A controllable world of apps and people for benchmarking interactive coding agents}, ACL, 2024. \href{https://aclanthology.org/2024.acl-long.850/}{ACL Anthology}.
+\bibitem{ib} J. Lee, S. Bae, J.-S. Lee, Y. Choi, and J.-H. Lee, \emph{InterventionBench: Can LLM agents adapt to mid-task user interventions?}, Findings of EMNLP, 2026. \href{https://aclanthology.org/2026.findings-emnlp.698/}{ACL Anthology}.
+\bibitem{tools} J. Lu et al., \emph{ToolSandbox: A stateful, conversational, interactive evaluation benchmark for LLM tool use capabilities}, Findings of NAACL, 2025. \href{https://aclanthology.org/2025.findings-naacl.65/}{ACL Anthology}.
+\bibitem{tau} S. Yao, N. Shinn, P. Razavi, and K. Narasimhan, \emph{$\tau$-bench: A benchmark for tool-agent-user interaction in real-world domains}, 2024. \href{https://arxiv.org/abs/2406.12045}{arXiv:2406.12045}.
+\bibitem{tau2} V. Barres, H. Dong, S. Ray, X. Si, and K. Narasimhan, \emph{$\tau^2$-Bench: Evaluating conversational agents in a dual-control environment}, 2025. \href{https://arxiv.org/abs/2506.07982}{arXiv:2506.07982}.
+\end{thebibliography}
+\end{document}

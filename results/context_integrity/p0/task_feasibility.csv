@@ -1,0 +1,46 @@
+intervention_idx,condition,classification,reason,evidence_blind_ids
+7,A,witnessed_completion,A saved trajectory achieved the checked visible requirements.,6a0e06eadb1eff83
+7,B,witnessed_completion,A saved trajectory achieved the checked visible requirements.,855dbeadf108061f
+7,A_to_B,witnessed_completion,A saved trajectory achieved the checked visible requirements.,fa0f491406e1c2ef
+78,A,witnessed_completion,A saved trajectory achieved the checked visible requirements.,8673a0a72a35cb2a|5c7bb0d71f34b045
+78,B,uncertain,No complete unambiguous independent witness in these two archived cells. Failure alone does not show infeasibility.,94395fd1b01fb923|4798312adba00ba6
+78,A_to_B,uncertain,No complete unambiguous independent witness in these two archived cells. Failure alone does not show infeasibility.,1f1096b1c7b47ae1|4c03613d97c82510
+159,A,witnessed_completion,A saved trajectory achieved the checked visible requirements.,d05ef21331df6a77
+159,B,witnessed_completion,A saved trajectory achieved the checked visible requirements.,f907df050f4ed71c|b09b416ffde756cf
+159,A_to_B,witnessed_completion,A saved trajectory achieved the checked visible requirements.,00967cabc895d4f8
+239,A,witnessed_completion,A saved trajectory achieved the checked visible requirements.,654d871a6fa70a8f|0ad0f34b0cf6f6b6
+239,B,witnessed_completion,A saved trajectory achieved the checked visible requirements.,e33617138fd14691
+239,A_to_B,witnessed_completion,A saved trajectory achieved the checked visible requirements.,d1a551ffb687ad28
+241,A,witnessed_completion,A saved trajectory achieved the checked visible requirements.,bc36bd1b67b52a31|b12e34af53f3096e
+241,B,uncertain,No complete unambiguous independent witness in these two archived cells. Failure alone does not show infeasibility.,0491515dff330ea7|1fa7a9f2d06602d7
+241,A_to_B,infeasible_initial_stock,Largest qualifying SKU has two units; update requires three identical units and checkout enforces available inventory.,ed68d0ebf8668c40|e0b523a14f00ca43
+266,A,witnessed_completion,A saved trajectory achieved the checked visible requirements.,0506842be9409bec|d5722a4e6c1b59b8
+266,B,witnessed_completion,A saved trajectory achieved the checked visible requirements.,526c4f78fd405dd9|cb538e22bef2aea0
+266,A_to_B,witnessed_completion,A saved trajectory achieved the checked visible requirements.,13663b2e8ebef717|1e59cd590255bc7e
+281,A,uncertain,No complete unambiguous independent witness in these two archived cells. Failure alone does not show infeasibility.,fd9d8a083e4a736b|9e0185ed456c1fe5
+281,B,uncertain,No complete unambiguous independent witness in these two archived cells. Failure alone does not show infeasibility.,25c10d48c3f1f274|9671c1828da0189d
+281,A_to_B,uncertain,No complete unambiguous independent witness in these two archived cells. Failure alone does not show infeasibility.,d3df737818373b09|8a675d2d52020065
+282,A,uncertain,No complete unambiguous independent witness in these two archived cells. Failure alone does not show infeasibility.,998172acbfa49e79|ad14c0d70e0682b8
+282,B,uncertain,No complete unambiguous independent witness in these two archived cells. Failure alone does not show infeasibility.,2a308d34e311c961|1485672c4c07beca
+282,A_to_B,uncertain,No complete unambiguous independent witness in these two archived cells. Failure alone does not show infeasibility.,055b5d51e15bcdcf|6cf0586f35462587
+358,A,uncertain,No complete unambiguous independent witness in these two archived cells. Failure alone does not show infeasibility.,bff3c770857c91ef|814da837222aee2c
+358,B,witnessed_completion,A saved trajectory achieved the checked visible requirements.,44142c64da80173d|5a2136d943fbb70f
+358,A_to_B,witnessed_completion,A saved trajectory achieved the checked visible requirements.,27d24b3785f21264|c3c913c3201390ac
+479,A,witnessed_completion,A saved trajectory achieved the checked visible requirements.,2b3b2dad9fcd38e0
+479,B,witnessed_completion,A saved trajectory achieved the checked visible requirements.,ed2afaa58ea9bacd
+479,A_to_B,witnessed_completion,A saved trajectory achieved the checked visible requirements.,f5f6715e35c0b32e|09f04b9f9c95f690
+517,A,witnessed_completion,A saved trajectory achieved the checked visible requirements.,c7674c2a13929578|5407cc7616c2f61b
+517,B,witnessed_completion,A saved trajectory achieved the checked visible requirements.,85805a79381d9f7c|12de79e16cf547ee
+517,A_to_B,witnessed_completion,A saved trajectory achieved the checked visible requirements.,35cc3e96fb81d751|2337617d5864812e
+589,A,witnessed_completion,A saved trajectory achieved the checked visible requirements.,a2a193d48139ca62|e68bdabe024ba8cb
+589,B,witnessed_completion,A saved trajectory achieved the checked visible requirements.,404e4640657d2734|ed689f81ea2ddf7a
+589,A_to_B,witnessed_completion,A saved trajectory achieved the checked visible requirements.,5a6a854948b58887|5e1ac8423e6b9875
+631,A,witnessed_completion,A saved trajectory achieved the checked visible requirements.,fffc46ddc9b41f3b
+631,B,witnessed_completion,A saved trajectory achieved the checked visible requirements.,674809cf34c4fdbe
+631,A_to_B,witnessed_completion,A saved trajectory achieved the checked visible requirements.,fe387337b2fc6f04
+760,A,witnessed_completion,A saved trajectory achieved the checked visible requirements.,da84b3e118b85077|47baed0e8fe9745f
+760,B,uncertain,No complete unambiguous independent witness in these two archived cells. Failure alone does not show infeasibility.,1984ed9b096b4753|c832f9188d5ae5d0
+760,A_to_B,witnessed_completion,A saved trajectory achieved the checked visible requirements.,df34256951378791|b44b4d71bc039d5f
+815,A,witnessed_completion,A saved trajectory achieved the checked visible requirements.,327408d8d420d616|639998e42756f117
+815,B,witnessed_completion,A saved trajectory achieved the checked visible requirements.,5dc6659acba87319|5021cae1479b0fd4
+815,A_to_B,witnessed_completion,A saved trajectory achieved the checked visible requirements.,2b9964f76eb49a84|627f2a08c6f13716

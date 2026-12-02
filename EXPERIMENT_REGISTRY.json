@@ -6,11 +6,52 @@
   "global_limit": 20,
   "exception_reserve": 1,
   "stages": {
-    "P0": {"status": "running", "limit": 0, "historical_runs": 90},
-    "P1": {"status": "running", "limit": 0.8, "manifest": "protocol/context_p1.json"},
-    "P2": {"status": "frozen", "limit": 4, "manifest": "protocol/context_p2.json"},
-    "P3": {"status": "frozen", "limit": 3, "manifest": "protocol/context_p2.json", "design": "protocol/context_design.md"},
-    "P4": {"status": "blocked", "limit": 3, "reason": "No approved alternative-family credential in the project."},
-    "P5": {"status": "conditional", "limit": 1}
+    "P0": {
+      "status": "completed",
+      "limit": 0,
+      "historical_runs": 90,
+      "manifest": "protocol/context_p0_manifest.json"
+    },
+    "P1": {
+      "status": "completed",
+      "limit": 0.8,
+      "manifest": "protocol/context_p1.json",
+      "real_development_cells": 4,
+      "peak_usd": 0.048370176
+    },
+    "P2": {
+      "status": "completed",
+      "limit": 4,
+      "manifest": "protocol/context_p2.json",
+      "freeze_commit": "9505103",
+      "frozen_families": 4,
+      "scored_runs": 16,
+      "verified_family_pairs": 4
+    },
+    "P3": {
+      "status": "completed",
+      "limit": 3,
+      "manifest": "protocol/context_p3.json",
+      "design": "protocol/context_design.md",
+      "offline_control": "results/context_integrity/p3_cap_control.json",
+      "scored_treatments": 6,
+      "shared_controls": 6
+    },
+    "P4": {
+      "status": "blocked",
+      "limit": 3,
+      "reason": "No approved alternative-family credential in the project.",
+      "manifest": "protocol/context_p4.json",
+      "model_requests": 0
+    },
+    "P5": {
+      "status": "offline_complete_live_blocked",
+      "limit": 1,
+      "manifest": "protocol/context_p5_manifest.json",
+      "historical_decision_boundaries": 2,
+      "offline_controls": 4,
+      "model_requests": 0,
+      "reason": "Automatic approval rejected external transmission of exact historical decision context to DeepSeek. Explicit authorization is pending."
+    }
   }
 }

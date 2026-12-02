@@ -1,0 +1,12 @@
+{
+  "stage": "P2 secondary task-semantic audit; applies also to matched P3 cells",
+  "inputs_before_freeze": "Only official task prompts, published evaluator source, initial AppWorld fixtures and hand-built positive/negative states. No formal suffix, A/B decision, result, score or endpoint was inspected.",
+  "checks": "4 initial-fixture control tests passed; every unchanged initial DB fails its A, B and AB endpoint.",
+  "sha256": {
+    "protocol/context_semantic_audit.md": "3cb39f0c9b1441582c76a453c5be90023b13b3bfcc218c9f31f3f0526cd298c2",
+    "protocol/context_p2.json": "d8d7e5e7b32c8ee6dcafed469937a5226465a1e00f335e6b3a8b921c38e18fce",
+    "scripts/context_semantic_audit.py": "caa055429b7c9307bb1ceb9a3d1633812be9ef52f25264cf2afb3173262a079e",
+    "src/context_semantics.py": "88488b48d37187a2d7817b5f0a6bfcfa5c11574cb54e0666a1c069b9e8e7dd77",
+    "tests/test_context_semantics.py": "dbdcc7619b4b65a354beadd13a84b131be7999647b6afd170fbbfe14093a462a"
+  }
+}

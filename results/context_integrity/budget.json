@@ -1,0 +1,61 @@
+{
+  "settled_or_rejected": 16182,
+  "settled_nano_usd": 6712937214,
+  "open_attempts": 3,
+  "held_nano_usd": 945561600,
+  "available_nano_usd": 12341501186,
+  "limit_nano_usd": 20000000000,
+  "exception_reserve_nano_usd": 1000000000,
+  "routine_available_nano_usd": 11341501186,
+  "stages": {
+    "p0": {
+      "settled_or_rejected": 0,
+      "settled_nano_usd": 0,
+      "open_attempts": 0,
+      "held_nano_usd": 0,
+      "available_nano_usd": 0,
+      "limit_nano_usd": 0
+    },
+    "p1": {
+      "settled_or_rejected": 61,
+      "settled_nano_usd": 48370176,
+      "open_attempts": 0,
+      "held_nano_usd": 0,
+      "available_nano_usd": 751629824,
+      "limit_nano_usd": 800000000
+    },
+    "p2": {
+      "settled_or_rejected": 301,
+      "settled_nano_usd": 266819988,
+      "open_attempts": 0,
+      "held_nano_usd": 0,
+      "available_nano_usd": 3733180012,
+      "limit_nano_usd": 4000000000
+    },
+    "p3": {
+      "settled_or_rejected": 153,
+      "settled_nano_usd": 144018816,
+      "open_attempts": 0,
+      "held_nano_usd": 0,
+      "available_nano_usd": 2855981184,
+      "limit_nano_usd": 3000000000
+    },
+    "p4": {
+      "settled_or_rejected": 0,
+      "settled_nano_usd": 0,
+      "open_attempts": 0,
+      "held_nano_usd": 0,
+      "available_nano_usd": 3000000000,
+      "limit_nano_usd": 3000000000
+    },
+    "p5": {
+      "settled_or_rejected": 0,
+      "settled_nano_usd": 0,
+      "open_attempts": 0,
+      "held_nano_usd": 0,
+      "available_nano_usd": 1000000000,
+      "limit_nano_usd": 1000000000
+    }
+  },
+  "deepseek_credential_present": true
+}

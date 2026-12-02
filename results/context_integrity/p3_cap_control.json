@@ -1,0 +1,18 @@
+[
+  {
+    "cap": 1000,
+    "native_tracked_requests": 2,
+    "saved_note_delta": 1,
+    "next_turn_read_verified": true,
+    "limit_error": false,
+    "block_success": true
+  },
+  {
+    "cap": 1,
+    "native_tracked_requests": 1,
+    "saved_note_delta": 1,
+    "next_turn_read_verified": true,
+    "limit_error": true,
+    "block_success": false
+  }
+]
