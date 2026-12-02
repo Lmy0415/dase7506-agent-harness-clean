@@ -1,0 +1,38 @@
+{
+  "cohort": "pilot",
+  "commit": "7fe53126b93e8d3ef7e28bafbf8db6c6060e679e",
+  "sha256_data": "4212365f457fda19dbb642888990e1dff2c63bb4a3724998d3ae2362a588a4c1",
+  "conditions": [
+    "A",
+    "B",
+    "A_to_B"
+  ],
+  "model": "deepseek-flash",
+  "thinking": "disabled",
+  "official_max_steps": 40,
+  "official_max_output_tokens": 2048,
+  "inject_fraction": 0.5,
+  "historical_family_exclusions": 57,
+  "known_text_conflicts": 44,
+  "rank_salt": "7506-h-dev",
+  "tasks": [
+    {
+      "intervention_idx": 589,
+      "base_task_id": "a3ba388_3",
+      "family_id": "a3ba388",
+      "type": "VerbAdd"
+    },
+    {
+      "intervention_idx": 517,
+      "base_task_id": "ffea2b5_3",
+      "family_id": "ffea2b5",
+      "type": "BothSwap"
+    },
+    {
+      "intervention_idx": 266,
+      "base_task_id": "771d8fc_1",
+      "family_id": "771d8fc",
+      "type": "TargetDrop"
+    }
+  ]
+}
