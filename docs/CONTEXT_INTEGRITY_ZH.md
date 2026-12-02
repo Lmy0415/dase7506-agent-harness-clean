@@ -91,3 +91,5 @@ P1、P2、P3 分别获得 61、301、153 条模型用量回执，费用峰价上
 ## 独立外部题库
 
 四个公开题库的离线调查已经检验了默认消息构造、状态持久性、任务复用和评分依赖。ToolSandbox 的原生撤销题将两条真实写入回执各保留一次；同一个设备依赖的三种设置均可出现部分执行。DynaRev 的 402 个里程碑用测试观测检查时，最新页面和错误均出现一次。InterruptBench 的原生提示保留当前页面，但会将新意图放在历史动作之前。AgentChangeBench 可用独立银行和教育域进一步审计原生工具回执。这些数值没有进入四族 P2 成功率的分母。[外部调查与离线记录](EXTERNAL_FEASIBILITY_ZH.md)
+
+后续已从候选中选定 AgentChangeBench。其原生序列化在 526 次重建决策上保留全部 1,883 次回执出现。完整结果、剩余 20 个独立目标的循环复核及新版英文论文均已公开。[外部完整报告](https://github.com/Lmy0415/dase7506-agent-harness-clean/blob/research/harness-external-validation/docs/EXTERNAL_VALIDATION_ZH.md) · [综合英文论文](https://github.com/Lmy0415/dase7506-agent-harness-clean/blob/research/harness-external-validation/deliverables/context_integrity/report.pdf)

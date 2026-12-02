@@ -14,3 +14,5 @@
 最终研究结论见[中文报告](docs/CONTEXT_INTEGRITY_ZH.md)与[英文论文](deliverables/context_integrity/report.pdf)。复算见[证据索引](docs/CONTEXT_EVIDENCE_INDEX.md)、[账本](BUDGET.md)和[阶段登记](EXPERIMENT_REGISTRY.json)。完整论文署名仍待学生填写。
 
 P5 公开发布版本为 [092fc82](https://github.com/Lmy0415/dase7506-agent-harness-clean/commit/092fc820b1cd6e8292b94038803d3606dca89bee)。四个外部题库的实测条件、评分方法与可用任务族见[可行性调查](docs/EXTERNAL_FEASIBILITY_ZH.md)。
+
+独立子分支已公开 48 个目标序列的回执与状态审计，以及另 20 个目标的重复读取检查。526 次决策的重建回执全部对齐。保留组两题出现同一校园搜索的连续空读（5 次、94 次）。跨模型 P4 暂缓，外部验证未新增模型费用。[外部报告](https://github.com/Lmy0415/dase7506-agent-harness-clean/blob/research/harness-external-validation/docs/EXTERNAL_VALIDATION_ZH.md) · [综合论文与逐题证据](https://github.com/Lmy0415/dase7506-agent-harness-clean/tree/research/harness-external-validation)

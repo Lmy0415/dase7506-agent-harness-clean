@@ -62,3 +62,5 @@ PYTHONPATH=.upstream/InterventionBench/src:. python -m pytest -q tests/test_upst
 ## P5 完成后的结算
 
 四次正式单步请求全部获得 DeepSeek Flash 用量回执，阶段上限 1 USD。输入 46,366 token（缓存命中 22,912），输出 2,366 token，实测用量按峰价折合 0.010012872 USD。四次服务指纹相同。各阶段至此共 519 笔、0.469221852 USD。全项目 16,186 笔已结算上界 6.722950086 USD，3 笔历史未决占用 0.945561600 USD；累计占用 7.668511686 USD。保守可用 12.331488314 USD，其中 1 USD 异常预留，常规可用 11.331488314 USD。P4 根据用户决定暂缓，0 笔。下列文件是当前共享账本的脱敏导出。[P5 逐笔](results/context_integrity/p5/verified_requests.json) · [各阶段](results/context_integrity/budget_close.json)
+
+独立外部验证的模型请求为零，最新共享账本与 P5 结算一致。[冻结样本与外部结果](https://github.com/Lmy0415/dase7506-agent-harness-clean/blob/research/harness-external-validation/docs/EXTERNAL_VALIDATION_ZH.md)

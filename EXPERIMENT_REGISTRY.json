@@ -70,5 +70,13 @@
     ],
     "model_requests": 0,
     "report": "docs/EXTERNAL_FEASIBILITY_ZH.md"
+  },
+  "external_validation_delivery": {
+    "branch": "research/harness-external-validation",
+    "report_commit": "c2ecce09256dc407f150196fddf9a7e8f18142d8",
+    "frozen_goal_sequences": 48,
+    "strict_subset": 37,
+    "additional_heldout_goal_sequences": 20,
+    "new_provider_calls": 0
   }
 }
