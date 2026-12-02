@@ -1,0 +1,9 @@
+{
+  "source": "AgentChangeBench education, static definition census",
+  "remaining_ids": 58,
+  "unseen_ordered_goals": 0,
+  "unseen_joint_templates": 6,
+  "unseen_joint_templates_prescribing_resource_search": 0,
+  "unused_ids_prescribing_resource_search": 2,
+  "scope": "Optional resource calls can also arise where the official tool rubric does not prescribe one."
+}

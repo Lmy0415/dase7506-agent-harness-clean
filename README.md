@@ -1,6 +1,6 @@
 # DASE7506 Final Project
 
-本研究分支的入口为[中文研究报告](docs/CONTEXT_INTEGRITY_ZH.md)、[英文 IEEE 论文](deliverables/context_integrity/report.pdf)和[阶段状态](STATUS.md)。冻结设置、逐题证据及恢复命令见[复核说明](docs/CONTEXT_REPRODUCE_ZH.md)。下文保留前一阶段的使用说明。
+本分支包括[独立外部验证](docs/EXTERNAL_VALIDATION_ZH.md)及[四库可行性调查](docs/EXTERNAL_FEASIBILITY_ZH.md)。完整项目的入口为[中文研究报告](docs/CONTEXT_INTEGRITY_ZH.md)、[英文 IEEE 论文](deliverables/context_integrity/report.pdf)和[阶段状态](STATUS.md)。冻结设置、逐题证据及恢复命令见[复核说明](docs/CONTEXT_REPRODUCE_ZH.md)。下文保留前一阶段的使用说明。
 
 **Status:** Research and engineering deliverables are complete. The paper awaits the students' author details and formal course submission.
 

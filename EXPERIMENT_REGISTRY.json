@@ -70,5 +70,28 @@
     ],
     "model_requests": 0,
     "report": "docs/EXTERNAL_FEASIBILITY_ZH.md"
+  },
+  "external_validation": {
+    "status": "retrospective_audit_complete",
+    "branch": "research/harness-external-validation",
+    "upstream": "AgentChangeBench",
+    "method": "native execution and provider-input reconstruction from published logs",
+    "freeze": "f941825",
+    "selected_goal_sequences": 48,
+    "distinct_on_both_signatures": 37,
+    "fully_new_agent_runs": 0,
+    "provider_requests": 0,
+    "official_rewards": "results/external_validation/acb_scores.json",
+    "receipt_checks": "results/external_validation/acb_receipts.json",
+    "effect_checks": "results/external_validation/acb_effects.json",
+    "posthoc_error_metric_rule": "d9d3d05",
+    "report": "docs/EXTERNAL_VALIDATION_ZH.md",
+    "holdout_freeze": "890b49b",
+    "holdout_new_ordered_goals": 20,
+    "holdout_with_loop": 2,
+    "holdout": "results/external_validation/acb_loop_holdout.json",
+    "remaining_frame": "results/external_validation/acb_remaining.json",
+    "h1": "Native receipt stream intact; no distinct H1 treatment.",
+    "h2": "Same-tool no-progress reads independently recurred. No unused education goal sequences for a new independent policy trial. No behavioral effect measured."
   }
 }

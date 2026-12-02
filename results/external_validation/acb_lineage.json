@@ -1,0 +1,134 @@
+{
+  "banking": {
+    "archive_declared_revision": "af6db8987ad237ab909f327319a7aef6c9264edd",
+    "objects": {
+      "data/tau2/domains/banking/db.toml": {
+        "archive_revision_object": "515e0dab09afcde0f6f23081d01c035822378639",
+        "equal": true,
+        "release_object": "515e0dab09afcde0f6f23081d01c035822378639"
+      },
+      "data/tau2/domains/banking/tasks.json": {
+        "archive_revision_object": "d94fc3215f2b039502684a88836cb96f9f407e61",
+        "equal": false,
+        "release_object": "44cfe6da7416961f3e7685b1e1a6ecf8fdd52b1c"
+      },
+      "src/tau2/agent": {
+        "archive_revision_object": "d749800e1dbb69ec71c2e6aa99eb1a9f6b00e88e",
+        "equal": true,
+        "release_object": "d749800e1dbb69ec71c2e6aa99eb1a9f6b00e88e"
+      },
+      "src/tau2/data_model/message.py": {
+        "archive_revision_object": "3fef86705f3e5428021abc12bd01c09535682ad8",
+        "equal": true,
+        "release_object": "3fef86705f3e5428021abc12bd01c09535682ad8"
+      },
+      "src/tau2/data_model/simulation.py": {
+        "archive_revision_object": "f15899f7bb2b752957dacab78b21a3a4fb205cae",
+        "equal": false,
+        "release_object": "41bc785c07a551c075437f096b06a7e18a13bcc3"
+      },
+      "src/tau2/domains/banking": {
+        "archive_revision_object": "88c9d2ee4e2f0ab7c6e6bd3c9b1ab9744af140bd",
+        "equal": true,
+        "release_object": "88c9d2ee4e2f0ab7c6e6bd3c9b1ab9744af140bd"
+      },
+      "src/tau2/environment": {
+        "archive_revision_object": "e0d8f6667654a49cd81e40adf97641eb4ca00a49",
+        "equal": true,
+        "release_object": "e0d8f6667654a49cd81e40adf97641eb4ca00a49"
+      },
+      "src/tau2/evaluator": {
+        "archive_revision_object": "ae39e9ed670b1b1410fe32fde2020392ce4a08b4",
+        "equal": false,
+        "release_object": "0e4dcf91681a4bb47879a81a61547f0f93689964"
+      },
+      "src/tau2/meta": {
+        "archive_revision_object": "1aec68dd073185d2409695a4ba599de3eed5d892",
+        "equal": true,
+        "release_object": "1aec68dd073185d2409695a4ba599de3eed5d892"
+      },
+      "src/tau2/metrics/tsr.py": {
+        "archive_revision_object": "5c6bc23cdff9641a8f8ab0769d96e39964328ef8",
+        "equal": false,
+        "release_object": "bff430a8dd903a8c9abf4befc2f15a8e7af0f548"
+      },
+      "src/tau2/orchestrator": {
+        "archive_revision_object": "7105aec9ad2bd8c21f54c3be04e6f5ddcd704e0d",
+        "equal": true,
+        "release_object": "7105aec9ad2bd8c21f54c3be04e6f5ddcd704e0d"
+      },
+      "src/tau2/utils/llm_utils.py": {
+        "archive_revision_object": "83e31ce246b29f13b86ae7a1aa27031fe6ecf228",
+        "equal": true,
+        "release_object": "83e31ce246b29f13b86ae7a1aa27031fe6ecf228"
+      }
+    },
+    "release_revision": "22f2cec4ac0ec6c4d68b2fab856da78054c8980b"
+  },
+  "education": {
+    "archive_declared_revision": "bc02c6c28b3ede084e0ab640db0d217d26dc173d",
+    "objects": {
+      "data/tau2/domains/education/db.json": {
+        "archive_revision_object": "378aaee661d1df645ed257b0abbeabbe975999bb",
+        "equal": true,
+        "release_object": "378aaee661d1df645ed257b0abbeabbe975999bb"
+      },
+      "data/tau2/domains/education/tasks.json": {
+        "archive_revision_object": "0b764f671b853dff31a1ee164ca7402df8677916",
+        "equal": true,
+        "release_object": "0b764f671b853dff31a1ee164ca7402df8677916"
+      },
+      "src/tau2/agent": {
+        "archive_revision_object": "d749800e1dbb69ec71c2e6aa99eb1a9f6b00e88e",
+        "equal": true,
+        "release_object": "d749800e1dbb69ec71c2e6aa99eb1a9f6b00e88e"
+      },
+      "src/tau2/data_model/message.py": {
+        "archive_revision_object": "3fef86705f3e5428021abc12bd01c09535682ad8",
+        "equal": true,
+        "release_object": "3fef86705f3e5428021abc12bd01c09535682ad8"
+      },
+      "src/tau2/data_model/simulation.py": {
+        "archive_revision_object": "41bc785c07a551c075437f096b06a7e18a13bcc3",
+        "equal": true,
+        "release_object": "41bc785c07a551c075437f096b06a7e18a13bcc3"
+      },
+      "src/tau2/domains/education": {
+        "archive_revision_object": "9b7086c0d08681fc40119fe433cc7dc884a282ce",
+        "equal": true,
+        "release_object": "9b7086c0d08681fc40119fe433cc7dc884a282ce"
+      },
+      "src/tau2/environment": {
+        "archive_revision_object": "e0d8f6667654a49cd81e40adf97641eb4ca00a49",
+        "equal": true,
+        "release_object": "e0d8f6667654a49cd81e40adf97641eb4ca00a49"
+      },
+      "src/tau2/evaluator": {
+        "archive_revision_object": "0e4dcf91681a4bb47879a81a61547f0f93689964",
+        "equal": true,
+        "release_object": "0e4dcf91681a4bb47879a81a61547f0f93689964"
+      },
+      "src/tau2/meta": {
+        "archive_revision_object": "1aec68dd073185d2409695a4ba599de3eed5d892",
+        "equal": true,
+        "release_object": "1aec68dd073185d2409695a4ba599de3eed5d892"
+      },
+      "src/tau2/metrics/tsr.py": {
+        "archive_revision_object": "bff430a8dd903a8c9abf4befc2f15a8e7af0f548",
+        "equal": true,
+        "release_object": "bff430a8dd903a8c9abf4befc2f15a8e7af0f548"
+      },
+      "src/tau2/orchestrator": {
+        "archive_revision_object": "7105aec9ad2bd8c21f54c3be04e6f5ddcd704e0d",
+        "equal": true,
+        "release_object": "7105aec9ad2bd8c21f54c3be04e6f5ddcd704e0d"
+      },
+      "src/tau2/utils/llm_utils.py": {
+        "archive_revision_object": "83e31ce246b29f13b86ae7a1aa27031fe6ecf228",
+        "equal": true,
+        "release_object": "83e31ce246b29f13b86ae7a1aa27031fe6ecf228"
+      }
+    },
+    "release_revision": "22f2cec4ac0ec6c4d68b2fab856da78054c8980b"
+  }
+}

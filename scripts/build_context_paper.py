@@ -169,8 +169,8 @@ def data():
             f"Native used {native['n_requests']} model requests for {native['dispatches']} new simulator operations. "
             f"The limit was reached in {limits['resources']}/{limits['n']} restricted runs versus {native['resources']}/{native['n']} native runs "
             "under the token-or-step definition. This small paired sample documents a throughput change with uncertain success-rate effect.")
-    macros["CrossModelText"] = ("DeepSeek Flash was the only model with an authorized, usable provider credential in this study. "
-        "We could not conduct a second-family pilot or estimate the effect in another model family.")
+    macros["CrossModelText"] = ("All prospective comparisons used DeepSeek Flash. "
+        "The released conversations support a second harness audit, while the behavioral effect of receipt preservation in another model family remains unknown.")
     shopping = {(r["idx"], r["arm"]): r for r in load(R / "p5/live_cells.json")}
     p5_receipts = load(R / "p5/verified_requests.json")
     if len(shopping) != 4 or len(p5_receipts) != 4 or not all(
@@ -209,6 +209,57 @@ def data():
         f"This phase settled {calls} model receipts covering {inputs:,} input and {outputs:,} output tokens, at a peak-price upper bound of "
         f"USD {new/1e9:.6f}. Of USD {budget['available_nano_usd']/1e9:.4f} remaining, USD {budget['exception_reserve_nano_usd']/1e9:.2f} was reserved for exceptions. "
         "The audit and deterministic controls used no paid calls.").replace("; ", ". ")
+    external = ROOT / "results/external_validation"
+    decisions = load(external/"acb_receipts.json")
+    effects = load(external/"acb_effects.json")["summary"]["all"]["all"]["counts"]
+    original = load(external/"acb_scores.json")["all_frozen"]
+    sensitivity = load(external/"acb_error_sensitivity.json")["summaries"]["both/all"]
+    full = decisions["all_48"]["decisions"]
+    strict = decisions["distinct_on_both_37"]
+    at_shift = full["after_judge_user_aligned_revision_with_prior_receipt"]
+    calls_replayed = effects["strict_matched_calls"]
+    all_decisions = full["all"]
+    macros["ExternalAbstract"] = (
+        f"The native serializer preserved every expected tool result across {all_decisions['inputs']} reconstructed decisions "
+        f"in {original['frozen_tasks']} published AgentChangeBench conversations.")
+    macros["ExternalEvidence"] = (
+        f"From four candidate benchmarks we selected {original['frozen_tasks']} published GPT-4o conversations from the banking and education "
+        f"releases of AgentChangeBench~\\cite{{acb}}. Selection used distinct within-domain goal sequences and preceded outcome inspection. "
+        f"A maximum matching identified {strict['cases']} cases with distinct ordered goal sequences and distinct ordered tool-rubric templates within each domain. "
+        "We substituted archived choices for inference and captured each serialized model input. "
+        "The serializer and domain tools matched the archive-declared commits. "
+        f"Across {all_decisions['inputs']} decisions, all {all_decisions['expected_occurrences']:,} expected receipt occurrences appeared with the right call IDs, contents and order. "
+        "Each input counts its visible receipts once. "
+        f"The stricter subset retained all {strict['decisions']['all']['expected_occurrences']:,} occurrences in {strict['decisions']['all']['inputs']} decisions. "
+        f"Among {at_shift['inputs']} decisions following a user turn that the archived judge marked as a revision and for which a prior tool result existed, "
+        f"all {at_shift['expected_occurrences']} occurrences were intact. The original network requests were unavailable. "
+        f"The historical task files lacked {original['historical_task_missing']} IDs, but all archived task definitions matched the loaded release.")
+    macros["ExternalEffects"] = (
+        f"Local re-execution reproduced the archived returns of all {calls_replayed} original calls. Of {effects['multi_call_batches']} batches containing multiple calls, "
+        f"{effects['partial_business_commit_then_error_batches']} included a state change before an error. A card was unlocked before a dispute call failed. "
+        f"Of {effects['repeated_identical_calls']} calls repeating a tool and arguments, {effects['matched_repeat_with_previous_and_current_mutation']} changed the business database on both executions. "
+        "The published archives contain no original terminal database snapshots.")
+    macros["ExternalMeasurement"] = (
+        f"Published task rewards averaged {original['published_reward_mean_scored_only']:.3f} across {original['stored_reward_count']} cases. "
+        "Some education tools returned explicit error text while leaving the native error flag unset. After observing this discrepancy, "
+        "we specified a secondary check that treats a decoded reply beginning with \\texttt{Error:} as a tool failure. "
+        f"On the same {sensitivity['original']['total_calls']} calls, this changed the count credited as correct from {sensitivity['original']['correct_calls']} "
+        f"to {sensitivity['sensitivity_v1']['correct_calls']}. The published task rewards were preserved throughout.")
+    loop_audit = load(external/"acb_loop_holdout.json")
+    remaining = load(external/"acb_remaining.json")
+    cohorts = loop_audit["cohorts"]
+    discovery, holdout = cohorts["discovery"]["all"], cohorts["holdout"]["all"]
+    runs = [(case["cohort"], episode) for case in loop_audit["cases"] for episode in case["audit"]["loops"]]
+    if not all(r["tool"] == "search_campus_resources" and r["explicit_empty_or_no_match"] for _, r in runs):
+        raise ValueError("The loop description requires campus resource searches returning no matches.")
+    lengths = " and ".join(str(n) for n in sorted(r["decisions"] for cohort, r in runs if cohort == "holdout"))
+    macros["ExternalLoops"] = (
+        f"One discovery conversation contained {discovery['maximum_run_in_cohort']} consecutive identical campus-resource queries with the same no-match response. "
+        f"Among {holdout['frozen_cases']} further conversations selected from previously unused goal sequences, "
+        f"{holdout['cases_with_loop']} contained the same loop, with {lengths} consecutive queries. "
+        f"The {remaining['remaining_ids']} remaining education IDs add {remaining['unseen_ordered_goals']} new ordered goals. "
+        f"None of their {remaining['unseen_joint_templates']} new goal--tool templates prescribes this search. "
+        "A prompt to reconsider an unchanged result remains a candidate. Its effect on task completion or cost has yet to be tested.")
     return "".join("\\long\\def\\" + k + "{" + str(v) + "}\n" for k,v in macros.items())
 
 

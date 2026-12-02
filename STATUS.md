@@ -14,3 +14,7 @@
 最终研究结论见[中文报告](docs/CONTEXT_INTEGRITY_ZH.md)与[英文论文](deliverables/context_integrity/report.pdf)。复算见[证据索引](docs/CONTEXT_EVIDENCE_INDEX.md)、[账本](BUDGET.md)和[阶段登记](EXPERIMENT_REGISTRY.json)。完整论文署名仍待学生填写。
 
 P5 公开发布版本为 [092fc82](https://github.com/Lmy0415/dase7506-agent-harness-clean/commit/092fc820b1cd6e8292b94038803d3606dca89bee)。四个外部题库的实测条件、评分方法与可用任务族见[可行性调查](docs/EXTERNAL_FEASIBILITY_ZH.md)。
+
+外部验证分支已完成 48 个固定目标序列的回放。其中严格子集 37 个，全部 526 次原生决策中的回执序列一致。222 次工具调用均与归档吻合，新增模型请求为零。[外部验证报告](docs/EXTERNAL_VALIDATION_ZH.md)
+
+在另行冻结的 20 个剩余目标中，2 题复现同一工具的循环空读（5、94 次）。剩余教育题的结构不足以建立新的独立 H2 正式队列。公开保留原生对照、局部效果、原分与敏感性分析，停止该库付费扩展。[证据与停止决定](docs/EXTERNAL_VALIDATION_ZH.md)

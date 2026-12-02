@@ -30,3 +30,28 @@ python3 -m scripts.context_verify
 论文的数值根据逐题结果生成。使用系统 Tectonic 与 Poppler，运行 `.venv/bin/python -m scripts.build_context_paper`，程序会从归档中解包后编译，形成 `deliverables/context_integrity/report.pdf`、`main.tex`、`data.tex` 和可上传的 ZIP。需要的标准 IEEEtran 类由 TeX 发行版或 Overleaf 提供。历史两个 τ-bench 分支的来源与聚合数字已记录在公开 JSON 中。
 
 P4 按用户决定暂缓。P5 的四次决策已全部派发并取得回执。勘误冻结于 f300ff6，逐项比较原始请求、边界状态、回复和费用可在原实验机运行 `.venv/bin/python -m scripts.context_p5_reconcile` 和 `.venv/bin/python -m scripts.context_budget_report`。公开复核直接使用[四条单步记录](../results/context_integrity/p5/live_cells.json)和[费用与派发统计](../results/context_integrity/p5/verified_requests.json)。[冻结设计](../protocol/context_p5_cart.md)
+
+## 独立外部回放
+
+外部研究使用 Python 3.11。原始公开归档和解释器放在本地忽略目录。首次安装及下载上游 Git 对象时需要网络，审计与论文重建全程无需模型凭据。已有研究分支可以先运行最后一条公开交叉检查命令。完整重放所需文件、两个归档指纹、样本与分析范围已固定于 f941825，历史数据只在本地读取。
+
+```sh
+git clone https://github.com/Maniktherana/AgentChangeBench.git .upstream/agentchangebench
+git -C .upstream/agentchangebench checkout --detach 22f2cec4ac0ec6c4d68b2fab856da78054c8980b
+git -C .upstream/agentchangebench fetch origin af6db8987ad237ab909f327319a7aef6c9264edd bc02c6c28b3ede084e0ab640db0d217d26dc173d
+python3.11 -m venv .upstream/agentchange-venv
+.upstream/agentchange-venv/bin/pip install -r protocol/ext_acb_requirements.txt
+.upstream/agentchange-venv/bin/pip install --no-deps .upstream/agentchangebench
+python3 -m scripts.ext_acb_lineage
+python3 -m scripts.ext_acb_receipts
+python3 -m scripts.ext_acb_effects
+.upstream/agentchange-venv/bin/python scripts/ext_acb_scores.py
+python3 -m scripts.ext_acb_error_sensitivity
+.upstream/agentchange-venv/bin/python -m scripts.ext_acb_loop_audit
+python3 -m scripts.ext_acb_remaining
+python3 -m scripts.ext_acb_verify
+```
+
+逐题文件分别保留了回执完整性、状态效果、原官方成绩和事后复评的证据。直接重编综合论文可运行 `python3 -m scripts.build_context_paper`。[外部验证报告](EXTERNAL_VALIDATION_ZH.md)
+
+重复读取另有一个独立冻结的 20 目标样本。上述检查核对其与发现集在有序目标上没有重合。
