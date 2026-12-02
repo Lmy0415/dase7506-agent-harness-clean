@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "design": "two observed historical cases; one decision for each fresh arm; historical offline effect controls",
   "phase_max_usd": 1.0,
   "paid_requests_max": 4,
@@ -33,7 +33,11 @@
       "native_input_sha256": "af8714521dab7e936885d2fff5678b9d6a08496b897b199d2fa99ffb8c28b953",
       "boundary_state_sha256": "d4c5e58ef64af2cf322cc73f6a9fa5dad4e7e9f5d0fd6a59bdd4af5d610d80ea",
       "account_cart_sha256": "d419e41c030c4073c9528ab8fa4dfe4f4b31d0adefbd0b1ead572b4e925f9c1d",
-      "boundary_dispatches": 26
+      "boundary_dispatches": 26,
+      "outbound_sha256": {
+        "H": "af8714521dab7e936885d2fff5678b9d6a08496b897b199d2fa99ffb8c28b953",
+        "H+P": "a7a0ecd783e3f3acb9f13ccc80ae9170cd9f5b1e933ba91d1d46a5d5b6bb09de"
+      }
     },
     "479": {
       "decision": 12,
@@ -41,11 +45,15 @@
       "native_input_sha256": "60a5657a240f28bf44e7e890eeb57a606abb3fca01214329ab3e0902a1339aa4",
       "boundary_state_sha256": "0249d1ed27c136f7fe493ac9d864c55e76a71e76a9bf9d413aabd004f8e1d627",
       "account_cart_sha256": "4666fe8b5d76e7f9880d2a9c90f21f52702376084a1580556d9506bd367ad60b",
-      "boundary_dispatches": 13
+      "boundary_dispatches": 13,
+      "outbound_sha256": {
+        "H": "60a5657a240f28bf44e7e890eeb57a606abb3fca01214329ab3e0902a1339aa4",
+        "H+P": "3a880cb253e491d22c9ed3c2fd668dcc6e5eaf3ca418ab19a6bb1f0c88b520b4"
+      }
     }
   },
   "source_sha256": {
-    "scripts/context_p5_cart.py": "e5e326caaeae8c9d95bac43df487bd5ab02fb196bad4733c370509506ad2f816",
+    "scripts/context_p5_cart.py": "480169c8f3a9a53712d034ccc561bdc5ff1258dc89c70c131ea0f594ed54d44d",
     "scripts/context_measurement_audit.py": "fa8203171fea7909c86d4e4647d2e0f9b8a917fc0926c1be13a5f2e6a25dddca",
     "scripts/upstream_cell.py": "d4d0f1cafc439c2c9b8901eab12242ff9385b559847725969c834c87511af555",
     "scripts/upstream_sandbox.py": "17182ecd4f494509770d65f2e76e4df67209b9d0688e442bd6bdfd0b87554dcd",
@@ -55,5 +63,7 @@
     "src/context_integrity.py": "9470880751c0e989b9d304983bc3b0af8653410d5a0924f06c4d794361d100e7"
   },
   "controls_sha256": "8719dda97794a400e37fae4928133ca0e1e4fd24da19898050500785747001fd",
-  "protocol_sha256": "7e6534caa94b4f5cf7945ab0c3593a75b25e023bd291a7df44e44ddb58807fce"
+  "protocol_sha256": "96de3d18ae12963f7c048a6d5533b607d1ac308a27d32dc435be57f1b7c18274",
+  "prior_manifest_sha256": "6d2c4275472f3135dad92ce94d5afff7610bfe2f244f3f346a517ae7f3241f0b",
+  "amendment": "User-approved placement of identical prompt in one leading system message; no native system role in either archived transcript. Registered before any fresh decision."
 }

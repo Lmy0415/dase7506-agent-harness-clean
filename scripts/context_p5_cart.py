@@ -81,11 +81,10 @@ def differences(before, after):
 def treatment(messages, arm):
     if arm != 'H+P':
         return messages
-    out = [dict(m) for m in messages]
-    if not out or out[0]['role'] != 'system':
-        raise ValueError('Missing native system instruction')
-    out[0]['content'] += '\n\n' + PROMPT
-    return out
+    if not messages or any(m['role']=='system' for m in messages):
+        raise ValueError('Expected the frozen native transcript without a system message')
+    return [{'role':'system', 'content':PROMPT}, *messages]
+
 
 
 def run(idx, arm, archive):
@@ -163,7 +162,8 @@ def run(idx, arm, archive):
                         reference=frozen['boundaries'][str(idx)]
                         identity={'native_input_sha256':digest(native),'boundary_state_sha256':digest(observed_state),
                                   'account_cart_sha256':digest(before)}
-                        if any(reference[k]!=v for k,v in identity.items()) or not receipt_match:
+                        if (any(reference[k]!=v for k,v in identity.items()) or not all(exact) or not receipt_match
+                                or digest(to_model) != reference['outbound_sha256'][arm]):
                             raise ValueError('Live boundary failed frozen state/receipt/input checks')
                         journal=folder/'provider_reply.json'
                         if journal.exists():
