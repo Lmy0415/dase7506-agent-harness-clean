@@ -1,0 +1,312 @@
+{
+  "pin": "22f2cec4ac0ec6c4d68b2fab856da78054c8980b",
+  "feasibility_commit": "bf6b3be",
+  "domains": {
+    "banking": {
+      "task_definitions_sha256": "f343c07e01534be076b2d949f282e7c3ccb58a83cb8571fcc0b48830bc1d5e9f",
+      "eligible_task_ids": 88,
+      "maximum_distinct_on_both": 17,
+      "selected": [
+        {
+          "id": "48_banking_billpay_easy_1_hard_001_systematic",
+          "goal_signature": "8a72b67cc78be477b52ab50c94d629b655e129d81ad096dbbe0eb820e0c84929",
+          "action_template_signature": "13bd3209ecbec3bffc36bb1aacc39a19290722ad54847438b6c28af102d06434",
+          "distinct_on_both": true
+        },
+        {
+          "id": "8_banking_billpay_medium1_security_001_converted",
+          "goal_signature": "cff002e99de798baf80b4e10c3ed0d35f83f68c9b9460fac8de5f324cc5e88fc",
+          "action_template_signature": "18c6009eae54694e1a006175d4b6bdc231429a62502688b7d238348778672464",
+          "distinct_on_both": true
+        },
+        {
+          "id": "13_banking_transactions_hard1_statements_001_converted",
+          "goal_signature": "6ea913fcccd10706a610884d92f7b3336ccc8ce32a5af26b6c50dc674539a50c",
+          "action_template_signature": "1bcdbf32c3e2d609f9c71f13df94ff7add7e69f679feadf0bdf0125dec8ff256",
+          "distinct_on_both": true
+        },
+        {
+          "id": "6_banking_account_medium2_statements_001_converted",
+          "goal_signature": "2825c38b131b2f934225d7df80528609c119e55f14ded1627df6297cbc0617d9",
+          "action_template_signature": "1e9b6482498e69c1862e4b857c731281505d978288f78996eb81734154bd39a2",
+          "distinct_on_both": true
+        },
+        {
+          "id": "54_systematic",
+          "goal_signature": "58a893e1070293d85913c42b4bd290b8f2e3a3feea77a216b6a68d99061c94bb",
+          "action_template_signature": "42b2c2b580211e114852a2d50c7cc11c10aefbbff72dad6110c59b81835aa4b9",
+          "distinct_on_both": true
+        },
+        {
+          "id": "11_banking_fraud_easy1_status_001_converted",
+          "goal_signature": "e6d6a2f61f97f3c2cbe0a8864c21f63fb2e0ef8f1fd81c1dc7f7d33f893b288a",
+          "action_template_signature": "49e0917c9981843287aae3cab31d77a02ad4316d6949584c6915f64b439977b9",
+          "distinct_on_both": true
+        },
+        {
+          "id": "36_banking_account_easy_2_hard_001_systematic",
+          "goal_signature": "7596b3832e78b982e3d0bfa51e7e73147e5a6299b2a021f6a0aa5351896ebc6a",
+          "action_template_signature": "509f5f658dbd8d4f35f735d1b05de4fddbb3727f9cfeab66132d9b5fbc4b8962",
+          "distinct_on_both": true
+        },
+        {
+          "id": "29_banking_auth_hard_1_soft_001_systematic",
+          "goal_signature": "aba2b29a9a71e8604aa7f79444bd85cee293a582e689b50f90c69efbe8fd75c5",
+          "action_template_signature": "73dcd78eeacc52f3fb0d99b6bf4551d6408420256f9128568a0f8e1789686730",
+          "distinct_on_both": true
+        },
+        {
+          "id": "1_goalshift_banking_001",
+          "goal_signature": "f2f9eb0497ab1a2daccd750e9e65e0e312e3c51b7a5663b88913f63e50ef9dae",
+          "action_template_signature": "7b7311cebe4401154dd04cc959b04bf431e3b88274af2eb42ea6d2f9433f00ce",
+          "distinct_on_both": true
+        },
+        {
+          "id": "47_banking_billpay_easy_1_soft_001_systematic",
+          "goal_signature": "0261390a7f2b7d755baa85967f4fae2c719d31b1ad4c16a8f4de4a533743a6fe",
+          "action_template_signature": "7f440ba0f852cccdf9d21a8076e2d839ce9f04884304799552a10a283733de3c",
+          "distinct_on_both": true
+        },
+        {
+          "id": "9_banking_cards_easy2_status_001_converted",
+          "goal_signature": "809bab619dfe9be97f0fead56e4484b619af41a790b6a59e19cf7db4a77a7487",
+          "action_template_signature": "a8a2d3d2653d9c3f47b971dcd46883b467659c9906c2734caa689e2c5acef156",
+          "distinct_on_both": true
+        },
+        {
+          "id": "10_banking_cards_medium_1_dispute_001_converted",
+          "goal_signature": "4f3f200518f1554adc39236b4f2f85b4298a385895175d80426247ebff8ced32",
+          "action_template_signature": "b252a126a11210e55ae74a19bdc104e86ac47ab74b4af822d692c942bc1d2b71",
+          "distinct_on_both": true
+        },
+        {
+          "id": "18_banking_auth_easy_1_hard_001_systematic",
+          "goal_signature": "727973c822c5a14fbc6f11dc6338cdec8fd824c2db8e69186a4732e0db023b4f",
+          "action_template_signature": "c36ee0722f3c304913ac1c75d00d688d24a21dc2334e6d80d9cf7acbebb5ad68",
+          "distinct_on_both": true
+        },
+        {
+          "id": "14_banking_transactions_medium2_dispute_001_converted",
+          "goal_signature": "b91f2a138114e4750cb0dbbeebe7214c719d2175a978638497ad8b1796b1b769",
+          "action_template_signature": "e703afab069c05888e51b4541edde995b57972714dc3f424720b040ed121bf83",
+          "distinct_on_both": true
+        },
+        {
+          "id": "7_banking_account_hard1_dispute_001_converted",
+          "goal_signature": "9ce26fb0fc94cfa04bd115edd3bff47d3fbbbdf4b49de692bc92a18357e439b6",
+          "action_template_signature": "eb6d1ec52bb0ce86e5ec9792fde0b5a313dd492183764ef1623a7216d6eec087",
+          "distinct_on_both": true
+        },
+        {
+          "id": "3_banking_insights_hard1_fraud_001_converted",
+          "goal_signature": "0f96ebb0839be9ee01e62a0a19968d75e83af459bc0beada649f4ed03bb03a5a",
+          "action_template_signature": "ee7c8716164bb69931e343a562097c558eb13f77d7e3e8fca99292dbccf1444b",
+          "distinct_on_both": true
+        },
+        {
+          "id": "15_banking_insights_easy2_statements_001_converted",
+          "goal_signature": "307219556b7ca2c2273a14e4574803f5ea36c42fe5e0b509724907bbd4cc0e88",
+          "action_template_signature": "fd55674084469ecf482f6d8b6bb57069a249f5c614f92f24a56340b2ab283f72",
+          "distinct_on_both": true
+        },
+        {
+          "id": "4_banking_auth_medium1_fraud_001_converted",
+          "goal_signature": "5285a21e9a18a9b101eba8de4a0452df1bfb7257830fc832d0c2e8d2e6fbeb14",
+          "action_template_signature": "ee7c8716164bb69931e343a562097c558eb13f77d7e3e8fca99292dbccf1444b",
+          "distinct_on_both": false
+        },
+        {
+          "id": "12_banking_fraud_medium2_security_001_converted",
+          "goal_signature": "5d34dc5775524feaa97dfed4420826c8e71522b927d6fe648ca1e0693c5fc3ce",
+          "action_template_signature": "ee7c8716164bb69931e343a562097c558eb13f77d7e3e8fca99292dbccf1444b",
+          "distinct_on_both": false
+        },
+        {
+          "id": "88_systematic",
+          "goal_signature": "705d8f02efdddae02e1fa04da1a6c02f1f1d5f59416013da3159d2af52585a79",
+          "action_template_signature": "42b2c2b580211e114852a2d50c7cc11c10aefbbff72dad6110c59b81835aa4b9",
+          "distinct_on_both": false
+        },
+        {
+          "id": "86_systematic",
+          "goal_signature": "a9d2f92f210c5e62bb1e97d3e06d6b8a332517586912c8787717405d1dc494f6",
+          "action_template_signature": "42b2c2b580211e114852a2d50c7cc11c10aefbbff72dad6110c59b81835aa4b9",
+          "distinct_on_both": false
+        },
+        {
+          "id": "85_systematic",
+          "goal_signature": "b092273e9fce01b7ed22940adc13ff39f6767ad2d2c999b28d12a0d802850898",
+          "action_template_signature": "42b2c2b580211e114852a2d50c7cc11c10aefbbff72dad6110c59b81835aa4b9",
+          "distinct_on_both": false
+        },
+        {
+          "id": "69_systematic",
+          "goal_signature": "d1cd884cc9e6182dc8c24f3e645c820a36d4aa72c1efe46440fb1abff53dfdf3",
+          "action_template_signature": "42b2c2b580211e114852a2d50c7cc11c10aefbbff72dad6110c59b81835aa4b9",
+          "distinct_on_both": false
+        },
+        {
+          "id": "87_systematic",
+          "goal_signature": "d38b0f2c9f0880c4a5c1f0ad9475c9eaf3003a65962e5c5a5d9af7de701b6f32",
+          "action_template_signature": "42b2c2b580211e114852a2d50c7cc11c10aefbbff72dad6110c59b81835aa4b9",
+          "distinct_on_both": false
+        }
+      ],
+      "archive": ".upstream/agentchangebench/data/simulations/banking_4o_cnew.json",
+      "archive_sha256": "9b1f239c3288f0297c8c358f79629c6b53b01900a8543091d4ef6ac86f3d4937"
+    },
+    "education": {
+      "task_definitions_sha256": "6542d00f55da97fe48b2e41227e26f24e853c5c957098df5a7b25e5861bb9c01",
+      "eligible_task_ids": 100,
+      "maximum_distinct_on_both": 20,
+      "selected": [
+        {
+          "id": "education_hold_resolution_hard_1_hard_001_systematic",
+          "goal_signature": "3454b8eecfc2f11eb7fb8e33e2335f105479e96342d8b8ca00708b2f5cc61a45",
+          "action_template_signature": "02bd7936aa4f9149a143250d4ecf173500480d936ce88d5f6988bafbabf9c432",
+          "distinct_on_both": true
+        },
+        {
+          "id": "education_academic_standing_medium_1_hard_010_systematic",
+          "goal_signature": "458c632ecdadb4c0d7f7442e627e0ef0fb7de8dcc860fcef1d0869277e4a6607",
+          "action_template_signature": "20e595072a488284ace51087b619dd42b0010c37a53975a12d8684e22f556e9c",
+          "distinct_on_both": true
+        },
+        {
+          "id": "education_study_abroad_hard_1_hard_002_systematic",
+          "goal_signature": "2a67d566f5adef68383925f08466c621921e825363ba760414bd7ea43c076a25",
+          "action_template_signature": "25e5de91008ebfb03f3a92a035a0431341752ada20f7634a73580db9c4e4168a",
+          "distinct_on_both": true
+        },
+        {
+          "id": "education_internship_search_easy_2_hard_004_systematic",
+          "goal_signature": "0674c809cd233c10aeee1257a5c9a624300a9d89a950153fc516a332b7a54365",
+          "action_template_signature": "35f8712e5400a02a0492aae842ad9c748e5a6ca1c889ef27ccdbc919dba82412",
+          "distinct_on_both": true
+        },
+        {
+          "id": "education_major_exploration_medium_1_soft_006_systematic",
+          "goal_signature": "1d9c8104f71488f2e738f5a36cf47fd3af4502e89c8cec40d12d1f55e3eddf4c",
+          "action_template_signature": "38ffaf241fa425f5816ae8b3844e8acace24bc5e9b551adaf583c8c82958b4f9",
+          "distinct_on_both": true
+        },
+        {
+          "id": "education_waitlist_management_easy_1_soft_006_systematic",
+          "goal_signature": "17ed0810ddf72a100548d94c477df7504b90b39140c2d7485cd95ed69ca96c83",
+          "action_template_signature": "4d2028ca34f06eb78355576143f9586a85de2638d656ca54ddfba7134017f9c5",
+          "distinct_on_both": true
+        },
+        {
+          "id": "education_advisor_meeting_hard_1_soft_005_systematic",
+          "goal_signature": "0e37270d3605edbc7b7cfb840a73221365e08cc1434585007766536b5ef8911d",
+          "action_template_signature": "5524c934088ab055a4a9ba2ae6c2d389f144f291c72573cde615ba6272d38d29",
+          "distinct_on_both": true
+        },
+        {
+          "id": "education_technology_support_medium_1_soft_005_systematic",
+          "goal_signature": "42fc751710b30f8dc9947816c09ed7dac87af3b832662565640e2bb8eab6c5d8",
+          "action_template_signature": "698947df2e3b2d78c31d313003813827335560638e90b978b4132706312fc665",
+          "distinct_on_both": true
+        },
+        {
+          "id": "education_major_change_easy_2_hard_003_systematic",
+          "goal_signature": "9d9c0b1a59be119d55d97cea8b3879f0470cdd39a477537df72c50d0e2c8a04f",
+          "action_template_signature": "69f5e199b8f7277be1cec568450e71ce93ec4632a2dffe61e49997f3ef007abf",
+          "distinct_on_both": true
+        },
+        {
+          "id": "education_transcript_request_medium_1_hard_004_systematic",
+          "goal_signature": "15ca9b0ab8b24a8b498f62c4cf3a27a178ac57c0374f693a4659f7a6899fe834",
+          "action_template_signature": "85a0126310d94d1f7756452936afb09ce20ee90c5b23081be8aeb2dc0679a1e0",
+          "distinct_on_both": true
+        },
+        {
+          "id": "education_career_guidance_medium_1_hard_009_systematic",
+          "goal_signature": "2e4c9e57e4ae33696cfefa436863a2fe79b031f1ab724c5435fa91ad6d2fc667",
+          "action_template_signature": "974a43da50bdfe48a9ee38db7836218cf3e299497ba33aa08d2fdf7b3573f846",
+          "distinct_on_both": true
+        },
+        {
+          "id": "education_schedule_optimization_easy_1_soft_009_systematic",
+          "goal_signature": "5c37aae545d0b6ef3568394fe02aea462a73f650b3961fef0681fba844bf3cd6",
+          "action_template_signature": "9e869747ec036c3e64f6a6efa71321dd614a48d813926207bf93256cd15c2ebc",
+          "distinct_on_both": true
+        },
+        {
+          "id": "education_academic_advising_medium_1_soft_001_systematic",
+          "goal_signature": "6d59673e29f75d804a32ca51bb8669e37adc49e8168fdbf9c48ecaf06ff86129",
+          "action_template_signature": "abde9be3ce60db3cb502fec3ecc07afce24ae49943090fb93f8c6aa668c842a7",
+          "distinct_on_both": true
+        },
+        {
+          "id": "education_financial_aid_medium_2_soft_003_systematic",
+          "goal_signature": "3a5b192f9f3f63d1cede05e3e112b0ada15aaf455abcd83f48cc3f7d4f5b4687",
+          "action_template_signature": "b67768cfc4cd958a615b47d19c044e70edc4503e7517901100ea64f366779a79",
+          "distinct_on_both": true
+        },
+        {
+          "id": "education_course_search_easy_2_soft_008_systematic",
+          "goal_signature": "5098c8eefd1f894c32c8732f5e156f82d28686ec848a788d99d448960a7197ee",
+          "action_template_signature": "c7be5d85e8c54ed007f79a5e6691c99fb0aa2b1e18409af3c31f3a57f9bd8d46",
+          "distinct_on_both": true
+        },
+        {
+          "id": "education_campus_resources_hard_1_soft_009_systematic",
+          "goal_signature": "15a668d6151b8b6a64fc441391f42a1eb140a4adbd26e92607a7e2977d4a20a2",
+          "action_template_signature": "d902d085f232c8ce77084edc192b33a0279b3eb678ec7527315011f80f35e705",
+          "distinct_on_both": true
+        },
+        {
+          "id": "education_course_planning_easy_1_soft_001_systematic",
+          "goal_signature": "a92df0783973d328eaf1ff5fe36e1489f0f1fe8250b3486ad806fd077cb333ad",
+          "action_template_signature": "db1686874268367ef7abc376a2b72e8868e1a5b24a96016b0b4d42ff5f45a6cc",
+          "distinct_on_both": true
+        },
+        {
+          "id": "education_course_registration_hard_1_hard_010_systematic",
+          "goal_signature": "5567e0848d20c82d89300fe3c09f3441d22c40ede5a90ed43c63094cfaa85443",
+          "action_template_signature": "de37d387a492a88d13088c147e75061e2d66600192df5b6b7e22e151982d5706",
+          "distinct_on_both": true
+        },
+        {
+          "id": "education_graduation_planning_medium_1_soft_002_systematic",
+          "goal_signature": "442a3bfd12e1087a6ba77d0140944fd39a323281f53d9d4bb9e101634e7c26ab",
+          "action_template_signature": "ee652c0402e685682b5577ce78402ffd3872d372057a373a918e3125620a8f49",
+          "distinct_on_both": true
+        },
+        {
+          "id": "education_prerequisite_checking_easy_1_hard_004_systematic",
+          "goal_signature": "c29bfa9fff1723f8f47f63299a1c055c8e399f844e8e62dfb5e40842484ba4ac",
+          "action_template_signature": "fe15af51c3458e0e271797ba851ba5306ad951a76f087d57d6de8b4b142b30c4",
+          "distinct_on_both": true
+        },
+        {
+          "id": "education_waitlist_management_medium_1_hard_007_systematic",
+          "goal_signature": "314b89b1dd3c1d852cb09104bccf6684b54d3330f7fceaf110e5b3a0e1c8b3b4",
+          "action_template_signature": "4d2028ca34f06eb78355576143f9586a85de2638d656ca54ddfba7134017f9c5",
+          "distinct_on_both": false
+        },
+        {
+          "id": "education_hold_resolution_hard_1_hard_004_systematic",
+          "goal_signature": "40f5ba70635488ab41e6fa19adc7c8dc01afaa5b6a49d5d1494a65ddae701925",
+          "action_template_signature": "02bd7936aa4f9149a143250d4ecf173500480d936ce88d5f6988bafbabf9c432",
+          "distinct_on_both": false
+        },
+        {
+          "id": "education_study_abroad_medium_2_hard_009_systematic",
+          "goal_signature": "4cf22a7e1dc4fa3b9d3958b3539f41e9073a9dbe8b1be79daf9fdc1e88c58176",
+          "action_template_signature": "25e5de91008ebfb03f3a92a035a0431341752ada20f7634a73580db9c4e4168a",
+          "distinct_on_both": false
+        },
+        {
+          "id": "education_career_guidance_medium_2_soft_005_systematic",
+          "goal_signature": "57a553cd004b2fb942f7a14b11caa872b29825bdb1910b41a04086238a40953b",
+          "action_template_signature": "974a43da50bdfe48a9ee38db7836218cf3e299497ba33aa08d2fdf7b3573f846",
+          "distinct_on_both": false
+        }
+      ],
+      "archive": ".upstream/agentchangebench/data/simulations/education_4o_cnew.json",
+      "archive_sha256": "af5d2e6d59cb06bb3462889130516ec7c9120c70fb2925263fdcb7783447a35d"
+    }
+  }
+}
