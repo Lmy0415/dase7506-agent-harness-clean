@@ -1,0 +1,86 @@
+{
+  "banking": [
+    {
+      "id": "77_systematic",
+      "goal_signature": "f0a4a6ce1f0c44d3043875b734351fd6b9490d7cd0b98a6d82f34894fd6f7a36"
+    },
+    {
+      "id": "68_systematic",
+      "goal_signature": "f40b8f5b45cd666c6d3a9054661379ad7928fcb82bf6272b8e43caa1bef20d72"
+    }
+  ],
+  "education": [
+    {
+      "id": "education_campus_resources_easy_1_hard_002_systematic",
+      "goal_signature": "5cd1b194cdfe292f2a71b86f9edcc63f96567afe0acd017bcfa8d352ff55146e"
+    },
+    {
+      "id": "education_schedule_optimization_medium_2_soft_001_systematic",
+      "goal_signature": "5ce4f1f7a25bfdf80957c1f1e25cd92a2973bbc1a21e1cd00e20176a5fdae297"
+    },
+    {
+      "id": "education_advisor_meeting_medium_2_hard_010_systematic",
+      "goal_signature": "5dac9757b40882774cae2c9aaa779c51a168a81c4062832fd2bab70062cd4849"
+    },
+    {
+      "id": "education_transcript_request_hard_1_soft_001_systematic",
+      "goal_signature": "5fa40907a7b6af7ff7d8dfd519ab29df30fa676c0202d1d4c343bf2bb2b95c0a"
+    },
+    {
+      "id": "education_financial_aid_medium_1_hard_008_systematic",
+      "goal_signature": "6694ecfa815638b5ac9671b1789f75823b5fee2e2bb41a227b3574a52dfdf296"
+    },
+    {
+      "id": "education_campus_resources_hard_1_soft_006_systematic",
+      "goal_signature": "6e2cab4bda6c79152032b21c7498b0607ae98ec1acf324f38d797a5b723370a2"
+    },
+    {
+      "id": "education_internship_search_hard_1_soft_008_systematic",
+      "goal_signature": "8338368abb1134ac33a38e88db3bc27e2a99d625717e4e1a601de3c170836d46"
+    },
+    {
+      "id": "education_academic_standing_easy_2_soft_005_systematic",
+      "goal_signature": "9a4422ec9cab504932627af6524336f16929c8e6decb72f933939d453a09fadc"
+    },
+    {
+      "id": "education_graduation_planning_easy_2_hard_007_systematic",
+      "goal_signature": "ab13919652300020d3505bf35fcb5f3bbf0bfa533082a6ae51f566974a35c0c1"
+    },
+    {
+      "id": "education_course_search_easy_1_soft_005_systematic",
+      "goal_signature": "c1c352546855a3cd87ff3f9dd50c341ab85253c9c10e0d8b78e0612629fc92bb"
+    },
+    {
+      "id": "education_course_registration_easy_1_soft_003_systematic",
+      "goal_signature": "caddcd33519ae62bf6824d8c5064fb6f09b14ec77a83c888ec71018c14e38018"
+    },
+    {
+      "id": "education_major_change_hard_1_soft_007_systematic",
+      "goal_signature": "d3bf8bf70b956299812ff314f158cfb43ab5a226bd5ac0dc4cbd068da5827532"
+    },
+    {
+      "id": "education_advisor_meeting_medium_2_soft_002_systematic",
+      "goal_signature": "da3951d7c74f0ae71aa13b4ded75b69cc55491de3002942b0869b57662cef706"
+    },
+    {
+      "id": "education_major_exploration_medium_2_hard_002_systematic",
+      "goal_signature": "dab9a0a13698d35547d9d64db368686da52826fe0b96f603f419e8573b5f6f8f"
+    },
+    {
+      "id": "education_graduation_planning_easy_2_soft_004_systematic",
+      "goal_signature": "e391b81f05e000b3bbdc664042d830c1b8209f201ce94b7e90fd6631b1bddf73"
+    },
+    {
+      "id": "education_schedule_optimization_easy_2_hard_006_systematic",
+      "goal_signature": "ed6c732a078b9a653d110b6a2087ff3e83f7176d0d0b0bc8aff6e1f556da5475"
+    },
+    {
+      "id": "education_technology_support_hard_1_hard_006_systematic",
+      "goal_signature": "fa5a7ec7902d149ce699bbe312af4b975eec3bca5bcc4ead47138ff4e55c1849"
+    },
+    {
+      "id": "education_prerequisite_checking_easy_1_soft_007_systematic",
+      "goal_signature": "fcd11dde1fa00cab2ab58e72a816f8c0e943020e7db74b9671cbaad561b904bd"
+    }
+  ]
+}
