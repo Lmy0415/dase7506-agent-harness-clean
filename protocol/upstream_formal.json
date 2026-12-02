@@ -1,0 +1,112 @@
+{
+  "cohort": "formal",
+  "commit": "7fe53126b93e8d3ef7e28bafbf8db6c6060e679e",
+  "sha256_data": "4212365f457fda19dbb642888990e1dff2c63bb4a3724998d3ae2362a588a4c1",
+  "conditions": [
+    "A",
+    "B",
+    "A_to_B"
+  ],
+  "model": "deepseek-flash",
+  "thinking": "disabled",
+  "official_max_steps": 40,
+  "official_max_output_tokens": 2048,
+  "inject_fraction": 0.5,
+  "historical_family_exclusions": 57,
+  "known_text_conflicts": 44,
+  "rank_salt": "7506-h-formal",
+  "tasks": [
+    {
+      "intervention_idx": 239,
+      "base_task_id": "f6f2e67_1",
+      "family_id": "f6f2e67",
+      "type": "TargetAdd"
+    },
+    {
+      "intervention_idx": 358,
+      "base_task_id": "36705ae_3",
+      "family_id": "36705ae",
+      "type": "BothSwap"
+    },
+    {
+      "intervention_idx": 282,
+      "base_task_id": "a1d3dfd_1",
+      "family_id": "a1d3dfd",
+      "type": "TargetDrop"
+    },
+    {
+      "intervention_idx": 631,
+      "base_task_id": "59fae45_3",
+      "family_id": "59fae45",
+      "type": "TargetAdd"
+    },
+    {
+      "intervention_idx": 78,
+      "base_task_id": "b0a8eae_1",
+      "family_id": "b0a8eae",
+      "type": "TargetSwap"
+    },
+    {
+      "intervention_idx": 760,
+      "base_task_id": "83a7951_2",
+      "family_id": "83a7951",
+      "type": "VerbDrop"
+    },
+    {
+      "intervention_idx": 159,
+      "base_task_id": "27e1026_1",
+      "family_id": "27e1026",
+      "type": "VerbAdd"
+    },
+    {
+      "intervention_idx": 7,
+      "base_task_id": "ce359b5_1",
+      "family_id": "ce359b5",
+      "type": "VerbSwap"
+    },
+    {
+      "intervention_idx": 815,
+      "base_task_id": "7264edc_1",
+      "family_id": "7264edc",
+      "type": "TargetDrop"
+    },
+    {
+      "intervention_idx": 241,
+      "base_task_id": "b6d1f70_1",
+      "family_id": "b6d1f70",
+      "type": "TargetAdd"
+    },
+    {
+      "intervention_idx": 479,
+      "base_task_id": "b0934aa_2",
+      "family_id": "b0934aa",
+      "type": "BothSwap"
+    },
+    {
+      "intervention_idx": 281,
+      "base_task_id": "3fcc458_1",
+      "family_id": "3fcc458",
+      "type": "TargetDrop"
+    }
+  ],
+  "sizing": {
+    "pilot_family_count": 3,
+    "pilot_cells": 18,
+    "pilot_http_attempts": 222,
+    "pilot_peak_nano_usd": 116664336,
+    "available_nano_usd": 3666897502,
+    "projected_formal_nano_usd": 629987414,
+    "headroom_nano_usd": 684060800,
+    "rounds": 4
+  },
+  "pre_freeze_review": {
+    "excluded_after_visible_instruction_review": [],
+    "added_requirements_reviewed": [
+      239,
+      631,
+      159,
+      241
+    ],
+    "selection": "Official visible additions identify an extra recipient, display field, action or delivery. Standalone-B wording varies by row."
+  }
+}
