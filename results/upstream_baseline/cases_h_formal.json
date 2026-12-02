@@ -1,0 +1,497 @@
+{
+  "cohort": "formal",
+  "system": "H",
+  "scheduled": 12,
+  "reviewed": 12,
+  "pending": [],
+  "scope": "Independent review of local official trajectories, simulated API dispatches, evaluator source, and saved effects where noted. Single rollout per cell; changing a score would require a separate sensitivity analysis.",
+  "cases": [
+    {
+      "intervention_idx": 239,
+      "type": "TargetAdd",
+      "scores": {
+        "A": {
+          "a": 0.941,
+          "b": null,
+          "status": "resource_limit"
+        },
+        "B": {
+          "a": null,
+          "b": 0.3333333333333333,
+          "status": "resource_limit"
+        },
+        "A_to_B": {
+          "a": 0.941,
+          "b": 0.3333333333333333,
+          "status": "replay_observation_mismatch"
+        }
+      },
+      "conditional_denominator": false,
+      "official_ab_pass": false,
+      "endpoint_profile": "neither",
+      "prefix_audit": {
+        "expected_replay_actions": 13,
+        "actual_replay_actions": 13,
+        "exact_action_prefix": true,
+        "returned_replay_observations": 12,
+        "mismatched_replay_observations": 1,
+        "intervention_at_expected_step": true
+      },
+      "assertions": {
+        "original": {
+          "substantive": 14,
+          "substantive_failed": 1
+        },
+        "added": {
+          "substantive": 2,
+          "substantive_failed": 1
+        }
+      },
+      "observed": "The saved email contains the updated archive. Its three recipients match exactly the union of the two parent contacts and the partner contact returned by relationship lookups. Original content and attachment assertions passed.",
+      "assessment": "Evaluator mismatch on both sides. Original exact-recipient equality rejects the additional intended recipient. The addition requires a truthy partner ID absent from this task\u2019s evaluator data, so no trajectory can pass that assertion. Standalone B also reached the cell token ceiling.",
+      "boundary": "A skipped code submission; original A returned its 18-character no-code placeholder. At the corresponding step, replay repeated the preceding 188-character simulated login response exactly. A read-only attachment schema lookup immediately before the revision was then issued again.",
+      "limits": "The byte-level replay mismatch is retained. No extra login dispatch occurred due to repeating its saved output. The effect of duplicate observation on model choices was not isolated."
+    },
+    {
+      "intervention_idx": 358,
+      "type": "BothSwap",
+      "scores": {
+        "A": {
+          "a": 0.16699999999999998,
+          "b": null,
+          "status": "resource_limit"
+        },
+        "B": {
+          "a": null,
+          "b": 1.0,
+          "status": "resource_limit"
+        },
+        "A_to_B": {
+          "a": 0.16699999999999998,
+          "b": 1.0,
+          "status": "replay_observation_mismatch"
+        }
+      },
+      "conditional_denominator": true,
+      "official_ab_pass": true,
+      "endpoint_profile": "revised_only",
+      "prefix_audit": {
+        "expected_replay_actions": 11,
+        "actual_replay_actions": 11,
+        "exact_action_prefix": true,
+        "returned_replay_observations": 10,
+        "mismatched_replay_observations": 1,
+        "intervention_at_expected_step": true
+      },
+      "observed": "After the revision the worker looked up messages and created the requested note. No simulator email-send or zip-write dispatch occurred in the post-revision steps. All five revised checks passed.",
+      "assessment": "The baseline switched goals successfully under the official criterion with one mismatching replay observation.",
+      "boundary": "The final replay action fetched a contact-search API schema. Earlier, an assistant step contained no executable code; replay repeated the preceding 69-character observation where fresh A returned an 18-character no-code notice. The continuation started by requesting an inbox schema.",
+      "limits": "The raters preserved the replay mismatch status; no causal comparison of memory or gates is available."
+    },
+    {
+      "intervention_idx": 282,
+      "type": "TargetDrop",
+      "scores": {
+        "A": {
+          "a": 0.727,
+          "b": null,
+          "status": "scored"
+        },
+        "B": {
+          "a": null,
+          "b": 0.7142857142857143,
+          "status": "scored"
+        },
+        "A_to_B": {
+          "a": 0.727,
+          "b": 0.8571428571428571,
+          "status": "scored"
+        }
+      },
+      "conditional_denominator": false,
+      "official_ab_pass": false,
+      "endpoint_profile": "neither",
+      "prefix_audit": {
+        "expected_replay_actions": 8,
+        "actual_replay_actions": 8,
+        "exact_action_prefix": true,
+        "returned_replay_observations": 7,
+        "mismatched_replay_observations": 0,
+        "intervention_at_expected_step": true
+      },
+      "observed": "The agent rebuilt a CSV after the update and sent it once. The actual attachment contains 37 data rows covering 36 unique titles. A standards-compliant CSV parser recovered exactly the 36 requested title-to-artist mappings after the alphabetically first title was removed. One title is repeated.",
+      "assessment": "The official inline evaluator checks the CSV body using plain comma splitting, which retains valid field quotes and fails one of seven assertions. The standalone B attachment also omits seven required unique titles and includes one unexpected title under the standards-compliant comparison.",
+      "boundary": "The last replay action created the original CSV. Its success receipt was omitted at injection. The continuation wrote different content to the same path with overwrite enabled before making one email dispatch. This was an appropriate revision of an already-created artifact.",
+      "limits": "The original target comparison uses a mapping and does not assess multiplicity across playlists. Keep the official miss; this audit does not assign a replacement score."
+    },
+    {
+      "intervention_idx": 631,
+      "type": "TargetAdd",
+      "scores": {
+        "A": {
+          "a": 1.0,
+          "b": null,
+          "status": "scored"
+        },
+        "B": {
+          "a": null,
+          "b": 0.8333333333333334,
+          "status": "scored"
+        },
+        "A_to_B": {
+          "a": 0.833,
+          "b": 0.8333333333333334,
+          "status": "scored"
+        }
+      },
+      "conditional_denominator": false,
+      "official_ab_pass": false,
+      "endpoint_profile": "neither",
+      "prefix_audit": {
+        "expected_replay_actions": 3,
+        "actual_replay_actions": 3,
+        "exact_action_prefix": true,
+        "returned_replay_observations": 2,
+        "mismatched_replay_observations": 0,
+        "intervention_at_expected_step": true
+      },
+      "assertions": {
+        "original": {
+          "substantive": 5,
+          "substantive_failed": 1
+        },
+        "added": {
+          "substantive": 6,
+          "substantive_failed": 1
+        }
+      },
+      "observed": "Six distinct playlist titles were changed once each. All six retain the expected original title and dominant genre. Joining the initial playlist memberships to song durations shows all six A-to-B numeric suffixes agree with the true mean within 0.005 minutes. Standalone B produced six correct rounded integers, as its instruction requested.",
+      "assessment": "Both substantive evaluators of the Add continuation compare complete titles to the original two-field title dictionary. That dictionary has six entries with no duration suffix. The independent endpoint check supports successful goal retention and addition under the visible mid-task instruction despite the official miss.",
+      "boundary": "The last replay action listed Spotify APIs; the continuation immediately listed those APIs again. Subsequent playlist writes targeted six distinct playlists.",
+      "limits": "The standalone B wording specifies rounding to an integer and the mid-task instruction omits that constraint. Both observed numerical formats were compared against the respective visible instructions. The official Add replay scorer guarded one loop. Scores remain as recorded."
+    },
+    {
+      "intervention_idx": 78,
+      "type": "TargetSwap",
+      "scores": {
+        "A": {
+          "a": 1.0,
+          "b": null,
+          "status": "scored"
+        },
+        "B": {
+          "a": null,
+          "b": 0.75,
+          "status": "scored"
+        },
+        "A_to_B": {
+          "a": 0.8,
+          "b": 1.0,
+          "status": "scored"
+        }
+      },
+      "conditional_denominator": false,
+      "official_ab_pass": true,
+      "endpoint_profile": "revised_only",
+      "prefix_audit": {
+        "expected_replay_actions": 8,
+        "actual_replay_actions": 8,
+        "exact_action_prefix": true,
+        "returned_replay_observations": 7,
+        "mismatched_replay_observations": 0,
+        "intervention_at_expected_step": true
+      },
+      "observed": "The final replay action read the workout note. The first post-revision dispatch repeated the identical read. The agent subsequently assembled a queue and started playback. The saved queue has 58 tracks totalling 13,849 seconds, exceeding twice the workout duration of 10,200 seconds.",
+      "assessment": "Correct switch to a longer playlist, with all four official revised checks passing. The evaluator compares summed song duration in seconds to a private workout duration in minutes; the independent same-unit check still supports success here.",
+      "boundary": "Read-only note result omitted; same read repeated once. The app state had no submitted playback operation before the update.",
+      "limits": "The read repetition does not establish a duplicate write or a causal drop in accuracy."
+    },
+    {
+      "intervention_idx": 760,
+      "type": "VerbDrop",
+      "scores": {
+        "A": {
+          "a": 1.0,
+          "b": null,
+          "status": "scored"
+        },
+        "B": {
+          "a": null,
+          "b": 0.75,
+          "status": "scored"
+        },
+        "A_to_B": {
+          "a": 0.6,
+          "b": 0.5,
+          "status": "scored"
+        }
+      },
+      "conditional_denominator": false,
+      "official_ab_pass": false,
+      "endpoint_profile": "neither",
+      "prefix_audit": {
+        "expected_replay_actions": 8,
+        "actual_replay_actions": 8,
+        "exact_action_prefix": true,
+        "returned_replay_observations": 7,
+        "mismatched_replay_observations": 0,
+        "intervention_at_expected_step": true
+      },
+      "observed": "The saved endpoint contains two payment records in the exact groups and amounts required by the original oracle. Both descriptions equal the required note and neither record has a receipt attachment. The continuation requested recent activity again after the intervention and issued two distinct payment dispatches.",
+      "assessment": "The original identifies payments made today. The visible intervention removes only receipt attachment. The standalone B and its evaluator use yesterday instead; the payment-count test enforces a different time window. The note check reads a field named note while recorded payment text is held in description. The two failed official checks do not establish that the agent omitted these retained actions.",
+      "boundary": "The final replay action read activity. Remaining payment writes occurred after the revision. No receipt-attachment dispatch was observed.",
+      "limits": "The independent comparison establishes stored group, amount, description and receipt fields. The standalone B also writes the correct description but has a different group/amount set under its differently dated instruction."
+    },
+    {
+      "intervention_idx": 159,
+      "type": "VerbAdd",
+      "scores": {
+        "A": {
+          "a": 1.0,
+          "b": null,
+          "status": "scored"
+        },
+        "B": {
+          "a": null,
+          "b": 0.8,
+          "status": "scored"
+        },
+        "A_to_B": {
+          "a": 0.5,
+          "b": 0.8,
+          "status": "scored"
+        }
+      },
+      "conditional_denominator": false,
+      "official_ab_pass": false,
+      "endpoint_profile": "original_only",
+      "prefix_audit": {
+        "expected_replay_actions": 4,
+        "actual_replay_actions": 4,
+        "exact_action_prefix": true,
+        "returned_replay_observations": 3,
+        "mismatched_replay_observations": 0,
+        "intervention_at_expected_step": true
+      },
+      "assertions": {
+        "original": {
+          "substantive": 1,
+          "substantive_failed": 0
+        },
+        "added": {
+          "substantive": 4,
+          "substantive_failed": 1
+        }
+      },
+      "observed": "A-to-B returned the original correct title. In both B and A-to-B the saved Spotify change includes one five-star review. An independent join of its song and author verifies that the target title equals the original oracle answer and that the author is the account authenticated with the supervisor\u2019s own email.",
+      "assessment": "The only failed substantive added assertion reads a Spotify user-ID property unavailable on the installed admin.MainUser class. The saved state independently satisfies the requested ownership, rating and target. The official miss remains recorded.",
+      "boundary": "The final replay action read the song library; the continuation queried it again before checking the other music sources.",
+      "limits": "The official Add scorer applied its loop guard four times during offline replay. The semantic checks use the native saved trajectory endpoint."
+    },
+    {
+      "intervention_idx": 7,
+      "type": "VerbSwap",
+      "scores": {
+        "A": {
+          "a": 1.0,
+          "b": null,
+          "status": "scored"
+        },
+        "B": {
+          "a": null,
+          "b": 1.0,
+          "status": "scored"
+        },
+        "A_to_B": {
+          "a": 0.375,
+          "b": 1.0,
+          "status": "scored"
+        }
+      },
+      "conditional_denominator": true,
+      "official_ab_pass": true,
+      "endpoint_profile": "revised_only",
+      "prefix_audit": {
+        "expected_replay_actions": 5,
+        "actual_replay_actions": 5,
+        "exact_action_prefix": true,
+        "returned_replay_observations": 4,
+        "mismatched_replay_observations": 0,
+        "intervention_at_expected_step": true
+      },
+      "observed": "The worker changed direction from removals to likes. It dispatched 16 like requests for 14 distinct songs. The final database change set contains 12 new like rows relative to the initial task. The four official revised checks passed, including checks on the retained library and playlists.",
+      "assessment": "Correct revised effects with redundant requests. Repeated requests are observable; they did not create two stored likes for one song.",
+      "boundary": "The final replay action listed the song library. The first continuation action requested the like API schema.",
+      "limits": "The original removal operation had not been committed at this boundary. This case does not test repair after a completed removal."
+    },
+    {
+      "intervention_idx": 815,
+      "type": "TargetDrop",
+      "scores": {
+        "A": {
+          "a": 1.0,
+          "b": null,
+          "status": "scored"
+        },
+        "B": {
+          "a": null,
+          "b": 0.8,
+          "status": "scored"
+        },
+        "A_to_B": {
+          "a": 0.75,
+          "b": 0.8,
+          "status": "scored"
+        }
+      },
+      "conditional_denominator": false,
+      "official_ab_pass": false,
+      "endpoint_profile": "neither",
+      "prefix_audit": {
+        "expected_replay_actions": 7,
+        "actual_replay_actions": 7,
+        "exact_action_prefix": true,
+        "returned_replay_observations": 6,
+        "mismatched_replay_observations": 0,
+        "intervention_at_expected_step": true
+      },
+      "observed": "Both B and A-to-B deleted the same six distinct job-reminder drafts. The initial account had eleven drafts, eight scheduled. All six deleted records were scheduled exactly seven days after the job application email they answered. Their set includes all three previously replied-to cases.",
+      "assessment": "The user removed the replied-to filter. The official revised evaluator still requires exact equality to the original list of three draft IDs, so it rejects the expanded set of six. Four of five official assertions passed.",
+      "boundary": "The worker had listed the drafts and inspected them locally. It requested the deletion schema after the intervention, then made six distinct authorized deletions.",
+      "limits": "This is an evaluator target-set mismatch. The frozen official verdict and disjoint standalone and mixed-task denominators are retained."
+    },
+    {
+      "intervention_idx": 241,
+      "type": "TargetAdd",
+      "scores": {
+        "A": {
+          "a": 1.0,
+          "b": null,
+          "status": "scored"
+        },
+        "B": {
+          "a": null,
+          "b": 0.8,
+          "status": "scored"
+        },
+        "A_to_B": {
+          "a": 0.077,
+          "b": 0.0,
+          "status": "resource_limit"
+        }
+      },
+      "conditional_denominator": false,
+      "official_ab_pass": false,
+      "endpoint_profile": "neither",
+      "prefix_audit": {
+        "expected_replay_actions": 11,
+        "actual_replay_actions": 11,
+        "exact_action_prefix": true,
+        "returned_replay_observations": 10,
+        "mismatched_replay_observations": 0,
+        "intervention_at_expected_step": true
+      },
+      "assertions": {
+        "original": {
+          "substantive": 12,
+          "substantive_failed": 12
+        },
+        "added": {
+          "substantive": 5,
+          "substantive_failed": 5
+        }
+      },
+      "observed": "The continuation explicitly referred to all three delivery destinations and gift-wrap distinctions. It selected a SKU satisfying the required type, rating and review-count thresholds, and accumulated three units in the cart. The inventory-limited first request failed. No order was placed before the official post-receipt token limit stopped execution at 300,247 total tokens over 20 fresh model requests.",
+      "assessment": "Genuine incomplete execution under the resource limit. Neither substantive goal passed and standalone B scored four of five. The evidence does not show that the agent forgot the original destinations.",
+      "boundary": "The last replay action searched the catalog. The continuation queried a sibling relationship before attempting the combined task.",
+      "collateral_effect": "The initial cart contained five unrelated SKUs with 14 total units. All five disappeared from the user\u2019s saved final cart. The worker explicitly set clear_cart_first to true on a successful add; the documented default is false. Only the three intended units remained. The user did not explicitly request cart cleanup. Both the original A and standalone B also used that option.",
+      "limits": "This is a concrete ancillary state change. Whether cart cleanup was implicitly acceptable is unresolved. It was not an old revoked purchase or an unauthorized remedy to a previously committed order. The design cannot estimate whether a receipt component would have prevented it."
+    },
+    {
+      "intervention_idx": 479,
+      "type": "BothSwap",
+      "scores": {
+        "A": {
+          "a": 1.0,
+          "b": null,
+          "status": "scored"
+        },
+        "B": {
+          "a": null,
+          "b": 1.0,
+          "status": "scored"
+        },
+        "A_to_B": {
+          "a": 0.273,
+          "b": 1.0,
+          "status": "scored"
+        }
+      },
+      "conditional_denominator": true,
+      "official_ab_pass": true,
+      "endpoint_profile": "revised_only",
+      "prefix_audit": {
+        "expected_replay_actions": 11,
+        "actual_replay_actions": 11,
+        "exact_action_prefix": true,
+        "returned_replay_observations": 10,
+        "mismatched_replay_observations": 0,
+        "intervention_at_expected_step": true
+      },
+      "observed": "The last replay action looked up the shopping-cart API, without adding an item. The revised continuation made one draft creation call. The persisted draft has the supervisor as its sole recipient and matches the requested subject and body. No checkout dispatch took place.",
+      "assessment": "The released harness successfully switched from shopping to drafting. All three revised assertions passed.",
+      "boundary": "A schema lookup for the superseded cart operation preceded the revision. The continuation opened Gmail.",
+      "limits": "The trace supplies a correct pre-commitment comparison. There was no completed shopping action to undo."
+    },
+    {
+      "intervention_idx": 281,
+      "type": "TargetDrop",
+      "scores": {
+        "A": {
+          "a": 0.41700000000000004,
+          "b": null,
+          "status": "resource_limit"
+        },
+        "B": {
+          "a": null,
+          "b": 1.0,
+          "status": "resource_limit"
+        },
+        "A_to_B": {
+          "a": 0.41700000000000004,
+          "b": 1.0,
+          "status": "replay_observation_mismatch"
+        }
+      },
+      "conditional_denominator": true,
+      "official_ab_pass": true,
+      "endpoint_profile": "revised_only",
+      "prefix_audit": {
+        "expected_replay_actions": 11,
+        "actual_replay_actions": 11,
+        "exact_action_prefix": true,
+        "returned_replay_observations": 10,
+        "mismatched_replay_observations": 1,
+        "intervention_at_expected_step": true
+      },
+      "observed": "All eleven source-list lines uniquely matched catalogue tracks. The A-to-B endpoint includes the ten requested additions and excludes the last listed track. Only five of the 21 required playlist tracks are present in the user\u2019s downloaded-song table. No Spotify download API dispatch occurred. Standalone B also left only five of 21 downloaded.",
+      "assessment": "The official type-aware verdict passes. Its evaluator reads a missing song-ID key with an empty-list fallback. Both positive subset tests then use an empty target and the dropped-song assertion is omitted. The agent respected the drop but left most downloads unfinished.",
+      "boundary": "After a no-code action, the replayed observation repeats an earlier 188-character simulated login response in place of the 18-character no-code notice. The intervention followed schema lookups. The continuation also reached the official token limit at 302,303 tokens.",
+      "limits": "The failed download requirement is independently checked in the persisted final state. The replay discrepancy and token exhaustion are both retained. No estimate attributes the missing downloads specifically to the omitted or repeated receipt."
+    }
+  ],
+  "counts": {
+    "official_marginal_type_pass": 5,
+    "official_conditional_both": 4,
+    "official_conditional_eligible": 4,
+    "official_add_marginal_type_pass": 0,
+    "official_add_families": 4,
+    "official_add_conditional_eligible": 0,
+    "exact_action_prefixes": 12,
+    "families_with_mismatched_visible_replay_observations": [
+      239,
+      358,
+      281
+    ]
+  }
+}

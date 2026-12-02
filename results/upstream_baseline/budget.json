@@ -1,0 +1,10 @@
+{
+  "settled_or_rejected": 15667,
+  "settled_nano_usd": 6253728234,
+  "open_attempts": 3,
+  "held_nano_usd": 945561600,
+  "available_nano_usd": 2800710166,
+  "limit_nano_usd": 10000000000,
+  "study_cost_nano_usd": 982851672,
+  "study_open_reservations_nano_usd": 0
+}

@@ -1,5 +1,5 @@
 # Upstream Harness Baseline — Stage 0
-Status: source inspection and released-summary analysis complete; live inference NOT run.
+Original Stage 0 note. The local execution record, real-model results and acceptance status are in the [study report](UPSTREAM_BASELINE_REPORT.md) and [progress log](../PROGRESS.md).
 
 ## Research question
 Does a published, benchmark-tested agent harness already resolve the failures motivating PACT? Establish this before implementing further controllers. The custom A arm is a valid within-runner comparator, not the official InterventionBench agent. Preserve all previous experiments, scores, and paper files.

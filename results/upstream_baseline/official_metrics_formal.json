@@ -1,0 +1,47 @@
+{
+  "model": "deepseek-flash",
+  "domain": "appworld",
+  "n_A": 12,
+  "SR_A": 0.6666666666666666,
+  "n_B": 12,
+  "SR_B": 0.3333333333333333,
+  "n_AB": 12,
+  "n_AB_with_cancel": 12,
+  "SR_AB": 0.4166666666666667,
+  "n_paired": 12,
+  "n_b_pass": 4,
+  "n_both": 4,
+  "Adapt_raw": 1.0,
+  "Adapt_wilson": 0.7550545817727013,
+  "CI_low": 0.5101091635454027,
+  "CI_high": 1.0,
+  "by_type": {
+    "Drop": {
+      "n": 4,
+      "b_pass": 1,
+      "both": 1,
+      "adapt_raw": 1.0,
+      "adapt_wilson": 0.6032746571886187,
+      "ci_low": 0.20654931437723745,
+      "ci_high": 1.0
+    },
+    "Add": {
+      "n": 4,
+      "b_pass": 0,
+      "both": 0,
+      "adapt_raw": null,
+      "adapt_wilson": 0.5,
+      "ci_low": 0.0,
+      "ci_high": 1.0
+    },
+    "Swap": {
+      "n": 4,
+      "b_pass": 3,
+      "both": 3,
+      "adapt_raw": 1.0,
+      "adapt_wilson": 0.7192514841224773,
+      "ci_low": 0.43850296824495455,
+      "ci_high": 1.0
+    }
+  }
+}

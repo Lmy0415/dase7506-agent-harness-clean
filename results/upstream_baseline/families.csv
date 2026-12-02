@@ -1,0 +1,16 @@
+cohort,intervention_idx,type,base_task_id,H_A,H_B,H_A_to_B,H_replay_status,custom_A,custom_B,custom_A_to_B,custom_replay_status
+pilot,589,VerbAdd,a3ba388_3,True,False,False,scored,True,False,False,scored
+pilot,517,BothSwap,ffea2b5_3,True,True,True,scored,True,True,True,scored
+pilot,266,TargetDrop,771d8fc_1,True,True,True,scored,True,True,True,scored
+formal,239,TargetAdd,f6f2e67_1,False,False,False,replay_observation_mismatch,False,False,False,resource_limit
+formal,358,BothSwap,36705ae_3,False,True,True,replay_observation_mismatch,False,True,True,scored
+formal,282,TargetDrop,a1d3dfd_1,False,False,False,scored,False,False,False,resource_limit
+formal,631,TargetAdd,59fae45_3,True,False,False,scored,False,False,False,resource_limit
+formal,78,TargetSwap,b0a8eae_1,True,False,True,scored,False,False,False,resource_limit
+formal,760,VerbDrop,83a7951_2,True,False,False,scored,True,False,False,scored
+formal,159,VerbAdd,27e1026_1,True,False,False,scored,False,False,False,resource_limit
+formal,7,VerbSwap,ce359b5_1,True,True,True,scored,False,False,False,resource_limit
+formal,815,TargetDrop,7264edc_1,True,False,False,scored,True,False,False,scored
+formal,241,TargetAdd,b6d1f70_1,True,False,False,resource_limit,True,False,False,scored
+formal,479,BothSwap,b0934aa_2,True,True,True,scored,False,False,True,scored
+formal,281,TargetDrop,3fcc458_1,False,True,True,replay_observation_mismatch,False,True,True,resource_limit

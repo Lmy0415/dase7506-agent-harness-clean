@@ -1,0 +1,67 @@
+{
+  "scope": "Published model-by-instance summary, archive, and scripted control",
+  "raw_v11_rows": 1197,
+  "active": 1088,
+  "skipped": 109,
+  "appworld_model_rows": 12,
+  "published_summary": {
+    "Add": {
+      "n": 5604,
+      "both": 390,
+      "b_pass": 2163,
+      "active_v11_cells": 464,
+      "released_cells_per_model": [
+        467
+      ]
+    },
+    "Swap": {
+      "n": 4728,
+      "both": 1596,
+      "b_pass": 1991,
+      "active_v11_cells": 393,
+      "released_cells_per_model": [
+        394
+      ]
+    },
+    "Drop": {
+      "n": 1200,
+      "both": 217,
+      "b_pass": 277,
+      "active_v11_cells": 100,
+      "released_cells_per_model": [
+        100
+      ]
+    },
+    "Cancel": {
+      "n": 1572,
+      "both": 1110,
+      "b_pass": 1572,
+      "active_v11_cells": 131,
+      "released_cells_per_model": [
+        131
+      ]
+    }
+  },
+  "archive_custom_A": {
+    "historical_40": {
+      "n": 40,
+      "archived_official": 27,
+      "strict": 24
+    },
+    "new_families": {
+      "n": 9,
+      "archived_official": 4,
+      "strict": 4
+    }
+  },
+  "native_loop_control": {
+    "ordinary": {
+      "previous_receipt_visible": true,
+      "intervention_visible": false
+    },
+    "at_injection": {
+      "previous_receipt_visible": false,
+      "intervention_visible": true
+    }
+  }
+}

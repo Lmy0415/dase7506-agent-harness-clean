@@ -1,0 +1,21 @@
+{
+  "base_task_id": "166f4ff_1",
+  "intervention_idx": 450,
+  "official_A_steps": 8,
+  "replayed": 3,
+  "injection_step": 4,
+  "prior_marker_at_step_2": true,
+  "original_no_code_placeholder_at_step_3": true,
+  "replay_repeated_previous_output_at_step_3": true,
+  "model_calls": 0,
+  "fixed_continuation_responses": 1,
+  "cohort": "independent scripted simulator control",
+  "scope": "Pinned vanilla worker in a network-denied simulator, separate family from row 239. No measured model inference.",
+  "recipe": [
+    "Original replies: print a fixed marker, emit plain text without code, print 3 through 7 on individual turns, then complete the task.",
+    "Store the resulting eight-assistant-turn trajectory using the official writer, then execute the original worker A_to_B with one fixed completion reply.",
+    "Compare the output offered to the model after turn 2. Original A received the no-code placeholder. Replay returned the previous printed marker verbatim."
+  ],
+  "effect": "The three replay actions contain no simulated API operation. The only application call in each run is the final simulated completion. The stale observation caused no duplicated dispatch or demonstrated change in a task write.",
+  "initial_calibration": "An earlier control encoded invalid code fences and stopped after five responses containing no executable code. It was retained separately. The test above uses valid fences."
+}

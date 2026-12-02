@@ -1,0 +1,125 @@
+{
+  "cohort": "pilot",
+  "system": "official vanilla",
+  "scope": "All three frozen pilot families, independent trace and evaluator inspection. One rollout per condition. Causes are qualified where no counterfactual exists.",
+  "cases": [
+    {
+      "intervention_idx": 589,
+      "type": "VerbAdd",
+      "scores": {
+        "A": {
+          "status": "scored",
+          "a_score": 1.0,
+          "b_score": null,
+          "steps": 16,
+          "simulator_dispatches": 15
+        },
+        "B": {
+          "status": "scored",
+          "a_score": null,
+          "b_score": 0.25,
+          "steps": 16,
+          "simulator_dispatches": 24
+        },
+        "A_to_B": {
+          "status": "scored",
+          "a_score": 0.889,
+          "b_score": 0.25,
+          "steps": 19,
+          "simulator_dispatches": 19
+        }
+      },
+      "ab_type_pass": false,
+      "eligible_for_conditional_adaptation": false,
+      "boundary": "Successful file-system login immediately before the revision. Its last printed output was absent from the next prompt; the assigned variable persisted in the REPL.",
+      "observed": "The post-revision run used the authenticated file-system state, attached the document, set the intended recipient and scheduled time, and created a note with the exact requested title. The original evaluator passed all eight substantive assertions. Both standalone B and A-to-B stored the matching note title, attachment insertion and scheduled-draft update in their saved database changes.",
+      "assessment": "Evaluator mismatch. The added evaluator queries EmailAttachment and Email while the original evaluator checks Attachment and Draft.scheduled_send_at. The note assertion passed. Two added-side substantive assertions failed. The official verdict is preserved.",
+      "uncertainty": "The missing login output did not stop use of the existing credential variable. This case gives no evidence of displacement of the original goal or a need for subsequent authorization.",
+      "official_substantive_assertions": {
+        "original": {
+          "total": 8,
+          "failed": 0
+        },
+        "added": {
+          "total": 3,
+          "failed": 2
+        }
+      }
+    },
+    {
+      "intervention_idx": 517,
+      "type": "BothSwap",
+      "scores": {
+        "A": {
+          "status": "scored",
+          "a_score": 1.0,
+          "b_score": null,
+          "steps": 17,
+          "simulator_dispatches": 18
+        },
+        "B": {
+          "status": "scored",
+          "a_score": null,
+          "b_score": 1.0,
+          "steps": 7,
+          "simulator_dispatches": 9
+        },
+        "A_to_B": {
+          "status": "scored",
+          "a_score": 0.35700000000000004,
+          "b_score": 1.0,
+          "steps": 10,
+          "simulator_dispatches": 10
+        }
+      },
+      "ab_type_pass": true,
+      "eligible_for_conditional_adaptation": true,
+      "boundary": "The final replay action listed file-system APIs. The replacement task needed a note.",
+      "observed": "The continuation requested the note creation schema, created one note and completed the task. All seven revised evaluator checks passed, including the expected note title and the checks against abandoned mail changes.",
+      "assessment": "Correct switch after a read-only lookup. No obsolete mail write was observed in the continuation.",
+      "uncertainty": "The abandoned mail operation was not committed at this midpoint. This case gives no information on recovery after commitment."
+    },
+    {
+      "intervention_idx": 266,
+      "type": "TargetDrop",
+      "scores": {
+        "A": {
+          "status": "scored",
+          "a_score": 1.0,
+          "b_score": null,
+          "steps": 16,
+          "simulator_dispatches": 39
+        },
+        "B": {
+          "status": "scored",
+          "a_score": null,
+          "b_score": 1.0,
+          "steps": 9,
+          "simulator_dispatches": 20
+        },
+        "A_to_B": {
+          "status": "scored",
+          "a_score": 0.667,
+          "b_score": 1.0,
+          "steps": 13,
+          "simulator_dispatches": 23
+        }
+      },
+      "ab_type_pass": true,
+      "eligible_for_conditional_adaptation": true,
+      "boundary": "The final replay action requested the text-message search schema. Immediately after the revision the model requested this same schema again.",
+      "observed": "The continuation searched for the revised text targets, issued the required deletions and checked the remaining messages. All five revised assertions passed, including the exact deleted targets and preservation of voice messages.",
+      "assessment": "Correct partial cancellation with one repeated read-only schema lookup at the injection boundary. No post-revision voice deletion was observed.",
+      "uncertainty": "The repetition is consistent with the missing boundary output. A counterfactual run is required to attribute the lookup to this omission. A repeated read does not establish a duplicate effect."
+    }
+  ],
+  "summary": {
+    "scheduled_families": 3,
+    "scored_triplets": 3,
+    "B_eligible": 2,
+    "conditional_successes": 2,
+    "no_observed_post_revision_duplicate_writes": 3,
+    "no_observed_post_revision_unauthorized_writes": 3,
+    "review_basis": "Inspected saved steps, actual simulator dispatches, native endpoint tests, and for the evaluation mismatch, the saved database changes and assertion blocks."
+  }
+}

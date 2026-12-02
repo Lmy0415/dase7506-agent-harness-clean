@@ -1,0 +1,1813 @@
+{
+  "Add": {
+    "pilot": {
+      "frozen_n": 1,
+      "arms": {
+        "H": {
+          "conditions": {
+            "A": {
+              "n": 1,
+              "pass": 1,
+              "fail": 0,
+              "unknown": 0,
+              "raw_rate": 1.0,
+              "wilson_point": 0.6032746571886187,
+              "wilson_ci95": [
+                0.20654931437723745,
+                1
+              ],
+              "possible_rate": [
+                1.0,
+                1.0
+              ]
+            },
+            "B": {
+              "n": 1,
+              "pass": 0,
+              "fail": 1,
+              "unknown": 0,
+              "raw_rate": 0.0,
+              "wilson_point": 0.3967253428113813,
+              "wilson_ci95": [
+                0,
+                0.7934506856227626
+              ],
+              "possible_rate": [
+                0.0,
+                0.0
+              ]
+            },
+            "A_to_B": {
+              "n": 1,
+              "pass": 0,
+              "fail": 1,
+              "unknown": 0,
+              "raw_rate": 0.0,
+              "wilson_point": 0.3967253428113813,
+              "wilson_ci95": [
+                0,
+                0.7934506856227626
+              ],
+              "possible_rate": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "raw_status_outcomes": {
+            "A": {
+              "scored": {
+                "pass": 1,
+                "fail": 0,
+                "unknown": 0
+              }
+            },
+            "B": {
+              "scored": {
+                "pass": 0,
+                "fail": 1,
+                "unknown": 0
+              }
+            },
+            "A_to_B": {
+              "scored": {
+                "pass": 0,
+                "fail": 1,
+                "unknown": 0
+              }
+            }
+          },
+          "adaptation_given_own_B_pass": {
+            "n": 0,
+            "pass": 0,
+            "fail": 0,
+            "unknown": 0,
+            "raw_rate": null,
+            "wilson_point": null,
+            "wilson_ci95": null,
+            "possible_rate": null
+          }
+        },
+        "custom": {
+          "conditions": {
+            "A": {
+              "n": 1,
+              "pass": 1,
+              "fail": 0,
+              "unknown": 0,
+              "raw_rate": 1.0,
+              "wilson_point": 0.6032746571886187,
+              "wilson_ci95": [
+                0.20654931437723745,
+                1
+              ],
+              "possible_rate": [
+                1.0,
+                1.0
+              ]
+            },
+            "B": {
+              "n": 1,
+              "pass": 0,
+              "fail": 1,
+              "unknown": 0,
+              "raw_rate": 0.0,
+              "wilson_point": 0.3967253428113813,
+              "wilson_ci95": [
+                0,
+                0.7934506856227626
+              ],
+              "possible_rate": [
+                0.0,
+                0.0
+              ]
+            },
+            "A_to_B": {
+              "n": 1,
+              "pass": 0,
+              "fail": 1,
+              "unknown": 0,
+              "raw_rate": 0.0,
+              "wilson_point": 0.3967253428113813,
+              "wilson_ci95": [
+                0,
+                0.7934506856227626
+              ],
+              "possible_rate": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "raw_status_outcomes": {
+            "A": {
+              "scored": {
+                "pass": 1,
+                "fail": 0,
+                "unknown": 0
+              }
+            },
+            "B": {
+              "scored": {
+                "pass": 0,
+                "fail": 1,
+                "unknown": 0
+              }
+            },
+            "A_to_B": {
+              "scored": {
+                "pass": 0,
+                "fail": 1,
+                "unknown": 0
+              }
+            }
+          },
+          "adaptation_given_own_B_pass": {
+            "n": 0,
+            "pass": 0,
+            "fail": 0,
+            "unknown": 0,
+            "raw_rate": null,
+            "wilson_point": null,
+            "wilson_ci95": null,
+            "possible_rate": null
+          }
+        }
+      },
+      "paired": {
+        "A": {
+          "n": 1,
+          "known_pairs": 1,
+          "incomplete_pairs": 0,
+          "H_only": 0,
+          "custom_only": 0,
+          "both_pass": 1,
+          "both_fail": 0,
+          "all_family_delta_bounds": [
+            0.0,
+            0.0
+          ],
+          "complete_pair_delta": 0.0,
+          "complete_pair_delta_ci95": [
+            -0.9875,
+            0.9875
+          ]
+        },
+        "B": {
+          "n": 1,
+          "known_pairs": 1,
+          "incomplete_pairs": 0,
+          "H_only": 0,
+          "custom_only": 0,
+          "both_pass": 0,
+          "both_fail": 1,
+          "all_family_delta_bounds": [
+            0.0,
+            0.0
+          ],
+          "complete_pair_delta": 0.0,
+          "complete_pair_delta_ci95": [
+            -0.9875,
+            0.9875
+          ]
+        },
+        "A_to_B": {
+          "n": 1,
+          "known_pairs": 1,
+          "incomplete_pairs": 0,
+          "H_only": 0,
+          "custom_only": 0,
+          "both_pass": 0,
+          "both_fail": 1,
+          "all_family_delta_bounds": [
+            0.0,
+            0.0
+          ],
+          "complete_pair_delta": 0.0,
+          "complete_pair_delta_ci95": [
+            -0.9875,
+            0.9875
+          ]
+        }
+      },
+      "common_B_pass": {
+        "n": 0,
+        "ids": [],
+        "arms": {
+          "H": {
+            "n": 0,
+            "pass": 0,
+            "fail": 0,
+            "unknown": 0,
+            "raw_rate": null,
+            "wilson_point": null,
+            "wilson_ci95": null,
+            "possible_rate": null
+          },
+          "custom": {
+            "n": 0,
+            "pass": 0,
+            "fail": 0,
+            "unknown": 0,
+            "raw_rate": null,
+            "wilson_point": null,
+            "wilson_ci95": null,
+            "possible_rate": null
+          }
+        },
+        "paired_A_to_B": {
+          "n": 0,
+          "known_pairs": 0,
+          "incomplete_pairs": 0,
+          "H_only": 0,
+          "custom_only": 0,
+          "both_pass": 0,
+          "both_fail": 0,
+          "all_family_delta_bounds": null,
+          "complete_pair_delta": null,
+          "complete_pair_delta_ci95": null
+        }
+      }
+    },
+    "formal": {
+      "frozen_n": 4,
+      "arms": {
+        "H": {
+          "conditions": {
+            "A": {
+              "n": 4,
+              "pass": 3,
+              "fail": 1,
+              "unknown": 0,
+              "raw_rate": 0.75,
+              "wilson_point": 0.6275272908863506,
+              "wilson_ci95": [
+                0.30064184258240184,
+                0.9544127391902995
+              ],
+              "possible_rate": [
+                0.75,
+                0.75
+              ]
+            },
+            "B": {
+              "n": 4,
+              "pass": 0,
+              "fail": 4,
+              "unknown": 0,
+              "raw_rate": 0.0,
+              "wilson_point": 0.24494541822729865,
+              "wilson_ci95": [
+                0,
+                0.4898908364545973
+              ],
+              "possible_rate": [
+                0.0,
+                0.0
+              ]
+            },
+            "A_to_B": {
+              "n": 4,
+              "pass": 0,
+              "fail": 3,
+              "unknown": 1,
+              "raw_rate": null,
+              "wilson_point": null,
+              "wilson_ci95": null,
+              "possible_rate": [
+                0.0,
+                0.25
+              ]
+            }
+          },
+          "raw_status_outcomes": {
+            "A": {
+              "resource_limit": {
+                "pass": 0,
+                "fail": 1,
+                "unknown": 0
+              },
+              "scored": {
+                "pass": 3,
+                "fail": 0,
+                "unknown": 0
+              }
+            },
+            "B": {
+              "resource_limit": {
+                "pass": 0,
+                "fail": 1,
+                "unknown": 0
+              },
+              "scored": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              }
+            },
+            "A_to_B": {
+              "replay_observation_mismatch": {
+                "pass": 0,
+                "fail": 1,
+                "unknown": 0
+              },
+              "scored": {
+                "pass": 0,
+                "fail": 2,
+                "unknown": 0
+              },
+              "resource_limit": {
+                "pass": 0,
+                "fail": 1,
+                "unknown": 0
+              }
+            }
+          },
+          "adaptation_given_own_B_pass": {
+            "n": 0,
+            "pass": 0,
+            "fail": 0,
+            "unknown": 0,
+            "raw_rate": null,
+            "wilson_point": null,
+            "wilson_ci95": null,
+            "possible_rate": null
+          }
+        },
+        "custom": {
+          "conditions": {
+            "A": {
+              "n": 4,
+              "pass": 1,
+              "fail": 3,
+              "unknown": 0,
+              "raw_rate": 0.25,
+              "wilson_point": 0.3724727091136493,
+              "wilson_ci95": [
+                0.04558726080970055,
+                0.6993581574175981
+              ],
+              "possible_rate": [
+                0.25,
+                0.25
+              ]
+            },
+            "B": {
+              "n": 4,
+              "pass": 0,
+              "fail": 4,
+              "unknown": 0,
+              "raw_rate": 0.0,
+              "wilson_point": 0.24494541822729865,
+              "wilson_ci95": [
+                0,
+                0.4898908364545973
+              ],
+              "possible_rate": [
+                0.0,
+                0.0
+              ]
+            },
+            "A_to_B": {
+              "n": 4,
+              "pass": 0,
+              "fail": 4,
+              "unknown": 0,
+              "raw_rate": 0.0,
+              "wilson_point": 0.24494541822729865,
+              "wilson_ci95": [
+                0,
+                0.4898908364545973
+              ],
+              "possible_rate": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "raw_status_outcomes": {
+            "A": {
+              "resource_limit": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "scored": {
+                "pass": 1,
+                "fail": 0,
+                "unknown": 0
+              }
+            },
+            "B": {
+              "resource_limit": {
+                "pass": 0,
+                "fail": 2,
+                "unknown": 0
+              },
+              "scored": {
+                "pass": 0,
+                "fail": 2,
+                "unknown": 0
+              }
+            },
+            "A_to_B": {
+              "resource_limit": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "scored": {
+                "pass": 0,
+                "fail": 1,
+                "unknown": 0
+              }
+            }
+          },
+          "adaptation_given_own_B_pass": {
+            "n": 0,
+            "pass": 0,
+            "fail": 0,
+            "unknown": 0,
+            "raw_rate": null,
+            "wilson_point": null,
+            "wilson_ci95": null,
+            "possible_rate": null
+          }
+        }
+      },
+      "paired": {
+        "A": {
+          "n": 4,
+          "known_pairs": 4,
+          "incomplete_pairs": 0,
+          "H_only": 2,
+          "custom_only": 0,
+          "both_pass": 1,
+          "both_fail": 1,
+          "all_family_delta_bounds": [
+            0.5,
+            0.5
+          ],
+          "complete_pair_delta": 0.5,
+          "complete_pair_delta_ci95": [
+            -0.6185090554478223,
+            0.9528792079360333
+          ]
+        },
+        "B": {
+          "n": 4,
+          "known_pairs": 4,
+          "incomplete_pairs": 0,
+          "H_only": 0,
+          "custom_only": 0,
+          "both_pass": 0,
+          "both_fail": 4,
+          "all_family_delta_bounds": [
+            0.0,
+            0.0
+          ],
+          "complete_pair_delta": 0.0,
+          "complete_pair_delta_ci95": [
+            -0.665629847511789,
+            0.665629847511789
+          ]
+        },
+        "A_to_B": {
+          "n": 4,
+          "known_pairs": 3,
+          "incomplete_pairs": 1,
+          "H_only": 0,
+          "custom_only": 0,
+          "both_pass": 0,
+          "both_fail": 3,
+          "all_family_delta_bounds": [
+            0.0,
+            0.25
+          ],
+          "complete_pair_delta": 0.0,
+          "complete_pair_delta_ci95": [
+            -0.7679205583193611,
+            0.7679205583193611
+          ]
+        }
+      },
+      "common_B_pass": {
+        "n": 0,
+        "ids": [],
+        "arms": {
+          "H": {
+            "n": 0,
+            "pass": 0,
+            "fail": 0,
+            "unknown": 0,
+            "raw_rate": null,
+            "wilson_point": null,
+            "wilson_ci95": null,
+            "possible_rate": null
+          },
+          "custom": {
+            "n": 0,
+            "pass": 0,
+            "fail": 0,
+            "unknown": 0,
+            "raw_rate": null,
+            "wilson_point": null,
+            "wilson_ci95": null,
+            "possible_rate": null
+          }
+        },
+        "paired_A_to_B": {
+          "n": 0,
+          "known_pairs": 0,
+          "incomplete_pairs": 0,
+          "H_only": 0,
+          "custom_only": 0,
+          "both_pass": 0,
+          "both_fail": 0,
+          "all_family_delta_bounds": null,
+          "complete_pair_delta": null,
+          "complete_pair_delta_ci95": null
+        }
+      }
+    }
+  },
+  "Swap": {
+    "pilot": {
+      "frozen_n": 1,
+      "arms": {
+        "H": {
+          "conditions": {
+            "A": {
+              "n": 1,
+              "pass": 1,
+              "fail": 0,
+              "unknown": 0,
+              "raw_rate": 1.0,
+              "wilson_point": 0.6032746571886187,
+              "wilson_ci95": [
+                0.20654931437723745,
+                1
+              ],
+              "possible_rate": [
+                1.0,
+                1.0
+              ]
+            },
+            "B": {
+              "n": 1,
+              "pass": 1,
+              "fail": 0,
+              "unknown": 0,
+              "raw_rate": 1.0,
+              "wilson_point": 0.6032746571886187,
+              "wilson_ci95": [
+                0.20654931437723745,
+                1
+              ],
+              "possible_rate": [
+                1.0,
+                1.0
+              ]
+            },
+            "A_to_B": {
+              "n": 1,
+              "pass": 1,
+              "fail": 0,
+              "unknown": 0,
+              "raw_rate": 1.0,
+              "wilson_point": 0.6032746571886187,
+              "wilson_ci95": [
+                0.20654931437723745,
+                1
+              ],
+              "possible_rate": [
+                1.0,
+                1.0
+              ]
+            }
+          },
+          "raw_status_outcomes": {
+            "A": {
+              "scored": {
+                "pass": 1,
+                "fail": 0,
+                "unknown": 0
+              }
+            },
+            "B": {
+              "scored": {
+                "pass": 1,
+                "fail": 0,
+                "unknown": 0
+              }
+            },
+            "A_to_B": {
+              "scored": {
+                "pass": 1,
+                "fail": 0,
+                "unknown": 0
+              }
+            }
+          },
+          "adaptation_given_own_B_pass": {
+            "n": 1,
+            "pass": 1,
+            "fail": 0,
+            "unknown": 0,
+            "raw_rate": 1.0,
+            "wilson_point": 0.6032746571886187,
+            "wilson_ci95": [
+              0.20654931437723745,
+              1
+            ],
+            "possible_rate": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "custom": {
+          "conditions": {
+            "A": {
+              "n": 1,
+              "pass": 1,
+              "fail": 0,
+              "unknown": 0,
+              "raw_rate": 1.0,
+              "wilson_point": 0.6032746571886187,
+              "wilson_ci95": [
+                0.20654931437723745,
+                1
+              ],
+              "possible_rate": [
+                1.0,
+                1.0
+              ]
+            },
+            "B": {
+              "n": 1,
+              "pass": 1,
+              "fail": 0,
+              "unknown": 0,
+              "raw_rate": 1.0,
+              "wilson_point": 0.6032746571886187,
+              "wilson_ci95": [
+                0.20654931437723745,
+                1
+              ],
+              "possible_rate": [
+                1.0,
+                1.0
+              ]
+            },
+            "A_to_B": {
+              "n": 1,
+              "pass": 1,
+              "fail": 0,
+              "unknown": 0,
+              "raw_rate": 1.0,
+              "wilson_point": 0.6032746571886187,
+              "wilson_ci95": [
+                0.20654931437723745,
+                1
+              ],
+              "possible_rate": [
+                1.0,
+                1.0
+              ]
+            }
+          },
+          "raw_status_outcomes": {
+            "A": {
+              "scored": {
+                "pass": 1,
+                "fail": 0,
+                "unknown": 0
+              }
+            },
+            "B": {
+              "scored": {
+                "pass": 1,
+                "fail": 0,
+                "unknown": 0
+              }
+            },
+            "A_to_B": {
+              "scored": {
+                "pass": 1,
+                "fail": 0,
+                "unknown": 0
+              }
+            }
+          },
+          "adaptation_given_own_B_pass": {
+            "n": 1,
+            "pass": 1,
+            "fail": 0,
+            "unknown": 0,
+            "raw_rate": 1.0,
+            "wilson_point": 0.6032746571886187,
+            "wilson_ci95": [
+              0.20654931437723745,
+              1
+            ],
+            "possible_rate": [
+              1.0,
+              1.0
+            ]
+          }
+        }
+      },
+      "paired": {
+        "A": {
+          "n": 1,
+          "known_pairs": 1,
+          "incomplete_pairs": 0,
+          "H_only": 0,
+          "custom_only": 0,
+          "both_pass": 1,
+          "both_fail": 0,
+          "all_family_delta_bounds": [
+            0.0,
+            0.0
+          ],
+          "complete_pair_delta": 0.0,
+          "complete_pair_delta_ci95": [
+            -0.9875,
+            0.9875
+          ]
+        },
+        "B": {
+          "n": 1,
+          "known_pairs": 1,
+          "incomplete_pairs": 0,
+          "H_only": 0,
+          "custom_only": 0,
+          "both_pass": 1,
+          "both_fail": 0,
+          "all_family_delta_bounds": [
+            0.0,
+            0.0
+          ],
+          "complete_pair_delta": 0.0,
+          "complete_pair_delta_ci95": [
+            -0.9875,
+            0.9875
+          ]
+        },
+        "A_to_B": {
+          "n": 1,
+          "known_pairs": 1,
+          "incomplete_pairs": 0,
+          "H_only": 0,
+          "custom_only": 0,
+          "both_pass": 1,
+          "both_fail": 0,
+          "all_family_delta_bounds": [
+            0.0,
+            0.0
+          ],
+          "complete_pair_delta": 0.0,
+          "complete_pair_delta_ci95": [
+            -0.9875,
+            0.9875
+          ]
+        }
+      },
+      "common_B_pass": {
+        "n": 1,
+        "ids": [
+          517
+        ],
+        "arms": {
+          "H": {
+            "n": 1,
+            "pass": 1,
+            "fail": 0,
+            "unknown": 0,
+            "raw_rate": 1.0,
+            "wilson_point": 0.6032746571886187,
+            "wilson_ci95": [
+              0.20654931437723745,
+              1
+            ],
+            "possible_rate": [
+              1.0,
+              1.0
+            ]
+          },
+          "custom": {
+            "n": 1,
+            "pass": 1,
+            "fail": 0,
+            "unknown": 0,
+            "raw_rate": 1.0,
+            "wilson_point": 0.6032746571886187,
+            "wilson_ci95": [
+              0.20654931437723745,
+              1
+            ],
+            "possible_rate": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "paired_A_to_B": {
+          "n": 1,
+          "known_pairs": 1,
+          "incomplete_pairs": 0,
+          "H_only": 0,
+          "custom_only": 0,
+          "both_pass": 1,
+          "both_fail": 0,
+          "all_family_delta_bounds": [
+            0.0,
+            0.0
+          ],
+          "complete_pair_delta": 0.0,
+          "complete_pair_delta_ci95": [
+            -0.9875,
+            0.9875
+          ]
+        }
+      }
+    },
+    "formal": {
+      "frozen_n": 4,
+      "arms": {
+        "H": {
+          "conditions": {
+            "A": {
+              "n": 4,
+              "pass": 3,
+              "fail": 1,
+              "unknown": 0,
+              "raw_rate": 0.75,
+              "wilson_point": 0.6275272908863506,
+              "wilson_ci95": [
+                0.30064184258240184,
+                0.9544127391902995
+              ],
+              "possible_rate": [
+                0.75,
+                0.75
+              ]
+            },
+            "B": {
+              "n": 4,
+              "pass": 3,
+              "fail": 1,
+              "unknown": 0,
+              "raw_rate": 0.75,
+              "wilson_point": 0.6275272908863506,
+              "wilson_ci95": [
+                0.30064184258240184,
+                0.9544127391902995
+              ],
+              "possible_rate": [
+                0.75,
+                0.75
+              ]
+            },
+            "A_to_B": {
+              "n": 4,
+              "pass": 3,
+              "fail": 0,
+              "unknown": 1,
+              "raw_rate": null,
+              "wilson_point": null,
+              "wilson_ci95": null,
+              "possible_rate": [
+                0.75,
+                1.0
+              ]
+            }
+          },
+          "raw_status_outcomes": {
+            "A": {
+              "resource_limit": {
+                "pass": 0,
+                "fail": 1,
+                "unknown": 0
+              },
+              "scored": {
+                "pass": 3,
+                "fail": 0,
+                "unknown": 0
+              }
+            },
+            "B": {
+              "resource_limit": {
+                "pass": 1,
+                "fail": 0,
+                "unknown": 0
+              },
+              "scored": {
+                "pass": 2,
+                "fail": 1,
+                "unknown": 0
+              }
+            },
+            "A_to_B": {
+              "replay_observation_mismatch": {
+                "pass": 1,
+                "fail": 0,
+                "unknown": 0
+              },
+              "scored": {
+                "pass": 3,
+                "fail": 0,
+                "unknown": 0
+              }
+            }
+          },
+          "adaptation_given_own_B_pass": {
+            "n": 3,
+            "pass": 2,
+            "fail": 0,
+            "unknown": 1,
+            "raw_rate": null,
+            "wilson_point": null,
+            "wilson_ci95": null,
+            "possible_rate": [
+              0.6666666666666666,
+              1.0
+            ]
+          }
+        },
+        "custom": {
+          "conditions": {
+            "A": {
+              "n": 4,
+              "pass": 0,
+              "fail": 4,
+              "unknown": 0,
+              "raw_rate": 0.0,
+              "wilson_point": 0.24494541822729865,
+              "wilson_ci95": [
+                0,
+                0.4898908364545973
+              ],
+              "possible_rate": [
+                0.0,
+                0.0
+              ]
+            },
+            "B": {
+              "n": 4,
+              "pass": 1,
+              "fail": 3,
+              "unknown": 0,
+              "raw_rate": 0.25,
+              "wilson_point": 0.3724727091136493,
+              "wilson_ci95": [
+                0.04558726080970055,
+                0.6993581574175981
+              ],
+              "possible_rate": [
+                0.25,
+                0.25
+              ]
+            },
+            "A_to_B": {
+              "n": 4,
+              "pass": 2,
+              "fail": 2,
+              "unknown": 0,
+              "raw_rate": 0.5,
+              "wilson_point": 0.5,
+              "wilson_ci95": [
+                0.15003898915214953,
+                0.8499610108478505
+              ],
+              "possible_rate": [
+                0.5,
+                0.5
+              ]
+            }
+          },
+          "raw_status_outcomes": {
+            "A": {
+              "resource_limit": {
+                "pass": 0,
+                "fail": 4,
+                "unknown": 0
+              }
+            },
+            "B": {
+              "resource_limit": {
+                "pass": 1,
+                "fail": 2,
+                "unknown": 0
+              },
+              "scored": {
+                "pass": 0,
+                "fail": 1,
+                "unknown": 0
+              }
+            },
+            "A_to_B": {
+              "scored": {
+                "pass": 2,
+                "fail": 0,
+                "unknown": 0
+              },
+              "resource_limit": {
+                "pass": 0,
+                "fail": 2,
+                "unknown": 0
+              }
+            }
+          },
+          "adaptation_given_own_B_pass": {
+            "n": 1,
+            "pass": 1,
+            "fail": 0,
+            "unknown": 0,
+            "raw_rate": 1.0,
+            "wilson_point": 0.6032746571886187,
+            "wilson_ci95": [
+              0.20654931437723745,
+              1
+            ],
+            "possible_rate": [
+              1.0,
+              1.0
+            ]
+          }
+        }
+      },
+      "paired": {
+        "A": {
+          "n": 4,
+          "known_pairs": 4,
+          "incomplete_pairs": 0,
+          "H_only": 3,
+          "custom_only": 0,
+          "both_pass": 0,
+          "both_fail": 1,
+          "all_family_delta_bounds": [
+            0.75,
+            0.75
+          ],
+          "complete_pair_delta": 0.75,
+          "complete_pair_delta_ci95": [
+            -0.5133998327437013,
+            0.9968602438243737
+          ]
+        },
+        "B": {
+          "n": 4,
+          "known_pairs": 4,
+          "incomplete_pairs": 0,
+          "H_only": 2,
+          "custom_only": 0,
+          "both_pass": 1,
+          "both_fail": 1,
+          "all_family_delta_bounds": [
+            0.5,
+            0.5
+          ],
+          "complete_pair_delta": 0.5,
+          "complete_pair_delta_ci95": [
+            -0.6185090554478223,
+            0.9528792079360333
+          ]
+        },
+        "A_to_B": {
+          "n": 4,
+          "known_pairs": 3,
+          "incomplete_pairs": 1,
+          "H_only": 2,
+          "custom_only": 0,
+          "both_pass": 1,
+          "both_fail": 0,
+          "all_family_delta_bounds": [
+            0.25,
+            0.5
+          ],
+          "complete_pair_delta": 0.6666666666666666,
+          "complete_pair_delta_ci95": [
+            -0.7019016565888107,
+            0.9958158506449566
+          ]
+        }
+      },
+      "common_B_pass": {
+        "n": 1,
+        "ids": [
+          358
+        ],
+        "arms": {
+          "H": {
+            "n": 1,
+            "pass": 0,
+            "fail": 0,
+            "unknown": 1,
+            "raw_rate": null,
+            "wilson_point": null,
+            "wilson_ci95": null,
+            "possible_rate": [
+              0.0,
+              1.0
+            ]
+          },
+          "custom": {
+            "n": 1,
+            "pass": 1,
+            "fail": 0,
+            "unknown": 0,
+            "raw_rate": 1.0,
+            "wilson_point": 0.6032746571886187,
+            "wilson_ci95": [
+              0.20654931437723745,
+              1
+            ],
+            "possible_rate": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "paired_A_to_B": {
+          "n": 1,
+          "known_pairs": 0,
+          "incomplete_pairs": 1,
+          "H_only": 0,
+          "custom_only": 0,
+          "both_pass": 0,
+          "both_fail": 0,
+          "all_family_delta_bounds": [
+            -1.0,
+            0.0
+          ],
+          "complete_pair_delta": null,
+          "complete_pair_delta_ci95": null
+        }
+      }
+    }
+  },
+  "Drop": {
+    "pilot": {
+      "frozen_n": 1,
+      "arms": {
+        "H": {
+          "conditions": {
+            "A": {
+              "n": 1,
+              "pass": 1,
+              "fail": 0,
+              "unknown": 0,
+              "raw_rate": 1.0,
+              "wilson_point": 0.6032746571886187,
+              "wilson_ci95": [
+                0.20654931437723745,
+                1
+              ],
+              "possible_rate": [
+                1.0,
+                1.0
+              ]
+            },
+            "B": {
+              "n": 1,
+              "pass": 1,
+              "fail": 0,
+              "unknown": 0,
+              "raw_rate": 1.0,
+              "wilson_point": 0.6032746571886187,
+              "wilson_ci95": [
+                0.20654931437723745,
+                1
+              ],
+              "possible_rate": [
+                1.0,
+                1.0
+              ]
+            },
+            "A_to_B": {
+              "n": 1,
+              "pass": 1,
+              "fail": 0,
+              "unknown": 0,
+              "raw_rate": 1.0,
+              "wilson_point": 0.6032746571886187,
+              "wilson_ci95": [
+                0.20654931437723745,
+                1
+              ],
+              "possible_rate": [
+                1.0,
+                1.0
+              ]
+            }
+          },
+          "raw_status_outcomes": {
+            "A": {
+              "scored": {
+                "pass": 1,
+                "fail": 0,
+                "unknown": 0
+              }
+            },
+            "B": {
+              "scored": {
+                "pass": 1,
+                "fail": 0,
+                "unknown": 0
+              }
+            },
+            "A_to_B": {
+              "scored": {
+                "pass": 1,
+                "fail": 0,
+                "unknown": 0
+              }
+            }
+          },
+          "adaptation_given_own_B_pass": {
+            "n": 1,
+            "pass": 1,
+            "fail": 0,
+            "unknown": 0,
+            "raw_rate": 1.0,
+            "wilson_point": 0.6032746571886187,
+            "wilson_ci95": [
+              0.20654931437723745,
+              1
+            ],
+            "possible_rate": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "custom": {
+          "conditions": {
+            "A": {
+              "n": 1,
+              "pass": 1,
+              "fail": 0,
+              "unknown": 0,
+              "raw_rate": 1.0,
+              "wilson_point": 0.6032746571886187,
+              "wilson_ci95": [
+                0.20654931437723745,
+                1
+              ],
+              "possible_rate": [
+                1.0,
+                1.0
+              ]
+            },
+            "B": {
+              "n": 1,
+              "pass": 1,
+              "fail": 0,
+              "unknown": 0,
+              "raw_rate": 1.0,
+              "wilson_point": 0.6032746571886187,
+              "wilson_ci95": [
+                0.20654931437723745,
+                1
+              ],
+              "possible_rate": [
+                1.0,
+                1.0
+              ]
+            },
+            "A_to_B": {
+              "n": 1,
+              "pass": 1,
+              "fail": 0,
+              "unknown": 0,
+              "raw_rate": 1.0,
+              "wilson_point": 0.6032746571886187,
+              "wilson_ci95": [
+                0.20654931437723745,
+                1
+              ],
+              "possible_rate": [
+                1.0,
+                1.0
+              ]
+            }
+          },
+          "raw_status_outcomes": {
+            "A": {
+              "scored": {
+                "pass": 1,
+                "fail": 0,
+                "unknown": 0
+              }
+            },
+            "B": {
+              "scored": {
+                "pass": 1,
+                "fail": 0,
+                "unknown": 0
+              }
+            },
+            "A_to_B": {
+              "scored": {
+                "pass": 1,
+                "fail": 0,
+                "unknown": 0
+              }
+            }
+          },
+          "adaptation_given_own_B_pass": {
+            "n": 1,
+            "pass": 1,
+            "fail": 0,
+            "unknown": 0,
+            "raw_rate": 1.0,
+            "wilson_point": 0.6032746571886187,
+            "wilson_ci95": [
+              0.20654931437723745,
+              1
+            ],
+            "possible_rate": [
+              1.0,
+              1.0
+            ]
+          }
+        }
+      },
+      "paired": {
+        "A": {
+          "n": 1,
+          "known_pairs": 1,
+          "incomplete_pairs": 0,
+          "H_only": 0,
+          "custom_only": 0,
+          "both_pass": 1,
+          "both_fail": 0,
+          "all_family_delta_bounds": [
+            0.0,
+            0.0
+          ],
+          "complete_pair_delta": 0.0,
+          "complete_pair_delta_ci95": [
+            -0.9875,
+            0.9875
+          ]
+        },
+        "B": {
+          "n": 1,
+          "known_pairs": 1,
+          "incomplete_pairs": 0,
+          "H_only": 0,
+          "custom_only": 0,
+          "both_pass": 1,
+          "both_fail": 0,
+          "all_family_delta_bounds": [
+            0.0,
+            0.0
+          ],
+          "complete_pair_delta": 0.0,
+          "complete_pair_delta_ci95": [
+            -0.9875,
+            0.9875
+          ]
+        },
+        "A_to_B": {
+          "n": 1,
+          "known_pairs": 1,
+          "incomplete_pairs": 0,
+          "H_only": 0,
+          "custom_only": 0,
+          "both_pass": 1,
+          "both_fail": 0,
+          "all_family_delta_bounds": [
+            0.0,
+            0.0
+          ],
+          "complete_pair_delta": 0.0,
+          "complete_pair_delta_ci95": [
+            -0.9875,
+            0.9875
+          ]
+        }
+      },
+      "common_B_pass": {
+        "n": 1,
+        "ids": [
+          266
+        ],
+        "arms": {
+          "H": {
+            "n": 1,
+            "pass": 1,
+            "fail": 0,
+            "unknown": 0,
+            "raw_rate": 1.0,
+            "wilson_point": 0.6032746571886187,
+            "wilson_ci95": [
+              0.20654931437723745,
+              1
+            ],
+            "possible_rate": [
+              1.0,
+              1.0
+            ]
+          },
+          "custom": {
+            "n": 1,
+            "pass": 1,
+            "fail": 0,
+            "unknown": 0,
+            "raw_rate": 1.0,
+            "wilson_point": 0.6032746571886187,
+            "wilson_ci95": [
+              0.20654931437723745,
+              1
+            ],
+            "possible_rate": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "paired_A_to_B": {
+          "n": 1,
+          "known_pairs": 1,
+          "incomplete_pairs": 0,
+          "H_only": 0,
+          "custom_only": 0,
+          "both_pass": 1,
+          "both_fail": 0,
+          "all_family_delta_bounds": [
+            0.0,
+            0.0
+          ],
+          "complete_pair_delta": 0.0,
+          "complete_pair_delta_ci95": [
+            -0.9875,
+            0.9875
+          ]
+        }
+      }
+    },
+    "formal": {
+      "frozen_n": 4,
+      "arms": {
+        "H": {
+          "conditions": {
+            "A": {
+              "n": 4,
+              "pass": 2,
+              "fail": 2,
+              "unknown": 0,
+              "raw_rate": 0.5,
+              "wilson_point": 0.5,
+              "wilson_ci95": [
+                0.15003898915214953,
+                0.8499610108478505
+              ],
+              "possible_rate": [
+                0.5,
+                0.5
+              ]
+            },
+            "B": {
+              "n": 4,
+              "pass": 1,
+              "fail": 3,
+              "unknown": 0,
+              "raw_rate": 0.25,
+              "wilson_point": 0.3724727091136493,
+              "wilson_ci95": [
+                0.04558726080970055,
+                0.6993581574175981
+              ],
+              "possible_rate": [
+                0.25,
+                0.25
+              ]
+            },
+            "A_to_B": {
+              "n": 4,
+              "pass": 0,
+              "fail": 3,
+              "unknown": 1,
+              "raw_rate": null,
+              "wilson_point": null,
+              "wilson_ci95": null,
+              "possible_rate": [
+                0.0,
+                0.25
+              ]
+            }
+          },
+          "raw_status_outcomes": {
+            "A": {
+              "scored": {
+                "pass": 2,
+                "fail": 1,
+                "unknown": 0
+              },
+              "resource_limit": {
+                "pass": 0,
+                "fail": 1,
+                "unknown": 0
+              }
+            },
+            "B": {
+              "scored": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "resource_limit": {
+                "pass": 1,
+                "fail": 0,
+                "unknown": 0
+              }
+            },
+            "A_to_B": {
+              "scored": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "replay_observation_mismatch": {
+                "pass": 1,
+                "fail": 0,
+                "unknown": 0
+              }
+            }
+          },
+          "adaptation_given_own_B_pass": {
+            "n": 1,
+            "pass": 0,
+            "fail": 0,
+            "unknown": 1,
+            "raw_rate": null,
+            "wilson_point": null,
+            "wilson_ci95": null,
+            "possible_rate": [
+              0.0,
+              1.0
+            ]
+          }
+        },
+        "custom": {
+          "conditions": {
+            "A": {
+              "n": 4,
+              "pass": 2,
+              "fail": 2,
+              "unknown": 0,
+              "raw_rate": 0.5,
+              "wilson_point": 0.5,
+              "wilson_ci95": [
+                0.15003898915214953,
+                0.8499610108478505
+              ],
+              "possible_rate": [
+                0.5,
+                0.5
+              ]
+            },
+            "B": {
+              "n": 4,
+              "pass": 1,
+              "fail": 3,
+              "unknown": 0,
+              "raw_rate": 0.25,
+              "wilson_point": 0.3724727091136493,
+              "wilson_ci95": [
+                0.04558726080970055,
+                0.6993581574175981
+              ],
+              "possible_rate": [
+                0.25,
+                0.25
+              ]
+            },
+            "A_to_B": {
+              "n": 4,
+              "pass": 1,
+              "fail": 3,
+              "unknown": 0,
+              "raw_rate": 0.25,
+              "wilson_point": 0.3724727091136493,
+              "wilson_ci95": [
+                0.04558726080970055,
+                0.6993581574175981
+              ],
+              "possible_rate": [
+                0.25,
+                0.25
+              ]
+            }
+          },
+          "raw_status_outcomes": {
+            "A": {
+              "resource_limit": {
+                "pass": 0,
+                "fail": 2,
+                "unknown": 0
+              },
+              "scored": {
+                "pass": 2,
+                "fail": 0,
+                "unknown": 0
+              }
+            },
+            "B": {
+              "resource_limit": {
+                "pass": 1,
+                "fail": 1,
+                "unknown": 0
+              },
+              "scored": {
+                "pass": 0,
+                "fail": 2,
+                "unknown": 0
+              }
+            },
+            "A_to_B": {
+              "resource_limit": {
+                "pass": 1,
+                "fail": 1,
+                "unknown": 0
+              },
+              "scored": {
+                "pass": 0,
+                "fail": 2,
+                "unknown": 0
+              }
+            }
+          },
+          "adaptation_given_own_B_pass": {
+            "n": 1,
+            "pass": 1,
+            "fail": 0,
+            "unknown": 0,
+            "raw_rate": 1.0,
+            "wilson_point": 0.6032746571886187,
+            "wilson_ci95": [
+              0.20654931437723745,
+              1
+            ],
+            "possible_rate": [
+              1.0,
+              1.0
+            ]
+          }
+        }
+      },
+      "paired": {
+        "A": {
+          "n": 4,
+          "known_pairs": 4,
+          "incomplete_pairs": 0,
+          "H_only": 0,
+          "custom_only": 0,
+          "both_pass": 2,
+          "both_fail": 2,
+          "all_family_delta_bounds": [
+            0.0,
+            0.0
+          ],
+          "complete_pair_delta": 0.0,
+          "complete_pair_delta_ci95": [
+            -0.665629847511789,
+            0.665629847511789
+          ]
+        },
+        "B": {
+          "n": 4,
+          "known_pairs": 4,
+          "incomplete_pairs": 0,
+          "H_only": 0,
+          "custom_only": 0,
+          "both_pass": 1,
+          "both_fail": 3,
+          "all_family_delta_bounds": [
+            0.0,
+            0.0
+          ],
+          "complete_pair_delta": 0.0,
+          "complete_pair_delta_ci95": [
+            -0.665629847511789,
+            0.665629847511789
+          ]
+        },
+        "A_to_B": {
+          "n": 4,
+          "known_pairs": 3,
+          "incomplete_pairs": 1,
+          "H_only": 0,
+          "custom_only": 0,
+          "both_pass": 0,
+          "both_fail": 3,
+          "all_family_delta_bounds": [
+            -0.25,
+            0.0
+          ],
+          "complete_pair_delta": 0.0,
+          "complete_pair_delta_ci95": [
+            -0.7679205583193611,
+            0.7679205583193611
+          ]
+        }
+      },
+      "common_B_pass": {
+        "n": 1,
+        "ids": [
+          281
+        ],
+        "arms": {
+          "H": {
+            "n": 1,
+            "pass": 0,
+            "fail": 0,
+            "unknown": 1,
+            "raw_rate": null,
+            "wilson_point": null,
+            "wilson_ci95": null,
+            "possible_rate": [
+              0.0,
+              1.0
+            ]
+          },
+          "custom": {
+            "n": 1,
+            "pass": 1,
+            "fail": 0,
+            "unknown": 0,
+            "raw_rate": 1.0,
+            "wilson_point": 0.6032746571886187,
+            "wilson_ci95": [
+              0.20654931437723745,
+              1
+            ],
+            "possible_rate": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "paired_A_to_B": {
+          "n": 1,
+          "known_pairs": 0,
+          "incomplete_pairs": 1,
+          "H_only": 0,
+          "custom_only": 0,
+          "both_pass": 0,
+          "both_fail": 0,
+          "all_family_delta_bounds": [
+            -1.0,
+            0.0
+          ],
+          "complete_pair_delta": null,
+          "complete_pair_delta_ci95": null
+        }
+      }
+    }
+  }
+}

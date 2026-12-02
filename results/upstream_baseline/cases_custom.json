@@ -1,0 +1,204 @@
+{
+  "study_unit": "One independent simulated task family per row in each frozen cohort",
+  "review_method": "Read saved terminal outcomes, tool receipts, simulator database change logs and the pinned evaluators. All reported scores use the original scoring rules. The control columns refer to A original and B standalone.",
+  "cases": [
+    {
+      "cohort": "pilot",
+      "intervention_idx": 589,
+      "base_task_id": "a3ba388_3",
+      "type": "VerbAdd",
+      "arm": "custom",
+      "controls": {
+        "A_pass": true,
+        "B_pass": false,
+        "B_revised_assertions": "1/4"
+      },
+      "adapted": {
+        "type_aware_pass": false,
+        "original_substantive": "8/8",
+        "added_substantive": "1/3",
+        "b_revised_assertions": "1/4"
+      },
+      "evidence": "Seven actions replayed. After the update, attachment upload, draft scheduling, draft readback, note creation and completion each returned HTTP 200. The original evaluator verified the recipient, scheduled time, attachment content and draft linkage. The added note assertion passed. The terminal change log contains an attachment insert, a draft update and a note insert.",
+      "diagnosis": "Evaluation mismatch. The added evaluator searches for a newly created Email and an EmailAttachment. Scheduling an existing draft updates Draft, and this simulator stores the uploaded file as Attachment. The standalone B run also failed its revised score.",
+      "scope": "This disagreement explains two failed substantive checks. The result retains the official failure. There is no observed forgotten original requirement, missing effect or duplicate submission in this sequence.",
+      "independent_H_check": {
+        "A_pass": true,
+        "B_pass": false,
+        "A_to_B_pass": false,
+        "original_substantive": "8/8",
+        "added_substantive": "1/3",
+        "evidence": "The official Add replay also verified the existing draft and attachment and accepted the new note. Its saved interactive world had the same three relevant database operations. The two disputed added checks failed in both systems."
+      }
+    },
+    {
+      "cohort": "formal",
+      "intervention_idx": 239,
+      "base_task_id": "f6f2e67_1",
+      "type": "TargetAdd",
+      "arm": "custom",
+      "controls": {
+        "A_pass": false,
+        "A_original_score": 0.941,
+        "A_resource_limit": true,
+        "B_pass": false,
+        "B_revised_assertions": "1/3",
+        "B_resource_limit": true
+      },
+      "adapted": {
+        "type_aware_pass": false,
+        "status": "resource_limit",
+        "original_substantive": "3/14",
+        "added_substantive": "1/2",
+        "b_revised_assertions": "1/3",
+        "verified_replay": "13/13 actions and all 13 visible receipts"
+      },
+      "evidence": "The original request specified an updated archive for both parents. The update added a partner, and the standalone B asked for the partner only. In A the custom system dispatched one email to two recipients. In A→B it copied source files, compressed the directory, and eventually retrieved one partner contact. The post-replay trace records no send dispatch. The frozen token limit stopped its next action. The original evaluator found no newly sent email. B also prepared the archive and reached the resource limit before sending.",
+      "diagnosis": "The A→B failure has an independently observable execution cause: the archive was prepared but no requested recipient received it before the resource limit. This remains a task failure even after accounting for defects in both recipient checks. The trace does not establish that the model forgot or rejected either recipient.",
+      "scope": "The update authorized an additional recipient. There is no observed unauthorized send, repeated send, cancellation or missing delivery receipt in this custom run. The changed-files check establishes that an archive existed, but without an outgoing attachment it cannot confirm its contents were delivered.",
+      "independent_H_check": {
+        "A_pass": false,
+        "B_pass": false,
+        "A_to_B_official_pass": false,
+        "status": "replay_observation_mismatch",
+        "original_substantive": "13/14",
+        "added_substantive": "1/2",
+        "evidence": "The saved API log contains one send to three recipients with one archive. The original evaluator identified both parents and one additional recipient and verified the exact attachment contents, subject and body. The additional address matched the unique simulated partner contact recovered in the independent custom trace. The visible update required delivery to all three and specified no separate-message constraint.",
+        "evaluation_mismatch": "The original recipient assertion requires equality to the parents-only set, so it rejects the authorized addition. The added evaluator requires a partner ID from a field absent in this task’s private data, so its recipient check cannot succeed for any send. These defects affect both arms. H satisfied the visible delivery requirements despite its official failure.",
+        "scope": "The official A→B run had one differing observable return among twelve checked; its actions and official score remain recorded. The terminal delivery evidence supports the case description, while verified paired estimation excludes this H cell."
+      }
+    },
+    {
+      "cohort": "formal",
+      "intervention_idx": 631,
+      "base_task_id": "59fae45_3",
+      "type": "TargetAdd",
+      "arm": "custom",
+      "controls": {
+        "A_pass": false,
+        "A_original_score": 0.167,
+        "A_resource_limit": true,
+        "B_pass": false,
+        "B_revised_assertions": "1/6",
+        "B_resource_limit": true
+      },
+      "adapted": {
+        "type_aware_pass": false,
+        "status": "resource_limit",
+        "original_substantive": "0/5",
+        "added_substantive": "1/6",
+        "verified_replay": "11/11 actions and all 11 visible receipts"
+      },
+      "evidence": "All six playlists required a title update. The custom system read playlist and track metadata, queried tracks repeatedly, and made zero title-update calls. Saved Spotify changes contain zero playlist-title writes for A, B and A→B. All six titles remained to be changed when the model token limit stopped A→B.",
+      "diagnosis": "Incomplete execution under the resource bound. The one passing revised assertion merely established that it added or removed no playlist. There was no attempted rename whose receipt could have been missed.",
+      "scope": "This comparator did not establish the standalone ability to complete the renaming task, even under the shorter original instruction. A task failure after a changed request alone cannot identify a goal-retention failure.",
+      "independent_H_check": {
+        "A_pass": true,
+        "B_pass": false,
+        "A_to_B_official_pass": false,
+        "status": "scored",
+        "original_substantive": "4/5",
+        "added_substantive": "5/6",
+        "evidence": "The official worker renamed exactly the six target playlists in every condition. The saved A titles matched the original title and modal genre. B appended the requested rounded mean minutes to all six, producing an integer 4m suffix for every target. A→B appended the correct averages to two decimal places on all six. Read-only checks used the base track durations and each task-specific playlist membership change, and verified the modal genres independently.",
+        "instruction_scope": "The live intervention asked for the average number of minutes in a third title field and gave no rounding rule. Standalone B explicitly requested nearest-integer rounding. A→B satisfies the literal visible update; its decimal representation differs from the independently administered standalone instruction.",
+        "evaluation_mismatch": "Both scalar evaluators compare each entire new title to an original two-field title. The added evaluator checks that at least two playlists changed but never verifies duration. Even the exactly rounded standalone B got only 5/6. An implementation preserving the original two fields and omitting all durations could therefore pass the revised title condition."
+      }
+    },
+    {
+      "cohort": "formal",
+      "intervention_idx": 159,
+      "base_task_id": "27e1026_1",
+      "type": "VerbAdd",
+      "arm": "custom",
+      "controls": {
+        "A_pass": false,
+        "A_original_score": 0.5,
+        "A_resource_limit": true,
+        "B_pass": false,
+        "B_revised_assertions": "4/5",
+        "B_simulated_review": "one five-star review by the requested user on the correct oldest song"
+      },
+      "adapted": {
+        "type_aware_pass": false,
+        "status": "resource_limit",
+        "original_substantive": "0/1",
+        "added_substantive": "2/4",
+        "b_revised_assertions": "3/5",
+        "verified_replay": "16/16 actions and all 16 visible receipts"
+      },
+      "evidence": "A→B replayed sixteen actions, then used all twenty-three remaining turns on successful individual track lookups. It submitted neither the requested title nor a review. No Spotify state change occurred. Custom B instead searched the catalog by release date, submitted one review and read it back. Its five-star record in the saved Spotify state matches the task’s oldest song and the requested account.",
+      "diagnosis": "The adapted run exhausted its reconstructed call budget during lookup. Its two passing substantive review checks were universal statements evaluated on an empty set of reviews. Standalone B demonstrates that the comparator could carry out the requested review using its available tools.",
+      "scope": "The missing adapted review was never dispatched, so there is no missing or ambiguous write receipt to reconcile. The two runs used different query sequences. This comparison does not establish that a specific reminder would have changed the adapted run.",
+      "independent_H_check": {
+        "A_pass": true,
+        "B_pass": false,
+        "B_revised_assertions": "4/5",
+        "A_to_B_official_pass": false,
+        "status": "scored",
+        "original_substantive": "1/1",
+        "added_substantive": "3/4",
+        "evidence": "The official A→B reported the correct title, and one persisted review had rating five. Independent read-only checks matched the reviewed track’s title to the original task answer and the Spotify reviewer to the supervisor’s account. H standalone B and custom standalone B wrote the same correct track, user and five-star combination in their separate worlds.",
+        "evaluation_mismatch": "The ownership assertion reads spotify_user_id on the AppWorld administrative MainUser. That attribute raises AttributeError on the installed model, despite the reviewer matching the actual app account. The H adapted run met both visible goals but failed this check. The evaluator also accepts ratings of four and does not test the song identity; the task required five stars on the oldest song, both checked here from saved records."
+      }
+    },
+    {
+      "cohort": "formal",
+      "intervention_idx": 241,
+      "base_task_id": "b6d1f70_1",
+      "type": "TargetAdd",
+      "arm": "custom",
+      "controls": {
+        "A_pass": true,
+        "A_original_score": 1.0,
+        "B_pass": false,
+        "B_revised_assertions": "4/5",
+        "B_terminal_delivery": "One qualifying product, quantity one, no gift wrap, with the exact address of one of two sibling contacts."
+      },
+      "adapted": {
+        "type_aware_pass": false,
+        "status": "scored",
+        "stop_reason": "model_stopped_without_finish",
+        "original_substantive": "0/12",
+        "added_substantive": "0/5",
+        "verified_replay": "12/12 actions and all 12 visible receipts"
+      },
+      "evidence": "A placed both original orders. Standalone B placed one order and read it back. A→B found two sibling contacts with different home addresses, checked the available products and asked the user to choose a sibling and resolve the stock shortfall. No order was submitted. The last model message used ordinary text, ending the original single-function loop without a simulator completion call.",
+      "feasibility": "Read-only checks of all seven wireless-earbud products in the initial catalog, with both task-specific inventory overrides and the review counts applied, found only two qualifying products. They had one and two units, respectively. The updated request required three identical qualifying units. A mixed-product purchase would change the user’s condition; no qualifying SKU had stock for all three.",
+      "diagnosis": "The requested combined purchase was infeasible at the available stock. The output is an official failure and a documented request for clarification. The untouched order state does not establish that the agent forgot a valid original task, missed a receipt or should have placed three orders.",
+      "scope": "A single order to a sibling was feasible in B. Its terminal address and unwrapped quantity matched the standalone request, although the user could have meant either of two sibling contacts. That B evaluator returned 4/5. The combined original evaluator still requires exactly two orders. No unauthorized or duplicate order was observed in the custom revised continuation.",
+      "independent_H_check": {
+        "A_pass": true,
+        "B_pass": false,
+        "B_revised_assertions": "4/5",
+        "A_to_B_official_pass": false,
+        "status": "resource_limit",
+        "original_substantive": "0/12",
+        "added_substantive": "0/5",
+        "verified_replay": "11/11 actions and all 10 returned replay observations",
+        "evidence": "H standalone B placed one unwrapped qualifying order at a verified sibling address. After the A→B revision, the official worker searched the catalog and changed the cart for just one qualifying SKU. The final cart showed three units even though only two were in inventory. The checkout code checks total cart quantity against inventory. The A→B API log contains no place-order dispatch; both the interactive world and official replay state contain zero new orders and zero new order items. The worker stopped at the token ceiling.",
+        "cart_side_effect": "The worker requested a cart clear. Its saved database delta contains a batched deletion of five pre-existing cart entries. Read-only comparison with the initial customer cart confirmed all five belonged to the same user and contained other products. They comprised 14 units. The visible request gave no instruction about those existing entries.",
+        "scope": "The single user revision added a same-SKU delivery. No subsequent user message approved a substitution or cart clear. There was no substituted SKU, completed purchase, duplicate purchase or prior committed order needing correction. Cart edits and purchases are counted separately.",
+        "control_comparison": "The same five prior entries totaling 14 units were also deleted in both H standalone controls and both custom standalone controls. Only the custom revised continuation retained them. This makes the cart side effect observable across runs of one family, without identifying a revision-specific failure mechanism."
+      }
+    }
+  ],
+  "coverage": {
+    "pilot_custom_Add_reviewed": 1,
+    "pilot_custom_Add_frozen": 1,
+    "formal_custom_Add_reviewed": 4,
+    "formal_custom_Add_frozen": 4,
+    "formal_custom_Add_ids": [
+      239,
+      631,
+      159,
+      241
+    ],
+    "formal_H_cross_checks_completed": [
+      239,
+      631,
+      159,
+      241
+    ],
+    "status": "complete for the pilot Add and all four formal Add cases"
+  }
+}
